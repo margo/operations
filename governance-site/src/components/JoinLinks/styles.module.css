@@ -1,0 +1,14 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 1.25rem 0 1.75rem; }
+.card {
+  display: flex; flex-direction: column; gap: 0.25rem; padding: 1.1rem 1.25rem;
+  border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color);
+  color: inherit !important; text-decoration: none !important;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+.card:hover { transform: translateY(-2px); border-color: var(--ifm-color-primary); box-shadow: 0 8px 20px rgba(0, 25, 66, 0.12); }
+.primary { background: var(--margo-gradient); border-color: transparent; color: #fff !important; }
+.primary .title, .primary .text { color: #fff; }
+.icon { font-size: 1.5rem; line-height: 1; }
+.title { font-weight: 700; color: var(--ifm-color-primary); }
+.text { font-size: 0.9rem; color: var(--ifm-color-emphasis-700); }

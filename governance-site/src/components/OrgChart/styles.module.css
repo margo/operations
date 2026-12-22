@@ -1,0 +1,41 @@
+.chart {
+  --sc: #00358c; --wg: #1597c4; --fg: #6a4fd1;
+  margin: 1.5rem 0 2rem;
+  padding: 1.75rem 1.25rem 1.25rem;
+  border-radius: 14px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background:
+    radial-gradient(circle at 1px 1px, var(--ifm-color-emphasis-200) 1px, transparent 0) 0 0 / 22px 22px,
+    var(--ifm-background-surface-color);
+}
+:global([data-theme='dark']) .chart { --sc: #8fb4ff; --wg: #5cc8ea; --fg: #b6a3ff; }
+.row { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+.branch { position: relative; padding-top: 1rem; border-top: 2px solid var(--ifm-color-emphasis-300); margin: 0 3%; }
+.connector { width: 2px; height: 1.2rem; margin: 0 auto; background: var(--ifm-color-emphasis-300); }
+.node {
+  --c: var(--sc);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-width: 0; flex: 1 1 0; max-width: 240px; padding: 0.75rem 0.9rem;
+  border-radius: 10px; border: 2px solid var(--c);
+  background: color-mix(in srgb, var(--c) 9%, var(--ifm-background-surface-color));
+  color: var(--ifm-font-color-base) !important; text-decoration: none !important; text-align: center;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.node:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 25, 66, 0.15); }
+.sc { --c: var(--sc); flex: 0 0 260px; max-width: none; background: var(--sc); color: #fff !important; }
+:global([data-theme='dark']) .sc { color: #0a1426 !important; }
+.wg { --c: var(--wg); }
+.fg { --c: var(--fg); }
+.ntitle { font-weight: 700; line-height: 1.25; }
+.nnote { font-size: 0.78rem; opacity: 0.8; }
+.subhead {
+  text-align: center; margin: 1.5rem 0 0.75rem;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+  color: var(--ifm-color-emphasis-600);
+}
+.small .node { flex: 0 1 auto; max-width: none; padding: 0.55rem 0.8rem; font-size: 0.88rem; border-width: 1.5px; }
+.legend { display: flex; flex-wrap: wrap; gap: 1.1rem; justify-content: center; margin-top: 1.4rem; font-size: 0.82rem; color: var(--ifm-color-emphasis-700); }
+.legend i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 3px; margin-right: 0.35rem; vertical-align: -0.05rem; }
+.kSc { background: var(--sc); } .kWg { background: var(--wg); } .kFg { background: var(--fg); }
+.confirm { font-style: italic; }
+@media (max-width: 768px) { .branch { margin: 0; border-top: none; } .node { min-width: 0; flex: 1 1 100%; } }
