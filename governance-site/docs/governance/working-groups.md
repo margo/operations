@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Technical Working Group
-description: 'Margo''s chartered Working Groups, their scope, intellectual property terms and how to join them.'
+description: 'The Technical Working Group: scope, intellectual property terms and how to join it.'
 ---
 
 A Working Group is established by a **Working Group Charter**, which sets its scope, governance mode and intellectual property terms ([PC §6](../membership-agreement/project-charter.md#pc-6)). Margo's active Working Group is the **Technical Working Group**, operating in **Traditional Mode** under [Appendix A](../membership-agreement/appendix-a-governance.md).
