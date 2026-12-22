@@ -11,19 +11,6 @@ Appendix B lists the copyright and patent options a Working Group can choose. Pa
 ## Copyright options used by Margo {#copyright-options}
 
 <details>
-<summary><span class="clause-ref">App. B Copyright 2</span>Creative Commons Attribution 4.0</summary>
-
-<span class="label">In plain terms</span>
-
-Each participant agrees that its Contributions are subject to the Creative Commons Attribution 4.0 International licence.
-
-<span class="label">What it means for you</span>
-
-Used by the **Marketing Working Group**.
-
-</details>
-
-<details>
 <summary><span class="clause-ref">TWG</span>Open Web Foundation 0.9 (copyright)</summary>
 
 <span class="label">In plain terms</span>

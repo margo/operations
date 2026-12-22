@@ -6,7 +6,14 @@ toc_max_heading_level: 2
 description: 'The directed fund agreement between paying Margo members and the Linux Foundation: fees, invoicing, refunds and termination.'
 ---
 
-Margo's funds are held in a **Linux Foundation directed fund**, managed by the Linux Foundation and applied as the Steering Committee directs. Each paying member (a *Fund Participant*) signs this agreement **directly with the Linux Foundation**.
+Margo's funds are held in a **Linux Foundation directed fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**.
+
+<Facts items={[
+  {value: 'US$75k / 25k / 0', label: 'Steering / General / Contributor'},
+  {value: '30 days', label: 'Payment due'},
+  {value: 'Non-refundable', label: 'Fees'},
+  {value: '9% / 6%', label: 'LF G&A fee', note: 'first US$1M / above'},
+]} />
 
 ## §1 Membership {#sa-1}
 
@@ -19,7 +26,7 @@ Financial support is given as a member of the Linux Foundation. LF membership is
 
 <span class="label">What it means for you</span>
 
-Arrange LF membership at the same time; the programme team can tell you whether you already hold one.
+Silver or above. It can be added in the same LFX application if you do not already hold it.
 
 </details>
 
@@ -34,7 +41,7 @@ The annual fee for the chosen level is due **within 30 days** of signature and o
 
 <span class="label">What it means for you</span>
 
-Expect a second, part-year invoice after year one, then annual invoices each January. Raise purchase orders accordingly.
+Expect a part-year invoice after year one, then annual invoices each January.
 
 </details>
 
@@ -60,7 +67,7 @@ The LF applies fees as directed by the Steering Committee, consistent with its t
 
 <span class="label">What it means for you</span>
 
-About 91% of fees are available for Project activities, as budgeted by the Steering Committee.
+At least 91% of receipts fund Project activities, as budgeted by the Steering Committee.
 
 </details>
 
@@ -72,5 +79,5 @@ About 91% of fees are available for Project activities, as budgeted by the Steer
 | General Member | US$25,000 |
 | Contributor | US$0 |
 
-Fees may change for later terms on at least 90 days' notice ([MA §5](membership-agreement-form.md#ma-5)). Current fees: [margo.org/about/members/join](https://margo.org/about/members/join/). TO CONFIRM whether reduced rates apply to non-profit, academic or government organisations.
+Fees may change for later terms on at least 90 days' notice ([MA §5](membership-agreement-form.md#ma-5)). Current fees: [margo.org/about/members/join](https://margo.org/about/members/join/). Steering and General Members also need Linux Foundation Silver membership ([Levels and fees](../onboarding/membership-levels.md)).
 

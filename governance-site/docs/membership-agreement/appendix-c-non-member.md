@@ -7,6 +7,12 @@ description: 'How a non-member can give feedback or take part in a Margo Working
 
 A Working Group may, with its participants' approval, ask non-members for feedback or let them take part. Each non-member signs this one-page agreement first.
 
+<Facts items={[
+  {value: 'Perpetual', label: 'Royalty-free licence', note: 'to the Project, all IP rights'},
+  {value: '5 years', label: 'Non-disclosure', note: 'of non-public drafts'},
+  {value: 'DCO 1.1', label: 'Source code'},
+]} />
+
 ## Terms {#c-terms}
 
 <details>

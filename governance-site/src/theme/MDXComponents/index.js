@@ -1,0 +1,8 @@
+import MDXComponents from '@theme-original/MDXComponents';
+import {Flow, Facts, Cards, Pricing, Decision, Summary} from '@site/src/components/Visual';
+import Leaders from '@site/src/components/Leaders';
+import JoinLinks from '@site/src/components/JoinLinks';
+import A from '@site/src/components/MDXA';
+
+// Make the visual components available on every page without imports.
+export default {...MDXComponents, a: A, Flow, Facts, Cards, Pricing, Decision, Summary, Leaders, JoinLinks};

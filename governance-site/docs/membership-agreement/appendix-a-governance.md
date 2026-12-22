@@ -6,7 +6,15 @@ toc_max_heading_level: 2
 description: 'How Margo Working Groups are chaired, make decisions, and take a deliverable from Pre-Draft to publication.'
 ---
 
-Appendix A governs both Margo Working Groups. It mirrors the Steering Committee rules and adds the **deliverable development process**.
+Appendix A governs the Technical Working Group: its chair, decisions and the **deliverable development process**.
+
+<Flow label="Deliverable process" steps={[
+  {title: 'Pre-Draft', who: 'WG Chair designates'},
+  {title: 'Draft Deliverable', who: 'WG approves'},
+  {title: 'WG Approved', who: 'WG'},
+  {title: 'Approved Deliverable', who: 'Steering Committee'},
+  {title: 'Publication', who: 'Project Chair'},
+]} />
 
 ## §1 Working Group Chair {#a-1}
 
@@ -91,7 +99,7 @@ A Pre-Draft becomes a **Draft Deliverable** when approved by the Working Group, 
 
 <span class="label">What it means for you</span>
 
-Patent exclusions relate to Draft Deliverables, and withdrawal leaves you bound for drafts existing 45 days earlier. Track what becomes a Draft.
+Margo holds its [IP exclusion review](intellectual-property.md#ip-exclusion-review) before this step. Withdrawal leaves you bound for Draft Deliverables existing 45 days earlier.
 
 </details>
 
@@ -113,7 +121,7 @@ The Project Chair (or designee) presents it to the Steering Committee. On approv
 
 <span class="label">What it means for you</span>
 
-This is the moment OWFa 0.9 patent commitments attach. Exclusion Notices must be in before this.
+OWFa 0.9 patent commitments attach here; Exclusion Notices must be filed before it.
 
 </details>
 

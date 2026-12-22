@@ -1,9 +1,9 @@
 ---
-title: Working Group Charters (pages 8–11)
-sidebar_label: Working Group Charters
+title: Technical Working Group Charter (pages 8–9)
+sidebar_label: Working Group Charter
 sidebar_position: 6
 toc_max_heading_level: 2
-description: 'The Technical and Marketing Working Group Charters, with the options Margo selected for each.'
+description: 'The Technical Working Group Charter, with the options Margo selected.'
 ---
 
 Each Working Group Charter sets the group's **scope**, its **governance mode** and its **intellectual property terms**. Only members that have Joined a Working Group are bound by its charter.
@@ -14,14 +14,14 @@ By **making a Contribution** to a Working Group, or **adding its name to the Wor
 
 ## At a glance {#at-a-glance}
 
-| Term | Technical Working Group | Marketing Working Group |
-| --- | --- | --- |
-| Specifications | Yes | No (marketing materials) |
-| Mode | Traditional Mode | Traditional Mode |
-| Copyright | Open Web Foundation 0.9 | Creative Commons Attribution 4.0 |
-| Patents | OWFa 0.9 Mode | None selected |
-| Source code | MIT License + DCO 1.1 | Not selected |
-| Non-members | With WG approval and Appendix C | With WG approval and Appendix C |
+<Facts items={[
+  {value: 'Traditional', label: 'Mode', note: 'Appendix A governance'},
+  {value: 'OWF 0.9', label: 'Copyright'},
+  {value: 'OWFa 0.9', label: 'Patents'},
+  {value: 'MIT + DCO', label: 'Source code'},
+]} />
+
+The agreement package also contains a Marketing Working Group Charter (PDF pages 10–11). That group is not currently active, so it is not covered in this guide.
 
 ## Technical Working Group Charter {#technical-working-group-charter}
 
@@ -51,7 +51,7 @@ The TWG produces **specifications** in **Traditional Mode**, governed by [Append
 
 <span class="label">What it means for you</span>
 
-Anything within this scope is TWG work, including Focus Group work. See [Working Groups](../governance/working-groups.md#technical-working-group).
+Anything within this scope is TWG work. See [Working Groups](../governance/working-groups.md#technical-working-group).
 
 </details>
 
@@ -116,79 +116,6 @@ With the approval of its participants, the TWG may request feedback from, or all
 <span class="label">What it means for you</span>
 
 End users, academics or other organisations can be involved without joining, on Appendix C terms.
-
-</details>
-
-## Marketing Working Group Charter {#marketing-working-group-charter}
-
-<span class="clause-ref">MWG</span> PDF pages 10–11.
-
-<details>
-<summary><span class="clause-ref">MWG §1</span>Name</summary>
-
-<span class="label">In plain terms</span>
-
-Marketing Working Group.
-
-</details>
-
-<details>
-<summary><span class="clause-ref">MWG §2</span>Mode and scope</summary>
-
-<span class="label">In plain terms</span>
-
-Traditional Mode, under [Appendix A](appendix-a-governance.md). Scope: marketing oversight in support of Margo's interoperability mission; marketing content for launch activities and public communications (press material, website content, social media, events); demand generation, market analysis, promotion and branding.
-
-<span class="label">Selected for Margo</span>
-
-- <span class="selected">☒</span> Traditional Mode.
-
-<span class="label">What it means for you</span>
-
-The group produces marketing materials rather than specifications.
-
-</details>
-
-<details>
-<summary><span class="clause-ref">MWG §2.3</span>Copyright licensing</summary>
-
-<span class="label">In plain terms</span>
-
-Contributions are licensed under **Creative Commons Attribution 4.0**.
-
-<span class="label">Selected for Margo</span>
-
-- <span class="selected">☒</span> Creative Commons Attribution 4.0.
-
-<span class="label">What it means for you</span>
-
-Anyone may reuse marketing material with attribution. Do not contribute images or copy you cannot license this way.
-
-</details>
-
-<details>
-<summary><span class="clause-ref">MWG §2.4</span>Patent licensing</summary>
-
-<span class="label">In plain terms</span>
-
-No patent mode is marked in the reference copy.
-
-<span class="label">Selected for Margo</span>
-
-- None selected in the charter.
-
-<span class="label">What it means for you</span>
-
-No patent mode is selected for the Marketing Working Group, so it makes no patent commitments. Its material is licensed under CC BY 4.0.
-
-</details>
-
-<details>
-<summary><span class="clause-ref">MWG §3</span>Non-member feedback and participation</summary>
-
-<span class="label">In plain terms</span>
-
-As for the TWG: non-members may take part with the group's approval, on signing the [Non-Member Agreement](appendix-c-non-member.md).
 
 </details>
 

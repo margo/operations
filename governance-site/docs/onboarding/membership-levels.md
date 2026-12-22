@@ -2,70 +2,64 @@
 sidebar_position: 2
 title: Membership levels and fees
 sidebar_label: Levels and fees
-description: 'Steering, General and Contributor membership of Margo: rights, benefits, fees and prerequisites.'
+description: 'Rights, benefits and fees for Steering, General and Contributor members.'
 ---
 
-import JoinLinks from '@site/src/components/JoinLinks';
+<Pricing tiers={[
+  {name: 'Steering', price: 'US$75,000', highlight: true, points: ['Steering Committee seat', 'Vote and chair Working Groups', 'Propose Working Groups and deliverables', 'Press and media opportunities', '+ Linux Foundation Silver membership']},
+  {name: 'General', price: 'US$25,000', points: ['Vote and chair Working Groups', 'Membership press release', 'Speaking opportunities, LFX tools, discounts', '+ Linux Foundation Silver membership']},
+  {name: 'Contributor', price: 'US$0', points: ['Join designated Working Groups', 'Contribute and comment on specifications', 'Logo on margo.org', 'No Linux Foundation membership needed']},
+]} />
 
-Margo has three membership levels. Their rights come from the [Project Charter §2](../membership-agreement/project-charter.md#pc-2) and their fees from the [Project Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md#fees). The benefits and current fees are published on the [Become a Member](https://margo.org/about/members/join/) page, which takes precedence if anything here is out of date.
+## Full comparison
 
-## Rights under the agreement
+Rights: [Project Charter §2](../membership-agreement/project-charter.md#pc-2). Benefits and fees: [margo.org/about/members/join](https://margo.org/about/members/join/), which prevails if this page is out of date.
 
-| | Steering Member | General Member | Contributor |
+| | Steering | General | Contributor |
 | --- | :---: | :---: | :---: |
-| Seat on the Steering Committee | ✅ | — | — |
-| Join Working Groups | All | All | Those designated by the Steering Committee |
-| Vote on Supermajority decisions | ✅ | ✅ | — |
-| Contribute to and comment on specifications | ✅ | ✅ | ✅ |
-
-## Benefits
-
-| Benefit | Steering | General | Contributor |
-| --- | :---: | :---: | :---: |
-| Logo on margo.org | ✅ | ✅ | ✅ |
-| Contribute to open-source and specification repositories, and comment on specifications | ✅ | ✅ | ✅ |
-| Join Working Groups and project discussions | ✅ | ✅ | ✅ |
-| Adopt or implement Margo deliverables; early access to Margo programmes | ✅ | ✅ | ✅ |
-| Membership press release | ✅ | ✅ | — |
-| Marketing committee participation and speaking opportunities | ✅ | ✅ | — |
-| Chair or co-chair Working Groups | ✅ | ✅ | — |
-| LFX member engagement tools; event and training discounts | ✅ | ✅ | — |
-| Steering Committee participation | ✅ | — | — |
-| Seat on the Product Management Group | ✅ | — | — |
-| Inclusion in other Margo press releases; media quote opportunities | ✅ | — | — |
+| **Margo annual fee** | **US$75,000** | **US$25,000** | **US$0** |
+| Linux Foundation Silver membership | Required | Required | — |
+| Steering Committee seat | ✅ | — | — |
 | Propose new Working Groups or deliverables | ✅ | — | — |
+| Other Margo press releases; media quotes | ✅ | — | — |
+| Vote on Supermajority decisions | ✅ | ✅ | — |
+| Chair or co-chair Working Groups | ✅ | ✅ | — |
+| Membership press release; speaking opportunities | ✅ | ✅ | — |
+| LFX engagement tools; event and training discounts | ✅ | ✅ | — |
+| Join the TWG and contribute | ✅ | ✅ | If designated by the Steering Committee |
+| Comment on specifications; early access to programmes | ✅ | ✅ | ✅ |
+| Logo on margo.org | ✅ | ✅ | ✅ |
 
-Source: [margo.org/about/members/join](https://margo.org/about/members/join/).
+Non-profits join at US$0. TO CONFIRM their rights and the Working Groups designated for Contributors.
 
-## Fees
+## Linux Foundation Silver membership
 
-| | Steering | General | Contributor | Non-profit |
-| --- | :---: | :---: | :---: | :---: |
-| **Margo annual fee** | **US$75,000** | **US$25,000** | US$0 | US$0 |
-| Linux Foundation membership | Required (Silver or above) | Required (Silver or above) | Not required | Not required |
+Not needed if you already hold it.
 
-Linux Foundation Silver membership is priced by organisation size and is not needed if you already hold it:
-
-| Employees | Linux Foundation annual fee |
+| Employees | Annual fee |
 | --- | --- |
-| 5,000 or more | US$20,000 |
-| Fewer than 5,000 | US$15,000 |
-| Fewer than 500 | US$10,000 |
-| Fewer than 100 | US$5,000 |
+| 5,000+ | US$20,000 |
+| Under 5,000 | US$15,000 |
+| Under 500 | US$10,000 |
+| Under 100 | US$5,000 |
 
-### Fees in practice
+## Payment terms
 
-- Margo fees are paid to the **Linux Foundation Margo Fund**, in US dollars, due within **30 days** of invoice.
-- Fees are **non-refundable**, including on withdrawal.
-- After the first year, a pro-rated **stub invoice** aligns membership to the calendar year.
-- Fees may change for later terms on at least **90 days' notice**.
+<Facts items={[
+  {value: '30 days', label: 'Payment due', note: 'from signing and each anniversary'},
+  {value: 'Non-refundable', label: 'Including on withdrawal'},
+  {value: 'Calendar year', label: 'Renewal cycle', note: 'after a stub invoice in year one'},
+  {value: '90 days', label: 'Notice of fee changes'},
+]} />
 
-Full terms: [Project Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md).
+Paid in US dollars to the Linux Foundation **Margo Fund**.
+
+[Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md)
 
 <JoinLinks />
 
 ## Changing level
 
-- **Upgrading:** contact [membership@margo.org](mailto:membership@margo.org). A new level means a new Membership Agreement and Sponsorship Agreement.
-- **Downgrading or leaving:** give notice before your renewal date; non-renewal needs **30 days' notice** before the term ends ([PC §8.1](../membership-agreement/project-charter.md#pc-8)).
-- The Steering Committee may move a Steering Member to General at the end of its term by Supermajority ([PC §8.2](../membership-agreement/project-charter.md#pc-8)).
+- **Upgrade:** contact [membership@margo.org](mailto:membership@margo.org); new agreements are issued.
+- **Downgrade or leave:** give non-renewal notice at least **30 days** before your term ends ([PC §8.1](../membership-agreement/project-charter.md#pc-8)).
+- The Steering Committee may move a Steering Member to General at term end, by Supermajority ([PC §8.2](../membership-agreement/project-charter.md#pc-8)).
