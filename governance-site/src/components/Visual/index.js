@@ -5,26 +5,44 @@ import styles from './styles.module.css';
 // Reusable visual building blocks for the guide pages.
 // Every prop is plain data, so pages stay readable in Markdown.
 
-/** Horizontal numbered process. steps: [{title, who?, text?, to?}] */
+/**
+ * Progress colour for step i of n: red (start) → amber → green (done).
+ * Returned as an HSL hue so light and dark themes can derive their own shades.
+ */
+export function progressHue(i, n) {
+  if (n <= 1) return 140;
+  return Math.round(4 + (136 * i) / (n - 1));
+}
+
+/** Horizontal numbered process, coloured red → amber → green as it progresses.
+ *  steps: [{title, who?, text?, to?, optional?}] */
 export function Flow({steps, label}) {
   return (
-    <ol className={styles.flow} aria-label={label || 'Process'}>
-      {steps.map((s, i) => {
-        const inner = (
-          <>
-            <span className={styles.num}>{i + 1}</span>
-            <span className={styles.ftitle}>{s.title}</span>
-            {s.who && <span className={styles.who}>{s.who}</span>}
-            {s.text && <span className={styles.ftext}>{s.text}</span>}
-          </>
-        );
-        return (
-          <li key={s.title} className={`${styles.fstep} ${s.optional ? styles.optional : ''}`}>
-            {s.to ? <Link to={s.to} className={styles.flink}>{inner}</Link> : <div className={styles.flink}>{inner}</div>}
-          </li>
-        );
-      })}
-    </ol>
+    <div className={styles.flowWrap}>
+      <div className={styles.progressBar} aria-hidden="true">
+        <span>Start</span><span>Complete</span>
+      </div>
+      <ol className={styles.flow} aria-label={label || 'Process'}>
+        {steps.map((s, i) => {
+          const h = progressHue(i, steps.length);
+          const inner = (
+            <>
+              <span className={styles.num}>{i + 1}</span>
+              <span className={styles.ftitle}>{s.title}</span>
+              {s.who && <span className={styles.who}>{s.who}</span>}
+              {s.text && <span className={styles.ftext}>{s.text}</span>}
+              {s.optional && <span className={styles.opt}>Review step</span>}
+            </>
+          );
+          return (
+            <li key={s.title} className={`${styles.fstep} ${s.optional ? styles.optional : ''}`}
+                style={{'--h': h, '--hn': progressHue(i + 1, steps.length)}}>
+              {s.to ? <Link to={s.to} className={styles.flink}>{inner}</Link> : <div className={styles.flink}>{inner}</div>}
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   );
 }
 

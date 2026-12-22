@@ -1,36 +1,60 @@
-/* ---------- Flow ---------- */
-.flow {
-  list-style: none; margin: 1.25rem 0 1.75rem; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 0.6rem;
-  counter-reset: none;
+/* ---------- Flow (progress: red → amber → green) ---------- */
+.flowWrap {
+  --sat: 78%; --strong-l: 40%; --tint-l: 94%; --edge-l: 72%; --text-l: 28%;
+  margin: 1.25rem 0 1.75rem;
 }
-.fstep { position: relative; margin: 0; }
+[data-theme='dark'] .flowWrap { --sat: 70%; --strong-l: 62%; --tint-l: 16%; --edge-l: 40%; --text-l: 72%; }
+.progressBar {
+  display: flex; justify-content: space-between; align-items: center;
+  height: 1.5rem; padding: 0 0.6rem; margin-bottom: 0.6rem; border-radius: 999px;
+  background: linear-gradient(90deg, hsl(4 80% 52%), hsl(38 92% 52%) 50%, hsl(140 60% 40%));
+  color: #fff; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
+}
+.flow {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 0.7rem;
+}
+.fstep {
+  position: relative; margin: 0;
+  --c: hsl(var(--h) var(--sat) var(--strong-l));
+  --tint: hsl(var(--h) var(--sat) var(--tint-l));
+  --edge: hsl(var(--h) var(--sat) var(--edge-l));
+}
 .fstep:not(:last-child)::after {
-  content: ''; position: absolute; top: 1.35rem; right: -0.45rem; z-index: 2;
-  width: 0.6rem; height: 0.6rem; border-top: 3px solid var(--margo-sky); border-right: 3px solid var(--margo-sky);
+  content: ''; position: absolute; top: 1.55rem; right: -0.55rem; z-index: 2;
+  width: 0.7rem; height: 0.7rem;
+  border-top: 4px solid hsl(var(--hn) var(--sat) var(--strong-l));
+  border-right: 4px solid hsl(var(--hn) var(--sat) var(--strong-l));
   transform: rotate(45deg);
 }
 .flink {
   display: flex; flex-direction: column; gap: 0.2rem; height: 100%;
-  padding: 0.85rem 0.9rem; border-radius: 12px;
-  background: color-mix(in srgb, var(--margo-blue) 7%, var(--ifm-background-surface-color));
-  border: 1px solid color-mix(in srgb, var(--margo-blue) 22%, transparent);
+  padding: 0.85rem 0.9rem 0.9rem; border-radius: 12px;
+  background: var(--tint);
+  border: 2px solid var(--edge); border-top: 6px solid var(--c);
   color: inherit !important; text-decoration: none !important;
   transition: transform 0.15s, box-shadow 0.15s;
 }
-a.flink:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 25, 66, 0.14); }
-.optional .flink { border-style: dashed; background: color-mix(in srgb, var(--margo-amber) 10%, var(--ifm-background-surface-color)); border-color: var(--margo-amber); }
+a.flink:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16); }
+.optional .flink { border-style: dashed; border-top-style: solid; }
 .num {
-  width: 1.75rem; height: 1.75rem; border-radius: 50%; display: grid; place-items: center;
-  font-weight: 700; font-size: 0.85rem; color: #fff; background: var(--margo-gradient); margin-bottom: 0.25rem;
+  width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 700; font-size: 0.95rem; color: #fff; background: var(--c); margin-bottom: 0.3rem;
+  box-shadow: 0 0 0 4px hsl(var(--h) var(--sat) var(--edge-l) / 0.45);
 }
-.optional .num { background: var(--margo-amber); }
-.ftitle { font-weight: 700; line-height: 1.25; color: var(--ifm-color-primary); font-size: 0.95rem; hyphens: auto; }
-.who { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--margo-cyan); }
+[data-theme='dark'] .num { color: #0a1426; }
+.ftitle { font-weight: 700; line-height: 1.25; font-size: 0.97rem; color: var(--ifm-font-color-base); hyphens: auto; }
+.who { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: hsl(var(--h) var(--sat) var(--text-l)); }
 .ftext { font-size: 0.85rem; line-height: 1.4; color: var(--ifm-color-emphasis-800); }
+.opt {
+  align-self: flex-start; margin-top: 0.3rem; padding: 0.05rem 0.5rem; border-radius: 999px;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+  border: 1px dashed var(--c); color: hsl(var(--h) var(--sat) var(--text-l));
+}
 @media (max-width: 700px) {
   .flow { grid-template-columns: 1fr; }
-  .fstep:not(:last-child)::after { top: auto; bottom: -0.45rem; right: 50%; transform: rotate(135deg); }
+  .fstep:not(:last-child)::after { top: auto; bottom: -0.55rem; right: calc(50% - 0.35rem); transform: rotate(135deg); }
 }
 
 /* ---------- Facts ---------- */
