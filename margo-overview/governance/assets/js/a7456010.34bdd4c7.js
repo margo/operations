@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkmargo_governance)?self.webpackChunkmargo_governance:self.webpackChunkmargo_governance=[]).push([[235],{8552(e){e.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);
