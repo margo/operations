@@ -1,0 +1,116 @@
+// @ts-check
+
+const SITE = 'https://margo.org';
+const LOGO_WHITE = 'img/margo_white.svg';
+const FAVICON = 'img/favicon.ico';
+
+// Published into the margo/operations GitHub Pages site (operations.margo.org),
+// at the path the margo.org Governance link already points to. The rest of the
+// operations site is untouched. Override with SITE_URL / BASE_URL if needed.
+const SITE_URL = process.env.SITE_URL || 'https://operations.margo.org';
+const BASE_URL = process.env.BASE_URL || '/margo-overview/governance/';
+
+/** @type {import('@docusaurus/types').Config} */
+const config = {
+  title: 'Margo: Governance and Membership',
+  tagline: 'How Margo is governed, what members sign, and how to get started',
+  favicon: FAVICON,
+
+  url: SITE_URL,
+  baseUrl: BASE_URL,
+  organizationName: 'margo',
+  projectName: 'operations',
+  trailingSlash: true,
+
+  onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
+  markdown: {hooks: {onBrokenMarkdownLinks: 'throw'}},
+
+  i18n: {defaultLocale: 'en', locales: ['en']},
+
+  presets: [
+    [
+      'classic',
+      /** @type {import('@docusaurus/preset-classic').Options} */
+      ({
+        docs: {
+          routeBasePath: 'docs',
+          sidebarPath: './sidebars.js',
+          editUrl: 'https://github.com/margo/operations/edit/main/governance-site/',
+          showLastUpdateTime: false,
+        },
+        blog: false,
+        theme: {
+          customCss: [
+            require.resolve('@fontsource/ibm-plex-sans/400.css'),
+            require.resolve('@fontsource/ibm-plex-sans/500.css'),
+            require.resolve('@fontsource/ibm-plex-sans/600.css'),
+            require.resolve('@fontsource/ibm-plex-sans/700.css'),
+            require.resolve('@fontsource/ibm-plex-mono/400.css'),
+            './src/css/custom.css',
+          ],
+        },
+      }),
+    ],
+  ],
+
+  themeConfig:
+    /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
+    ({
+      image: 'img/margo_white.svg',
+      colorMode: {defaultMode: 'light', respectPrefersColorScheme: true},
+      docs: {sidebar: {hideable: true, autoCollapseCategories: true}},
+      tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 3},
+      navbar: {
+        logo: {alt: 'Margo home', src: LOGO_WHITE},
+        title: 'Operations',
+        items: [
+          {to: '/docs/governance/overview', label: 'Governance', position: 'left', activeBaseRegex: '/docs/governance/'},
+          {to: '/docs/membership-agreement', label: 'Membership Agreement', position: 'left', activeBaseRegex: '/docs/membership-agreement'},
+          {to: '/docs/onboarding/joining', label: 'Joining and onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/'},
+          {to: '/docs/reference/faq', label: 'FAQ', position: 'left'},
+          {href: `${SITE}/about/members/join/`, label: 'Become a Member', position: 'right', className: 'navbar-cta'},
+          {href: 'https://github.com/margo', position: 'right', className: 'header-github-link', 'aria-label': 'Margo on GitHub'},
+        ],
+      },
+      footer: {
+        style: 'dark',
+        logo: {alt: 'Margo', src: LOGO_WHITE, href: SITE, width: 150},
+        links: [
+          {
+            title: 'Operations',
+            items: [
+              {label: 'Governance overview', to: '/docs/governance/overview'},
+              {label: 'Steering Committee', to: '/docs/governance/steering-committee'},
+              {label: 'Working Groups', to: '/docs/governance/working-groups'},
+              {label: 'Decision making', to: '/docs/governance/decision-making'},
+            ],
+          },
+          {
+            title: 'Membership',
+            items: [
+              {label: 'Membership Agreement guide', to: '/docs/membership-agreement'},
+              {label: 'What you sign', to: '/docs/membership-agreement/what-you-sign'},
+              {label: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
+              {label: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
+              {label: 'FAQ', to: '/docs/reference/faq'},
+            ],
+          },
+          {
+            title: 'Margo',
+            items: [
+              {label: 'margo.org', href: SITE},
+              {label: 'Documentation', href: 'https://docs.margo.org/'},
+              {label: 'Operations', href: 'https://operations.margo.org/'},
+              {label: 'GitHub', href: 'https://github.com/margo'},
+              {label: 'Trademark policy', href: 'https://jointdevelopment.org/policies/trademark-policy/'},
+            ],
+          },
+        ],
+        copyright: `Joint Development Foundation Projects, LLC, Margo Series. This guidance explains the Margo Membership Agreement; it is not legal advice and the executed agreement governs.`,
+      },
+      prism: {},
+    }),
+};
+
+module.exports = config;

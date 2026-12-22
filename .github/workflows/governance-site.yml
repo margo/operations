@@ -1,0 +1,43 @@
+name: Publish governance site
+
+# Builds the Docusaurus site in governance-site/ and publishes it into the
+# existing gh-pages branch at /margo-overview/governance/, which serves
+# https://operations.margo.org/margo-overview/governance/.
+# keep_files leaves every other page of operations.margo.org untouched.
+
+on:
+  push:
+    branches: [main]
+    paths: ['governance-site/**', '.github/workflows/governance-site.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: governance-site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: governance-site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: governance-site/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: governance-site/build
+          destination_dir: margo-overview/governance
+          keep_files: true
+          commit_message: 'Publish governance site'
