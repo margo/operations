@@ -13,7 +13,7 @@ Your organisation signs **one or two** documents in the package, depending on it
 | Linux Foundation membership (separate agreement) | ✅ Required | ✅ Required | — | — |
 | **Membership Agreement** (PDF pp. 2–3) | ✍️ Sign | ✍️ Sign | ✍️ Sign | — |
 | Project Charter (pp. 4–7) | Accepted by signing | Accepted by signing | Accepted by signing | — |
-| Working Group Charter(s) (pp. 8–11) | Accepted by Joining | Accepted by Joining | Accepted by Joining a designated WG | — |
+| Technical Working Group Charter (pp. 8–9) | Accepted by Joining | Accepted by Joining | Accepted by Joining a designated WG | — |
 | **Project Sponsorship Agreement** (pp. 18–19) | ✍️ Sign: US$75,000 a year | ✍️ Sign: US$25,000 a year | Not required ($0) | — |
 | **Non-Member Agreement** (Appendix C, p. 17) | — | — | — | ✍️ Sign |
 
@@ -58,7 +58,7 @@ The Linux Foundation countersigns. [Explained](sponsorship-agreement.md).
 ### What you do not sign
 
 - **Project Charter.** Binding through the Membership Agreement signature.
-- **Working Group Charters.** Binding when your organisation makes a Contribution to the group or adds its name to the group's member list ([TWG and MWG Charters](working-group-charters.md#how-you-become-bound)).
+- **Working Group Charters.** Binding when your organisation makes a Contribution to the group or adds its name to the group's member list ([Working Group Charter](working-group-charters.md#how-you-become-bound)).
 - **Appendices A and B.** They apply through the Working Group Charters, for the options each group selected.
 
 ## Signature checklist {#signature-checklist}

@@ -5,26 +5,25 @@ toc_max_heading_level: 3
 description: 'Copyright, patents, source code licensing and trademarks under the Margo Membership Agreement, and how contributing an existing project works.'
 ---
 
-The intellectual property terms are the part of the agreement that most needs your legal and IP team's attention. They are set **per Working Group**, in each Working Group Charter, from the options in [Appendix B](appendix-b-ip-options.md). They apply to your organisation, **and its Affiliates**, from the moment it Joins a Working Group.
+The intellectual property terms are the part of the agreement that most needs your legal and IP team's attention. They are set in the **Technical Working Group Charter**, from the options in [Appendix B](appendix-b-ip-options.md). They apply to your organisation, **and its Affiliates**, from the moment it Joins a Working Group.
 
 ## Summary
 
-| | Technical Working Group | Marketing Working Group |
-| --- | --- | --- |
-| **Specifications: copyright** | Open Web Foundation 0.9: each participant is deemed to have executed the **OWF CLA 0.9** for its Contributions | Creative Commons Attribution 4.0 (**CC BY 4.0**) for Contributions |
-| **Specifications: patents** | **OWFa 0.9**: royalty-free commitment on Approved Deliverables, with an [IP exclusion review](#ip-exclusion-review) | None selected |
-| **Source code** | **MIT License**, every contribution under the **Developer Certificate of Origin 1.1** | — |
-| **How contributions are authorised** | Membership Agreement, recorded in **LFX EasyCLA** ([below](#easycla)) | Membership Agreement |
+| | Technical Working Group |
+| --- | --- |
+| **Specifications: copyright** | Open Web Foundation 0.9: each participant is deemed to have executed the **OWF CLA 0.9** for its Contributions |
+| **Specifications: patents** | **OWFa 0.9**: royalty-free commitment on Approved Deliverables, with an [IP exclusion review](#ip-exclusion-review) |
+| **Source code** | **MIT License**, every contribution under the **Developer Certificate of Origin 1.1** |
+| **How contributions are authorised** | Membership Agreement, recorded in **LFX EasyCLA** ([below](#easycla)) |
 
 ## Who owns what {#who-owns-what}
 
-**As a rule, contributors keep the copyright in what they contribute.** None of the options selected for Margo's Working Groups transfers ownership of a Contribution to the Project. Instead, each contributor gives **licences**:
+**As a rule, contributors keep the copyright in what they contribute.** None of the options selected for the Technical Working Group transfers ownership of a Contribution to the Project. Instead, each contributor gives **licences**:
 
 | You contribute | You keep | You give |
 | --- | --- | --- |
 | Specification text to the TWG | Copyright ownership | A perpetual, worldwide, non-exclusive, royalty-free copyright licence under the OWF CLA 0.9 |
 | Source code to the TWG | Copyright ownership (and your copyright notices) | The code under the MIT License, with a DCO sign-off certifying you have the right to submit it |
-| Marketing material to the MWG | Copyright ownership | A CC BY 4.0 licence: anyone may reuse it with attribution |
 | An existing project or codebase | Copyright ownership, unless your legal teams agree otherwise separately | The licence for the Working Group it goes into (MIT for code) |
 
 :::info The Project does not take ownership of contributions
@@ -58,10 +57,6 @@ Margo records who may contribute to the specification through **[LFX EasyCLA](ht
 To check coverage or start the process, open a trivial pull request on [margo/EasyCLA](https://github.com/margo/EasyCLA). Individuals contributing on their own behalf, not for a member, sign the individual agreement (the [Non-Member Agreement](appendix-c-non-member.md)) through the same tool. Help: [operations@margo.org](mailto:operations@margo.org).
 
 The specification repository states that contributions to the draft specification are made under the [OWF CLA 0.9 Contribution Copyright Grant](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9).
-
-### Marketing Working Group: CC BY 4.0
-
-Contributions are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode): anyone may share and adapt them, including commercially, provided they give attribution.
 
 ### Submissions to other standards bodies
 

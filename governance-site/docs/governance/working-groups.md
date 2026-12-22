@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
-title: Working Groups
+title: Technical Working Group
 description: 'Margo''s chartered Working Groups, their scope, intellectual property terms and how to join them.'
 ---
 
-A Working Group is established by a **Working Group Charter**, which sets its scope, governance mode and intellectual property terms ([PC §6](../membership-agreement/project-charter.md#pc-6)). Margo has two chartered Working Groups, both operating in **Traditional Mode** under [Appendix A](../membership-agreement/appendix-a-governance.md).
+A Working Group is established by a **Working Group Charter**, which sets its scope, governance mode and intellectual property terms ([PC §6](../membership-agreement/project-charter.md#pc-6)). Margo's active Working Group is the **Technical Working Group**, operating in **Traditional Mode** under [Appendix A](../membership-agreement/appendix-a-governance.md).
 
 ## Who can take part
 
@@ -48,18 +48,6 @@ Your organisation becomes bound by a Working Group Charter when it **makes a Con
 - Resolve technical conflicts and handle objections.
 - Track implementation and report progress to the Steering Committee.
 - Provide training and mentorship for adopters.
-
-## Marketing Working Group
-
-**Scope.** Marketing oversight in support of Margo's mission: marketing content for launch activities and public communications (press material, website content, social media and events), plus demand generation, market analysis, promotion and branding.
-
-| Term | Selection | Explained |
-| --- | --- | --- |
-| Governance mode | Traditional Mode (Appendix A) | [Appendix A](../membership-agreement/appendix-a-governance.md) |
-| Copyright | Creative Commons Attribution 4.0 | [IP: copyright](../membership-agreement/intellectual-property.md#copyright) |
-| Patents | None selected | |
-
-The Sounding Board is led from the Marketing Working Group; see [Sounding Board](focus-groups.md#sounding-board).
 
 ## Creating a new Working Group
 

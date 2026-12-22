@@ -51,7 +51,6 @@ The [Code of Conduct](../membership-agreement/project-charter.md#pc-15) applies 
 | Technical WG repository (agendas, minutes) | [margo/technical-wg](https://github.com/margo/technical-wg) |
 | Published documentation | [docs.margo.org](https://docs.margo.org/) |
 | Roadmap | [margo.github.io/project-dashboard](https://margo.github.io/project-dashboard/) |
-| Focus Groups | [Focus Groups](../governance/focus-groups.md) |
 
 ## Remember
 

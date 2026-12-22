@@ -7,7 +7,7 @@ description: 'How Margo is organised, the legal framework it operates under, and
 
 import OrgChart from '@site/src/components/OrgChart';
 
-Margo is governed by its members through a **Steering Committee**, with technical and marketing work carried out in chartered **Working Groups** and time-bound **Focus Groups**. Authority for all of this comes from one document set: the [Margo Membership Agreement package](../membership-agreement/index.md).
+Margo is governed by its members through a **Steering Committee**. Technical work is carried out in the **Technical Working Group**, currently Margo's only active Working Group. Authority for all of this comes from one document set: the [Margo Membership Agreement package](../membership-agreement/index.md).
 
 ## The legal framework
 
@@ -28,13 +28,6 @@ Margo is governed by its members through a **Steering Committee**, with technica
 | [Steering Committee](steering-committee.md) | One designated participant per Steering Member | Governs the Project, coordinates Working Groups, manages assets and approves deliverables | [MA §3](../membership-agreement/membership-agreement-form.md#ma-3), [PC §3](../membership-agreement/project-charter.md#pc-3) |
 | [Chairperson](steering-committee.md#chairperson) | Elected by the Steering Committee | Leads the Steering Committee, runs meetings and votes, manages finance, tracks Working Group progress | [PC §3.2](../membership-agreement/project-charter.md#pc-3) |
 | [Technical Working Group](working-groups.md#technical-working-group) | Steering, General and designated Contributor Members that Join it | The specification, the open-source reference implementation and the compliance framework | [TWG Charter](../membership-agreement/working-group-charters.md#technical-working-group-charter) |
-| [Marketing Working Group](working-groups.md#marketing-working-group) | Members that Join it | Launch and public communications, website, events, brand | [MWG Charter](../membership-agreement/working-group-charters.md#marketing-working-group-charter) |
-| [Focus Groups](focus-groups.md) | Working Group participants | Specific, time-bound technical topics under the Technical Working Group | Operational practice under the TWG |
-| [Sounding Board](focus-groups.md#sounding-board) | End users and members | Brings end-user pain points into the work | Operational practice |
-
-:::note Chartered versus operational
-Steering Committee and Working Group powers are set by the agreement and can only be changed through it. Focus Groups and the Sounding Board are ways of organising work *within* a Working Group or under the Steering Committee; they do not have separate legal standing and their outputs become deliverables only through the [Working Group approval process](decision-making.md#from-draft-to-approved-deliverable).
-:::
 
 ## Principles
 

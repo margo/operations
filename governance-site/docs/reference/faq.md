@@ -70,7 +70,7 @@ Delaware law, with Delaware courts. [PC §17](../membership-agreement/project-ch
 <details>
 <summary>Who owns the copyright in what we contribute?</summary>
 
-You do. Margo's Working Groups use licences, not assignment: OWF CLA 0.9 for specification text, MIT for code and CC BY 4.0 for marketing material. [Who owns what](../membership-agreement/intellectual-property.md#who-owns-what)
+You do. Margo's Working Groups use licences, not assignment: OWF CLA 0.9 for specification text and MIT for code. [Who owns what](../membership-agreement/intellectual-property.md#who-owns-what)
 
 </details>
 
@@ -84,7 +84,7 @@ As a rule, yes: the copyright stays with the donor and the project is contribute
 <details>
 <summary>What patent commitment do we make?</summary>
 
-In the Technical Working Group, the Open Web Foundation Agreement 0.9: a royalty-free commitment for claims necessary to implement Approved Deliverables (the current and one prior version). The Marketing Working Group has no patent mode. [Patents](../membership-agreement/intellectual-property.md#patents)
+In the Technical Working Group, the Open Web Foundation Agreement 0.9: a royalty-free commitment for claims necessary to implement Approved Deliverables (the current and one prior version). [Patents](../membership-agreement/intellectual-property.md#patents)
 
 </details>
 

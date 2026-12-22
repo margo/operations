@@ -10,7 +10,7 @@ This guide brings together three things a member organisation needs:
 
 | Section | What it answers |
 | --- | --- |
-| [Governance](governance/overview.md) | Who governs Margo, how Working Groups and Focus Groups are organised, and how decisions are made. |
+| [Governance](governance/overview.md) | Who governs Margo, how the Technical Working Group is organised, and how decisions are made. |
 | [Membership Agreement](membership-agreement/index.md) | What the agreement package contains, what your organisation signs, the intellectual property terms, and an explanation of every clause. |
 | [Joining and onboarding](onboarding/joining.md) | The steps from first contact to active member, the membership levels and fees, and how participants get access. |
 

@@ -63,7 +63,6 @@ The PDF is the authoritative text: **JDF 5.0.1, Margo 1.0, dated 19 March 2024**
 | [Membership Agreement](membership-agreement-form.md) | Records Margo's selections and makes your organisation a member at a chosen level | Every member | **Yes, by every member** | 2–3 |
 | [Project Charter](project-charter.md) | Governance and legal terms for the Project and the Steering Committee | Every member | Accepted by signing the Membership Agreement | 4–7 |
 | [Technical Working Group Charter](working-group-charters.md#technical-working-group-charter) | Scope and IP terms for the TWG | Members that Join the TWG | Accepted by contributing or joining the member list | 8–9 |
-| [Marketing Working Group Charter](working-group-charters.md#marketing-working-group-charter) | Scope and IP terms for the MWG | Members that Join the MWG | As above | 10–11 |
 | [Appendix A: Traditional Mode Governance](appendix-a-governance.md) | Working Group chairs, decisions, the deliverable process | Working Group participants | No | 12–13 |
 | [Appendix B: IP Policy Options](appendix-b-ip-options.md) | The copyright and patent options a Working Group can select | Participants, for the options selected | No | 14–16 |
 | [Appendix C: Non-Member Agreement](appendix-c-non-member.md) | Terms for non-members invited to take part or give feedback | Non-members | **Yes, by the non-member** | 17 |

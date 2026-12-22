@@ -53,7 +53,6 @@ The Chairperson may delegate responsibilities. The Steering Committee may approv
 | Chair | Bart Nieuwborg | Rockwell Automation |
 | Vice Chair | TO CONFIRM | TO CONFIRM |
 | Technical Working Group Chair | Armand Craig (TO CONFIRM current) | Rockwell Automation |
-| Marketing Working Group Chair | TO CONFIRM | TO CONFIRM |
 
 Contact the leadership through [operations@margo.org](mailto:operations@margo.org).
 

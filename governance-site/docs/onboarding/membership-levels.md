@@ -27,11 +27,10 @@ Margo has three membership levels. Their rights come from the [Project Charter �
 | Join Working Groups and project discussions | ✅ | ✅ | ✅ |
 | Adopt or implement Margo deliverables; early access to Margo programmes | ✅ | ✅ | ✅ |
 | Membership press release | ✅ | ✅ | — |
-| Marketing committee participation and speaking opportunities | ✅ | ✅ | — |
+| Speaking opportunities for the project | ✅ | ✅ | — |
 | Chair or co-chair Working Groups | ✅ | ✅ | — |
 | LFX member engagement tools; event and training discounts | ✅ | ✅ | — |
 | Steering Committee participation | ✅ | — | — |
-| Seat on the Product Management Group | ✅ | — | — |
 | Inclusion in other Margo press releases; media quote opportunities | ✅ | — | — |
 | Propose new Working Groups or deliverables | ✅ | — | — |
 

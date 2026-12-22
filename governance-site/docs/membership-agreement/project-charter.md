@@ -176,7 +176,7 @@ The Project may have several Working Groups, each operating under its own Workin
 
 <span class="label">What it means for you</span>
 
-Margo has two: the [Technical and Marketing Working Groups](working-group-charters.md).
+Margo's active Working Group is the [Technical Working Group](working-group-charters.md).
 
 </details>
 

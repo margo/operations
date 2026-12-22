@@ -18,7 +18,7 @@ const ABOUT = [
 ];
 
 const SECTIONS = [
-  {kicker: 'Governance', title: 'How Margo is organised', description: 'Steering Committee, Working Groups, Focus Groups and the Sounding Board, and how they fit together.', to: '/docs/governance/overview'},
+  {kicker: 'Governance', title: 'How Margo is organised', description: 'Steering Committee, Working Groups, the Technical Working Group, and how they fit together.', to: '/docs/governance/overview'},
   {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Approved Deliverable.', to: '/docs/governance/decision-making'},
   {kicker: 'Membership Agreement', title: 'Understanding the agreement', description: 'What the package contains and how its documents relate. Signed as is, by every member.', to: '/docs/membership-agreement'},
   {kicker: 'Membership Agreement', title: 'What you sign', description: 'Which pages your organisation signs, what is accepted by joining a Working Group, and a signature checklist.', to: '/docs/membership-agreement/what-you-sign'},
