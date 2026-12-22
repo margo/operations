@@ -5,9 +5,11 @@ sidebar_position: 1
 description: 'What the Margo Membership Agreement contains, how it is signed, and why it is signed as is.'
 ---
 
-import JoinLinks from '@site/src/components/JoinLinks';
+<Summary>
 
-Every organisation joins Margo by signing the **Margo Membership Agreement**: one Joint Development Foundation package that sets membership rights, governance, IP terms and fees.
+Every organisation joins Margo by signing the **Margo Membership Agreement**: one package that sets membership rights, governance, IP terms and fees. It is signed **as is**, by your signatory and then the **Margo Chair**.
+
+</Summary>
 
 <JoinLinks />
 
@@ -21,22 +23,24 @@ Margo does not accept edits, redlines, riders, side letters or supplementary agr
 
 </div>
 
-- **Why:** the charters create mutual IP commitments between all members. A variation for one would change what every other member and implementer receives.
-- **What you can do:** ask questions ([membership@margo.org](mailto:membership@margo.org)); choose your level; decide whether to Join the TWG; file [patent Exclusion Notices](intellectual-property.md#patent-exclusions); mark material *not a contribution* in writing ([Appendix A §5.2](appendix-a-governance.md#a-5)).
-- **Anything else** (for example transferring ownership of an existing codebase) is a separate arrangement between legal teams and does not modify the agreement. [More](intellectual-property.md#contributing-an-existing-project)
+<Cards cols={3} items={[
+  {icon: '🤝', title: 'Why', text: 'The charters create mutual IP commitments. A variation for one member changes what every other member and implementer receives.'},
+  {icon: '✅', title: 'What you can do', text: 'Ask questions · choose your level · decide whether to Join the TWG · file patent Exclusion Notices · mark material not a contribution.'},
+  {icon: '📎', title: 'Anything else', text: 'For example transferring ownership of a codebase: a separate arrangement between legal teams. It does not modify the agreement.', to: '/docs/membership-agreement/intellectual-property#contributing-an-existing-project'},
+]} />
 
 ## How signing works {#how-signing-works}
 
-Two parties sign: **your organisation**, through its nominated signatory, and **the Project**, through the **Margo Chair** (signature page, PDF p. 3).
+<Flow label="How signing works" steps={[
+  {title: 'Review', who: 'You', text: 'Legal review of the non-executable copy'},
+  {title: 'Apply', who: 'You', text: 'LFX AutoJoin; name your signatory'},
+  {title: 'Application reviewed', who: 'Margo PM', text: 'Triggers DocuSign'},
+  {title: 'Sign', who: 'Your signatory', text: 'As is'},
+  {title: 'Countersign', who: 'Margo Chair', text: 'Your one-year term starts'},
+  {title: 'Onboarding', who: 'Margo PM', text: 'Notified when fully executed'},
+]} />
 
-1. **Review** the non-executable agreement with your legal team.
-2. **Apply** through LFX AutoJoin, naming your authorised signatory.
-3. **Application reviewed** by the Margo PM, which triggers a DocuSign envelope to your signatory.
-4. **Sign**, as is.
-5. **Countersign:** the Margo Chair signs for the Project. Your one-year term starts ([PC §8.1](project-charter.md#pc-8)).
-6. **Fully executed:** the Linux Foundation and the Margo PM are notified and onboarding starts.
-
-Steering and General Members also sign the **Project Sponsorship Agreement**, countersigned by the Linux Foundation. Details: [How joining works](../onboarding/joining.md).
+Steering and General Members also sign the **Sponsorship Agreement**, countersigned by the Linux Foundation. [Full joining steps](../onboarding/joining.md)
 
 ## The package
 

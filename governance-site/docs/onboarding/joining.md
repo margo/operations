@@ -5,9 +5,12 @@ description: 'The steps from application to active member, and who owns each.'
 ---
 
 import JoiningFlow from '@site/src/components/JoiningFlow';
-import JoinLinks from '@site/src/components/JoinLinks';
 
-Most of the elapsed time is your own legal review, so share the [agreement guide](../membership-agreement/index.md) early.
+<Summary>
+
+Apply in LFX; the agreement is signed by your signatory and then the Margo Chair; the Margo PM onboards you. Most of the elapsed time is your own legal review, so share the [agreement guide](../membership-agreement/index.md) early.
+
+</Summary>
 
 <JoinLinks />
 

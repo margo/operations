@@ -8,7 +8,14 @@ description: 'The Margo Membership Agreement form, section by section, including
 
 The Membership Agreement is the short form that records the choices made for Margo and that every member signs. Signing it binds your organisation to the [Project Charter](project-charter.md) and to the terms of any [Working Group Charter](working-group-charters.md) it Joins.
 
-<span class="clause-ref">MA</span> = Membership Agreement. Open a card to read the explanation.
+<Facts items={[
+  {value: 'Margo', label: 'Project', note: 'JDF Projects, LLC, Margo Series'},
+  {value: 'Steering Members', label: 'Designate SC seats', note: 'one each'},
+  {value: 'LF + Sponsorship', label: 'Funding model', note: 'Steering and General'},
+  {value: 'Margo Chair', label: 'Countersigns', note: 'for the Project'},
+]} />
+
+<span class="clause-ref">MA</span> = Membership Agreement. Open a card for the explanation.
 
 ## Getting Started (page 1) {#getting-started}
 

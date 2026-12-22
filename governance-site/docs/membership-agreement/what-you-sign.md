@@ -4,17 +4,19 @@ sidebar_position: 2
 description: 'Which documents your organisation signs, field by field, and a pre-signature checklist.'
 ---
 
-You sign **one or two** documents, depending on your level. The rest binds you by reference or when you Join the TWG.
+<Summary>
 
-| Document | Steering | General | Contributor |
-| --- | :---: | :---: | :---: |
-| Linux Foundation membership (Silver or above, separate) | Required | Required | — |
-| **Membership Agreement** (PDF pp. 2–3) | ✍️ Sign | ✍️ Sign | ✍️ Sign |
-| Project Charter (pp. 4–7) | By signing | By signing | By signing |
-| TWG Charter (pp. 8–9) | By Joining | By Joining | By Joining, if designated |
-| **Project Sponsorship Agreement** (pp. 18–19) | ✍️ Sign (US$75,000/yr) | ✍️ Sign (US$25,000/yr) | — |
+You sign **one or two** documents, depending on your level. Everything else binds you by reference or when you Join the TWG.
 
-Non-members taking part sign the [Non-Member Agreement](appendix-c-non-member.md) instead. Sources: [MA §5](membership-agreement-form.md#ma-5), [Sponsorship Agreement](sponsorship-agreement.md#fees).
+</Summary>
+
+<Cards cols={3} items={[
+  {icon: '🔷', title: 'Steering Member', points: ['✍️ Membership Agreement', '✍️ Sponsorship Agreement (US$75,000/yr)', 'Linux Foundation Silver membership']},
+  {icon: '🔹', title: 'General Member', points: ['✍️ Membership Agreement', '✍️ Sponsorship Agreement (US$25,000/yr)', 'Linux Foundation Silver membership']},
+  {icon: '⚪', title: 'Contributor', points: ['✍️ Membership Agreement', 'No fee, no LF membership']},
+]} />
+
+The **Project Charter** binds you when you sign. The **TWG Charter** binds you when you Join the TWG. Non-members taking part sign the [Non-Member Agreement](appendix-c-non-member.md).
 
 ## Membership Agreement signature page {#signature-page}
 

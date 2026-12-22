@@ -8,6 +8,13 @@ description: 'The Margo Project Charter, section by section: membership levels, 
 
 The Project Charter sets the governance and legal terms for Margo and its Steering Committee. Every member is bound by it through the Membership Agreement; it is not signed separately.
 
+<Facts items={[
+  {value: '1 year', label: 'Term', note: 'renews automatically'},
+  {value: '30 days', label: 'Non-renewal notice'},
+  {value: '¾', label: 'Supermajority', note: 'of eligible members'},
+  {value: 'Delaware', label: 'Governing law'},
+]} />
+
 <span class="clause-ref">PC</span> = Project Charter. Capitalised terms are defined in [§18](#pc-18).
 
 ## Preamble {#pc-preamble}

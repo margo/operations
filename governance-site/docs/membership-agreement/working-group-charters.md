@@ -14,14 +14,12 @@ By **making a Contribution** to a Working Group, or **adding its name to the Wor
 
 ## At a glance {#at-a-glance}
 
-| Term | Technical Working Group |
-| --- | --- |
-| Deliverables | Specifications and source code |
-| Mode | Traditional Mode |
-| Copyright | Open Web Foundation 0.9 |
-| Patents | OWFa 0.9 Mode |
-| Source code | MIT License + DCO 1.1 |
-| Non-members | With WG approval and Appendix C |
+<Facts items={[
+  {value: 'Traditional', label: 'Mode', note: 'Appendix A governance'},
+  {value: 'OWF 0.9', label: 'Copyright'},
+  {value: 'OWFa 0.9', label: 'Patents'},
+  {value: 'MIT + DCO', label: 'Source code'},
+]} />
 
 The agreement package also contains a Marketing Working Group Charter (PDF pages 10–11). That group is not currently active, so it is not covered in this guide.
 

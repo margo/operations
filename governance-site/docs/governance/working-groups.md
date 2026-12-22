@@ -4,46 +4,51 @@ title: Technical Working Group
 description: 'Scope, IP terms and participation rules of the Technical Working Group.'
 ---
 
-The Technical Working Group (TWG) is Margo's only active Working Group. It operates under its [Working Group Charter](../membership-agreement/working-group-charters.md) in **Traditional Mode** ([Appendix A](../membership-agreement/appendix-a-governance.md)).
+<Summary>
 
-## Scope
+The Technical Working Group (TWG) is Margo's only active Working Group. It builds the specification, reference implementation and compliance tooling under its [charter](../membership-agreement/working-group-charters.md), in Traditional Mode ([Appendix A](../membership-agreement/appendix-a-governance.md)).
 
-Edge interoperability across automation vendors, system integrators and platform providers. The TWG develops and maintains:
+</Summary>
 
-- the **Margo specification** (open interoperability standards);
-- the **open-source reference implementation**;
-- a **compliance framework**, process and tooling;
-- education and training for adopters.
+## What it delivers
+
+<Cards cols={4} items={[
+  {icon: '📘', title: 'Specification', text: 'Open interoperability standards for the industrial edge.'},
+  {icon: '🧪', title: 'Reference implementation', text: 'Open-source code-first sandbox.'},
+  {icon: '✅', title: 'Compliance framework', text: 'Process and tooling for conformance.'},
+  {icon: '🎓', title: 'Education', text: 'Training for adopters.'},
+]} />
 
 ## IP terms
 
-| | Selection | Detail |
-| --- | --- | --- |
-| Copyright | Open Web Foundation 0.9 (OWF CLA 0.9) | [Copyright](../membership-agreement/intellectual-property.md#copyright) |
-| Patents | Open Web Foundation Agreement 0.9 | [Patents](../membership-agreement/intellectual-property.md#patents) |
-| Source code | MIT License + Developer Certificate of Origin 1.1 | [Source code](../membership-agreement/intellectual-property.md#source-code) |
+<Facts items={[
+  {value: 'OWF CLA 0.9', label: 'Copyright', note: 'You keep ownership'},
+  {value: 'OWFa 0.9', label: 'Patents', note: 'Royalty-free, with exclusions'},
+  {value: 'MIT + DCO', label: 'Source code', note: 'Sign off every commit'},
+]} />
+
+[Intellectual property in detail](../membership-agreement/intellectual-property.md)
 
 ## Who can take part
 
-| Level | Participation | Source |
-| --- | --- | --- |
-| Steering, General | Full, with votes | [PC §2.1–2.2](../membership-agreement/project-charter.md#pc-2) |
-| Contributor | If the Steering Committee designates the TWG; no Supermajority vote | [PC §2.3](../membership-agreement/project-charter.md#pc-2) |
-| Non-member | With TWG approval and a signed [Non-Member Agreement](../membership-agreement/appendix-c-non-member.md) | [TWG Charter §3](../membership-agreement/working-group-charters.md#technical-working-group-charter) |
+| Level | Participation |
+| --- | --- |
+| Steering, General | Full, with votes ([PC §2](../membership-agreement/project-charter.md#pc-2)) |
+| Contributor | If designated by the Steering Committee; no Supermajority vote |
+| Non-member | With TWG approval and a signed [Non-Member Agreement](../membership-agreement/appendix-c-non-member.md) |
 
 :::warning Joining is a legal act
-Your organisation is bound by the TWG Charter, including its IP terms, as soon as it **contributes** or **adds its name to the member list** ([PC §18.6](../membership-agreement/project-charter.md#pc-18)). Have your IP team review the [terms](../membership-agreement/intellectual-property.md) first.
+Your organisation is bound by the TWG Charter as soon as it **contributes** or **joins the member list** ([PC §18.6](../membership-agreement/project-charter.md#pc-18)).
 :::
 
-## How the TWG works
+## How a specification is approved
 
-- Decides by consensus; otherwise by Supermajority of eligible Steering and General Members. [Decision making](decision-making.md)
-- Takes specifications from Pre-Draft to Approved Deliverable, with an [IP exclusion review](../membership-agreement/intellectual-property.md#ip-exclusion-review) before Draft.
-- Reports progress to the Steering Committee.
-- Chair: see [Leadership](overview.md#leadership).
+<Flow label="Specification approval" steps={[
+  {title: 'Pre-Draft', who: 'TWG Chair'},
+  {title: 'IP exclusion review', who: 'Each participant', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
+  {title: 'Draft Deliverable', who: 'TWG'},
+  {title: 'WG Approved', who: 'TWG'},
+  {title: 'Approved Deliverable', who: 'Steering Committee'},
+]} />
 
-Repositories, releases and how to contribute: [Technical orientation](../onboarding/technical-orientation.md).
-
-## New Working Groups
-
-A new group needs its own charter, approved by the Steering Committee, with at least two participants, a chair, and copyright and patent modes chosen before drafting starts ([Appendix A §1–2](../membership-agreement/appendix-a-governance.md#a-1)).
+Detail: [Decision making](decision-making.md) · Repositories and how to contribute: [Technical orientation](../onboarding/technical-orientation.md)

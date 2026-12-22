@@ -4,7 +4,19 @@ title: After you join
 description: 'Getting each participant access: registration, EasyCLA, LFX and community channels.'
 ---
 
-When the agreement is fully executed, the Margo PM sends a welcome email. Each participant then:
+<Summary>
+
+When the agreement is fully executed, the Margo PM sends a welcome email. Each person who will take part then completes five steps.
+
+</Summary>
+
+<Flow label="Participant onboarding" steps={[
+  {title: 'Register', text: 'Registration form; GitHub invite', to: '#1-registers'},
+  {title: 'EasyCLA', text: 'Authorised by your CLA Manager', to: '#2-gets-authorised-in-easycla'},
+  {title: 'Linux Foundation ID', text: 'For mailing lists and LFX', to: '#3-creates-a-linux-foundation-id'},
+  {title: 'Join channels', text: 'Lists, Discourse, GitHub, events', to: '#4-joins-the-channels'},
+  {title: 'Get oriented', text: 'Releases, repos, contributing', to: '/docs/onboarding/technical-orientation'},
+]} />
 
 ## 1. Registers
 
@@ -40,8 +52,10 @@ Read [Technical orientation](technical-orientation.md): what Margo delivers, rel
 
 ## Remember
 
-- **Not confidential, not public** ([PC §11](../membership-agreement/project-charter.md#pc-11)).
-- **No pricing, market or customer discussions** ([PC §13](../membership-agreement/project-charter.md#pc-13)).
-- **Attend:** voting eligibility needs 50% attendance of the last four meetings ([Decision making](../governance/decision-making.md#consensus-then-supermajority)).
+<Cards cols={3} items={[
+  {icon: '🔓', title: 'Not confidential, not public', text: 'Bring nothing confidential; publish nothing unapproved.', to: '/docs/membership-agreement/project-charter#pc-11'},
+  {icon: '🚫', title: 'Antitrust', text: 'No pricing, market or customer discussions.', to: '/docs/membership-agreement/project-charter#pc-13'},
+  {icon: '🗓️', title: 'Attend', text: 'Voting needs 50% attendance of the last four meetings.', to: '/docs/governance/decision-making'},
+]} />
 
 **Help:** [operations@margo.org](mailto:operations@margo.org) (general, GitHub access and training) · [membership@margo.org](mailto:membership@margo.org) (membership, contacts, invoices)

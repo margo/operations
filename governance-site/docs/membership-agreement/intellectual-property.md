@@ -5,16 +5,18 @@ toc_max_heading_level: 3
 description: 'Copyright, patents, source code, EasyCLA, the IP exclusion review and donating an existing project.'
 ---
 
-IP terms are set by the [Technical Working Group Charter](working-group-charters.md). They bind your organisation **and its Affiliates** from the moment it Joins the TWG.
+<Summary>
 
-## Summary
+You **keep ownership** of what you contribute and grant **licences**. The terms come from the [TWG Charter](working-group-charters.md) and bind your organisation **and its Affiliates** once it Joins the TWG.
 
-| | Term | Effect |
-| --- | --- | --- |
-| Specification copyright | **OWF CLA 0.9** | You keep ownership and license your contributions |
-| Specification patents | **OWFa 0.9** | Royalty-free commitment on Approved Deliverables, unless excluded |
-| Source code | **MIT License + DCO 1.1** | You keep ownership; code is MIT-licensed |
-| Authorisation | **LFX EasyCLA** | Your CLA Manager authorises each contributor |
+</Summary>
+
+<Facts items={[
+  {value: 'OWF CLA 0.9', label: 'Specification copyright', note: 'Copyright licence; you keep ownership'},
+  {value: 'OWFa 0.9', label: 'Specification patents', note: 'Royalty-free unless excluded'},
+  {value: 'MIT + DCO', label: 'Source code', note: 'Sign off every commit'},
+  {value: 'EasyCLA', label: 'Authorisation', note: 'CLA Manager approves contributors'},
+]} />
 
 ## Who owns what {#who-owns-what}
 
@@ -39,9 +41,12 @@ TO CONFIRM: how copyright in the compiled specification is recorded.
 
 Contributions to the specification are checked by **[LFX EasyCLA](https://easycla.lfx.linuxfoundation.org)**. For members, the corporate CLA *is* the Membership Agreement; nothing more to sign.
 
-1. Your organisation names a **CLA Manager**.
-2. The CLA Manager authorises contributors (by email, GitHub account or domain) in the EasyCLA console.
-3. EasyCLA checks every pull request and blocks the merge if the contributor is not covered.
+<Flow label="EasyCLA" steps={[
+  {title: 'Name a CLA Manager', who: 'Your organisation'},
+  {title: 'Authorise contributors', who: 'CLA Manager', text: 'By email, GitHub account or domain'},
+  {title: 'Open a pull request', who: 'Contributor'},
+  {title: 'EasyCLA check', who: 'Automatic', text: 'Blocks the merge if not covered'},
+]} />
 
 Check coverage by opening a trivial pull request on [margo/EasyCLA](https://github.com/margo/EasyCLA). Individuals contributing for themselves sign the individual agreement there. Help: [operations@margo.org](mailto:operations@margo.org).
 
@@ -72,13 +77,13 @@ On Joining the TWG, your organisation is bound by the **[OWFa 0.9](https://www.o
 
 Margo holds an **IP exclusion review before a specification moves from Pre-Draft to Draft Deliverable**, so exclusions are raised while the content can still change.
 
-| Step | Action |
-| --- | --- |
-| 1. Notice | TWG Chair announces the Pre-Draft and the closing date |
-| 2. Review | Each participant checks the content with patent counsel |
-| 3. Exclusions | Written Exclusion Notices to the TWG Chair before the close |
-| 4. Publication | Project Chair publishes notices received |
-| 5. Decision | TWG decides on Draft status |
+<Flow label="IP exclusion review" steps={[
+  {title: 'Notice', who: 'TWG Chair', text: 'Pre-Draft and closing date announced'},
+  {title: 'Review', who: 'Each participant', text: 'Check content with patent counsel'},
+  {title: 'Exclusions', who: 'Each participant', text: 'Written notice to TWG Chair before close'},
+  {title: 'Publication', who: 'Project Chair', text: 'Notices published'},
+  {title: 'Decision', who: 'TWG', text: 'Pre-Draft becomes Draft'},
+]} />
 
 Your TWG representative and patent counsel should watch for the notice. TO CONFIRM: window length, notice channel, and whether a second review precedes Steering Committee approval.
 

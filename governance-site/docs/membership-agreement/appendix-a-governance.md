@@ -6,7 +6,15 @@ toc_max_heading_level: 2
 description: 'How Margo Working Groups are chaired, make decisions, and take a deliverable from Pre-Draft to publication.'
 ---
 
-Appendix A governs both Margo Working Groups. It mirrors the Steering Committee rules and adds the **deliverable development process**.
+Appendix A governs the Technical Working Group: its chair, decisions and the **deliverable development process**.
+
+<Flow label="Deliverable process" steps={[
+  {title: 'Pre-Draft', who: 'WG Chair designates'},
+  {title: 'Draft Deliverable', who: 'WG approves'},
+  {title: 'WG Approved', who: 'WG'},
+  {title: 'Approved Deliverable', who: 'Steering Committee'},
+  {title: 'Publication', who: 'Project Chair'},
+]} />
 
 ## §1 Working Group Chair {#a-1}
 

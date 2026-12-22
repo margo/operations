@@ -6,7 +6,14 @@ toc_max_heading_level: 2
 description: 'The directed fund agreement between paying Margo members and the Linux Foundation: fees, invoicing, refunds and termination.'
 ---
 
-Margo's funds are held in a **Linux Foundation directed fund**, managed by the Linux Foundation and applied as the Steering Committee directs. Each paying member (a *Fund Participant*) signs this agreement **directly with the Linux Foundation**.
+Margo's funds are held in a **Linux Foundation directed fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**.
+
+<Facts items={[
+  {value: 'US$75k / 25k / 0', label: 'Steering / General / Contributor'},
+  {value: '30 days', label: 'Payment due'},
+  {value: 'Non-refundable', label: 'Fees'},
+  {value: '9% / 6%', label: 'LF G&A fee', note: 'first US$1M / above'},
+]} />
 
 ## §1 Membership {#sa-1}
 

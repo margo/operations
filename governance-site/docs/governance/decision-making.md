@@ -6,58 +6,59 @@ description: 'Consensus, Supermajority votes, notice, appeals and the deliverabl
 
 ## Consensus, then Supermajority
 
-The Steering Committee and the TWG decide by **consensus**. Only if that fails do they vote, by **Supermajority**: at least **three quarters** of eligible voters ([PC §4.1](../membership-agreement/project-charter.md#pc-4), [§18.10](../membership-agreement/project-charter.md#pc-18); [Appendix A §3.1](../membership-agreement/appendix-a-governance.md#a-3)).
+<Decision
+  start="A decision is needed"
+  question="Is there consensus?"
+  yes="Decided"
+  no="Supermajority vote"
+  question2="Do ¾ of eligible voters vote yes?"
+  yes2="Approved"
+  no2="Not approved"
+/>
 
 | | Rule |
 | --- | --- |
-| Steering Committee voters | Steering Members |
-| TWG voters | Steering and General Members that have Joined. Contributors do not vote. |
-| Eligibility | Attended at least 50% of the group's last 4 meetings (waived until 4 have been held) |
-| Votes per organisation | One |
+| Who votes | Steering Committee: Steering Members. TWG: Steering and General Members that have Joined (not Contributors). |
+| Who is eligible | Attended 50% of the group's last 4 meetings (waived until 4 have been held) |
+| Votes | One per organisation |
 | Base | Eligible voters, not those present |
 
-**Example.** Nine Steering and General Members have Joined the TWG; eight meet the attendance rule. A vote needs **6 yes votes** (¾ of 8).
+**Example:** 9 members have Joined the TWG and 8 meet the attendance rule, so a vote needs **6 yes votes**.
 
-## Notice and electronic votes
+Sources: [PC §4.1](../membership-agreement/project-charter.md#pc-4), [§18.10](../membership-agreement/project-charter.md#pc-18); [Appendix A §3.1](../membership-agreement/appendix-a-governance.md#a-3).
 
-| | Minimum |
-| --- | --- |
-| In-person meeting | 30 days' written notice |
-| Teleconference | 7 days' notice for the first of a recurring series |
-| Electronic vote | Yes/no ballot, open at least 7 days, no notice needed |
-| Waiver | Unanimous consent of eligible members |
+## Notice
 
-Sources: [PC §4.3](../membership-agreement/project-charter.md#pc-4); [Appendix A §3.3](../membership-agreement/appendix-a-governance.md#a-3).
+<Facts items={[
+  {value: '30 days', label: 'In-person meeting'},
+  {value: '7 days', label: 'Teleconference', note: 'first of a recurring series'},
+  {value: '7 days', label: 'Electronic ballot', note: 'minimum open, yes/no only'},
+  {value: 'Unanimous', label: 'To waive notice', note: 'of eligible members'},
+]} />
 
 ## Appeals
 
-Appeal in writing: Steering Committee decisions to the Chair, TWG decisions to the TWG Chair. Appeals are considered in good faith and answered in writing ([PC §4.2](../membership-agreement/project-charter.md#pc-4); [Appendix A §3.2](../membership-agreement/appendix-a-governance.md#a-3)).
+Appeal **in writing** to the Chair (Steering Committee decisions) or TWG Chair (TWG decisions); answered in writing ([PC §4.2](../membership-agreement/project-charter.md#pc-4)).
 
 ## From draft to Approved Deliverable
 
-| Stage | Trigger | Decides |
-| --- | --- | --- |
-| 1. Pre-Draft | Any participant submits a draft | TWG Chair |
-| *IP exclusion review (Margo practice)* | Participants check the content and file any Exclusion Notices. [How](../membership-agreement/intellectual-property.md#ip-exclusion-review) | Each participant |
-| 2. Draft Deliverable | TWG approval; becomes the basis for further work | TWG |
-| 3. Working Group Approved | Scope objectives met | TWG |
-| 4. Approved Deliverable | Presented by the Project Chair | Steering Committee |
-| 5. Publication | Published with its licensing terms | Project Chair |
+<Flow label="Deliverable path" steps={[
+  {title: 'Pre-Draft', who: 'TWG Chair', text: 'Any participant submits'},
+  {title: 'IP exclusion review', who: 'Margo practice', text: 'File Exclusion Notices', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
+  {title: 'Draft Deliverable', who: 'TWG', text: 'Basis for further work'},
+  {title: 'WG Approved', who: 'TWG', text: 'Scope objectives met'},
+  {title: 'Approved Deliverable', who: 'Steering Committee', text: 'Patent commitments attach'},
+  {title: 'Published', who: 'Project Chair', text: 'With licensing terms'},
+]} />
 
-Source: [Appendix A §4](../membership-agreement/appendix-a-governance.md#a-4).
-
-:::tip Why the stages matter
-Patent commitments attach at **Approved Deliverable**. Exclusions must be filed before then. A member that leaves stays bound for content in Draft Deliverables 45 days before its departure ([PC §8.5](../membership-agreement/project-charter.md#pc-8)).
-:::
-
-Submission to another standards body needs Steering Committee approval; contributors grant the copyright rights required ([Appendix A §4.6](../membership-agreement/appendix-a-governance.md#a-4)).
+Exclusions must be filed before Approved Deliverable. A member that leaves stays bound for Draft Deliverables 45 days before it left ([PC §8.5](../membership-agreement/project-charter.md#pc-8)). Submissions to other standards bodies need Steering Committee approval ([Appendix A §4.6](../membership-agreement/appendix-a-governance.md#a-4)).
 
 ## Membership decisions
 
-| Decision | Threshold | Source |
-| --- | --- | --- |
-| Admit a member | Steering Committee approval | [PC §1](../membership-agreement/project-charter.md#pc-1) |
-| Move a Steering Member to General (at term end) | Supermajority, excluding that member | [PC §8.2](../membership-agreement/project-charter.md#pc-8) |
-| Terminate a member, or remove it from a Working Group | Supermajority, excluding that member | [PC §8.3](../membership-agreement/project-charter.md#pc-8) |
-| Suspend a member in arrears | Steering Committee | [PC §8.6](../membership-agreement/project-charter.md#pc-8) |
-| Terminate the Project | Supermajority | [PC §8.4](../membership-agreement/project-charter.md#pc-8) |
+| Decision | Threshold |
+| --- | --- |
+| Admit a member | Steering Committee approval ([PC §1](../membership-agreement/project-charter.md#pc-1)) |
+| Move a Steering Member to General (term end) | Supermajority, excluding that member ([PC §8.2](../membership-agreement/project-charter.md#pc-8)) |
+| Terminate a member or remove it from a WG | Supermajority, excluding that member ([PC §8.3](../membership-agreement/project-charter.md#pc-8)) |
+| Suspend a member in arrears | Steering Committee ([PC §8.6](../membership-agreement/project-charter.md#pc-8)) |
+| Terminate the Project | Supermajority ([PC §8.4](../membership-agreement/project-charter.md#pc-8)) |
