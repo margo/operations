@@ -19,14 +19,14 @@ const ABOUT = [
 ];
 
 const SECTIONS = [
-  {kicker: 'Governance', title: 'How Margo is organised', description: 'Steering Committee, Working Groups, the Technical Working Group, and how they fit together.', to: '/docs/governance/overview'},
+  {kicker: 'Governance', title: 'How Margo is organised', description: 'The Steering Committee, the Technical Working Group and Margo leadership.', to: '/docs/governance/overview'},
   {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Approved Deliverable.', to: '/docs/governance/decision-making'},
   {kicker: 'Membership Agreement', title: 'Understanding the agreement', description: 'What the package contains and how its documents relate. Signed as is, by every member.', to: '/docs/membership-agreement'},
   {kicker: 'Membership Agreement', title: 'What you sign', description: 'Which pages your organisation signs, what is accepted by joining a Working Group, and a signature checklist.', to: '/docs/membership-agreement/what-you-sign'},
   {kicker: 'Membership Agreement', title: 'Intellectual property', description: 'Copyright, patents and source code licensing for each Working Group, and who owns what.', to: '/docs/membership-agreement/intellectual-property'},
   {kicker: 'Membership Agreement', title: 'Section by section', description: 'Every clause of the Membership Agreement, Project Charter, Working Group Charters and appendices, explained.', to: '/docs/membership-agreement/membership-agreement-form'},
   {kicker: 'Joining', title: 'Levels and fees', description: 'Steering, General and Contributor: what each level can do and what it costs.', to: '/docs/onboarding/membership-levels'},
-  {kicker: 'Joining', title: 'After you join', description: 'Registration, GitHub, LFX, mailing lists and Discourse for every participant.', to: '/docs/onboarding/after-joining'},
+  {kicker: 'Onboarding', title: 'Technical orientation', description: 'What Margo delivers, Preview Releases, repositories and how to contribute.', to: '/docs/onboarding/technical-orientation'},
 ];
 
 const SITUATIONS = [

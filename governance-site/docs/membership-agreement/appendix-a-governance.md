@@ -91,7 +91,7 @@ A Pre-Draft becomes a **Draft Deliverable** when approved by the Working Group, 
 
 <span class="label">What it means for you</span>
 
-Patent exclusions relate to Draft Deliverables, and withdrawal leaves you bound for drafts existing 45 days earlier. Track what becomes a Draft.
+Margo holds its [IP exclusion review](intellectual-property.md#ip-exclusion-review) before this step. Withdrawal leaves you bound for Draft Deliverables existing 45 days earlier.
 
 </details>
 
@@ -113,7 +113,7 @@ The Project Chair (or designee) presents it to the Steering Committee. On approv
 
 <span class="label">What it means for you</span>
 
-This is the moment OWFa 0.9 patent commitments attach. Exclusion Notices must be in before this.
+OWFa 0.9 patent commitments attach here; Exclusion Notices must be filed before it.
 
 </details>
 

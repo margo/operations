@@ -134,7 +134,7 @@ By signing, the parties agree to be bound by the Membership Agreement, the Proje
 
 <span class="label">What it means for you</span>
 
-Signed by a person authorised to bind your organisation, without changes. Field-by-field guidance is in [What you sign](what-you-sign.md#membership-agreement-page-3-signature-page).
+Signed by a person authorised to bind your organisation, without changes. Field-by-field guidance is in [What you sign](what-you-sign.md#signature-page).
 
 </details>
 

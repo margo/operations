@@ -36,7 +36,7 @@ The Project became effective when two Steering Committee members executed the Me
 
 <span class="label">What it means for you</span>
 
-Signing is necessary but not sufficient: the Steering Committee approves new members. In practice this is handled as part of countersignature; TO CONFIRM the approval mechanism used.
+The Steering Committee approves new members; in practice this happens through application review and the Chair's countersignature (TO CONFIRM).
 
 </details>
 
@@ -206,7 +206,7 @@ The term is **1 year from the date the Project countersigns**. It renews automat
 
 <span class="label">What it means for you</span>
 
-Diary the renewal date. Note that the Sponsorship Agreement moves fees onto a calendar-year cycle after the first anniversary; see [Sponsorship Agreement](sponsorship-agreement.md#sa-2).
+Diary the renewal date. Fees move to a calendar-year cycle after year one ([Sponsorship §2](sponsorship-agreement.md#sa-2)).
 
 </details>
 
@@ -355,7 +355,7 @@ Information disclosed in Margo (meetings, Contributions, submissions) is **not c
 
 <span class="label">What it means for you</span>
 
-Never bring confidential information into Margo: a "confidential" label has no effect. Equally, do not post drafts, minutes or discussions publicly unless they have been approved for publication.
+A "confidential" label has no effect, so bring no confidential information. Do not publish drafts, minutes or discussions unless approved.
 
 </details>
 
@@ -385,7 +385,7 @@ Members acknowledge they may compete and must comply with antitrust and competit
 
 <span class="label">What it means for you</span>
 
-Brief everyone who attends. If a discussion strays, stop it and ask for it to be minuted. Working Group meetings may open with an antitrust reminder.
+Brief everyone who attends. If a discussion strays, stop it and have that minuted.
 
 </details>
 
@@ -411,7 +411,7 @@ Do not contribute export-controlled technology (for example certain cryptography
 
 <span class="label">In plain terms</span>
 
-Margo has adopted the Contributor Covenant as its code of conduct. Concerns are reported to the Project Chairperson or the JDF General Manager.
+Margo has adopted a Contributor Covenant code of conduct. Report concerns to the Chair or the JDF General Manager.
 
 <span class="label">What it means for you</span>
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Glossary
-description: 'Key defined terms in the Margo Membership Agreement and common abbreviations.'
+description: 'Defined terms and abbreviations.'
 ---
 
 | Term | Meaning | Source |
@@ -13,7 +13,7 @@ description: 'Key defined terms in the Margo Membership Agreement and common abb
 | **DCO** | Developer Certificate of Origin 1.1: the sign-off on each code commit | [Source code](../membership-agreement/intellectual-property.md#source-code) |
 | **Draft Deliverable** | A Working Group document approved as the basis for further work | [Appendix A §5.3](../membership-agreement/appendix-a-governance.md#a-5) |
 | **Exclusion Notice** | Written notice excluding specific patent claims from the patent commitment | [Patents](../membership-agreement/intellectual-property.md#patent-exclusions) |
-| **JDF** | Joint Development Foundation; Margo is a series of JDF Projects, LLC | [Governance overview](../governance/overview.md#the-legal-framework) |
+| **JDF** | Joint Development Foundation; Margo is a series of JDF Projects, LLC | [Governance overview](../governance/overview.md#legal-framework) |
 | **Join** | Becoming bound by a Working Group Charter by contributing or joining its member list | [PC §18.6](../membership-agreement/project-charter.md#pc-18) |
 | **LF** | The Linux Foundation, which manages the Margo directed fund | [Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md) |
 | **OWF CLA 0.9 / OWFa 0.9** | Open Web Foundation copyright licence and patent agreement used by the TWG | [Intellectual property](../membership-agreement/intellectual-property.md) |
