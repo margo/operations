@@ -6,6 +6,7 @@ import Heading from '@theme/Heading';
 
 import JoiningFlow from '@site/src/components/JoiningFlow';
 import JoinLinks from '@site/src/components/JoinLinks';
+import Leaders from '@site/src/components/Leaders';
 import {LINKS} from '@site/src/components/JoiningFlow/steps';
 
 import styles from './index.module.css';
@@ -118,6 +119,18 @@ function Ready() {
   );
 }
 
+function Leadership() {
+  return (
+    <section className={styles.sections}>
+      <div className="container">
+        <Heading as="h2">Margo leadership</Heading>
+        <p className={styles.lede}>The Chair leads the Steering Committee and countersigns Membership Agreements for the Project. The Technical Working Group Chair leads the specification and reference implementation work.</p>
+        <Leaders />
+      </div>
+    </section>
+  );
+}
+
 function Situations() {
   return (
     <section className={styles.situations}>
@@ -169,6 +182,7 @@ export default function Home() {
         <Ready />
         <Situations />
         <Sections />
+        <Leadership />
         <JoiningFlow />
       </main>
     </Layout>

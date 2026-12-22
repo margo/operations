@@ -8,7 +8,7 @@ Points found while preparing this guide that need a decision or a check. Each is
 
 | # | Question | Where | Suggested owner |
 | --- | --- | --- | --- |
-| 1 | Current leadership: Vice Chair and Technical WG Chair | [Steering Committee](../governance/steering-committee.md#current-leadership) | Chair |
+| 1 | Current leadership: confirm the Vice Chair, and that the Chair and TWG Chair profiles (photos, bios, emails) are current and approved for publication | [Steering Committee](../governance/steering-committee.md#current-leadership) | Chair |
 | 2 | IP exclusion review: length of the window, how it is announced, and whether a second review is held before Steering Committee approval | [IP exclusion review](../membership-agreement/intellectual-property.md#ip-exclusion-review) | TWG Chair |
 | 3 | The Code of Conduct clause names "Community Covenant 1.0" but links to Contributor Covenant 2.1 | [PC §15](../membership-agreement/project-charter.md#pc-15) | Chair with JDF |
 | 4 | Appendix B, Patent Option 3 §4 links to the OWFa 1.0 page while naming 0.9 | [Appendix B](../membership-agreement/appendix-b-ip-options.md#patent-option-3) | JDF |

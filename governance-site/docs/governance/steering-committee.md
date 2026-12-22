@@ -4,6 +4,8 @@ title: Steering Committee
 description: 'Composition, responsibilities, Chairperson and meeting rules of the Margo Steering Committee.'
 ---
 
+import Leaders from '@site/src/components/Leaders';
+
 The Steering Committee (SC) is the body responsible for **governing the Project, coordinating Working Groups and managing assets** ([PC §3.1](../membership-agreement/project-charter.md#pc-3)).
 
 ## Composition
@@ -48,13 +50,9 @@ The Chairperson may delegate responsibilities. The Steering Committee may approv
 
 ## Current leadership
 
-| Role | Name | Organisation |
-| --- | --- | --- |
-| Chair | Bart Nieuwborg | Rockwell Automation |
-| Vice Chair | TO CONFIRM | TO CONFIRM |
-| Technical Working Group Chair | Armand Craig (TO CONFIRM current) | Rockwell Automation |
+<Leaders />
 
-Contact the leadership through [operations@margo.org](mailto:operations@margo.org).
+The Vice Chair is TO CONFIRM. Contact the leadership through [operations@margo.org](mailto:operations@margo.org).
 
 ## Meetings and voting
 

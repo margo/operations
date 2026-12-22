@@ -6,6 +6,7 @@ description: 'How Margo is organised, the legal framework it operates under, and
 ---
 
 import OrgChart from '@site/src/components/OrgChart';
+import Leaders from '@site/src/components/Leaders';
 
 Margo is governed by its members through a **Steering Committee**. Technical work is carried out in the **Technical Working Group**, currently Margo's only active Working Group. Authority for all of this comes from one document set: the [Margo Membership Agreement package](../membership-agreement/index.md).
 
@@ -20,6 +21,12 @@ Margo is governed by its members through a **Steering Committee**. Technical wor
 ## Organisational structure
 
 <OrgChart />
+
+## Leadership
+
+<Leaders />
+
+The Vice Chair is TO CONFIRM. Reach the leadership through [operations@margo.org](mailto:operations@margo.org).
 
 ## The bodies at a glance
 
