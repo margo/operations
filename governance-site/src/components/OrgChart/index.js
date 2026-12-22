@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
 
 // Margo organisational structure. Edit the items to change the chart.
-const TOP = {title: 'Steering Committee', note: 'One designee per Steering Member · governs the Project', to: '/docs/governance/steering-committee'};
+const TOP = {title: 'Steering Committee', note: 'One designee per Steering Member · governs the Project', to: '/docs/governance/overview#steering-committee'};
 const WG = {title: 'Technical Working Group', note: 'Specification, reference implementation, compliance', to: '/docs/governance/working-groups'};
 
 function Node({item, kind}) {

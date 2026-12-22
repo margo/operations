@@ -6,7 +6,7 @@ description: 'Scope, IP terms and participation rules of the Technical Working G
 
 <Summary>
 
-The Technical Working Group (TWG) is Margo's only active Working Group. It builds the specification, reference implementation and compliance tooling under its [charter](../membership-agreement/working-group-charters.md), in Traditional Mode ([Appendix A](../membership-agreement/appendix-a-governance.md)).
+The Technical Working Group (TWG) is Margo's only active Working Group. It builds the specification, reference implementation and compliance tooling under its [charter](../membership-agreement/working-group-charters.md), in Traditional Mode ([Appendix A](../membership-agreement/working-group-charters.md#appendix-a)).
 
 </Summary>
 

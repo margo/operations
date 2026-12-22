@@ -1,0 +1,33 @@
+.wrap { margin: 1.25rem 0 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 0.55rem; }
+.tile {
+  --c: #6b7280; --t: #f3f4f6;
+  position: relative; display: flex; flex-direction: column; gap: 0.1rem; min-height: 104px;
+  padding: 0.55rem 0.65rem 0.6rem; border-radius: 8px 18px 8px 8px;
+  border: 2px solid var(--c); background: var(--t);
+  color: inherit !important; text-decoration: none !important;
+  box-shadow: 2px 3px 0 color-mix(in srgb, var(--c) 30%, transparent);
+  transition: transform 0.15s;
+}
+.tile:hover { transform: translateY(-2px); }
+.pdf { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); }
+.doc { font-weight: 700; font-size: 0.84rem; line-height: 1.2; }
+.page { font-size: 0.78rem; color: var(--ifm-color-emphasis-700); }
+.note { margin-top: auto; font-size: 0.68rem; font-weight: 700; color: var(--c); }
+.sign { --c: #15803d; --t: #dcfce7; border-width: 3px; }
+.sign::after { content: '✍️'; position: absolute; top: 0.35rem; right: 0.5rem; font-size: 1rem; }
+.complete { --c: #0e7490; --t: #cffafe; }
+.complete::after { content: '📝'; position: absolute; top: 0.35rem; right: 0.5rem; font-size: 0.95rem; }
+.read { --c: #00358c; --t: #e8eefb; }
+.join { --c: #b45309; --t: #fef3c7; }
+.nonmember { --c: #7c3aed; --t: #ede9fe; }
+.inactive { --c: #9ca3af; --t: #f3f4f6; opacity: 0.7; }
+:global([data-theme='dark']) .tile { --t: color-mix(in srgb, var(--c) 18%, #0f1d36); }
+:global([data-theme='dark']) .sign { --c: #4ade80; }
+:global([data-theme='dark']) .complete { --c: #22d3ee; }
+:global([data-theme='dark']) .read { --c: #8fb4ff; }
+:global([data-theme='dark']) .join { --c: #fbbf24; }
+:global([data-theme='dark']) .nonmember { --c: #c4b5fd; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.1rem; margin-top: 0.85rem; font-size: 0.82rem; color: var(--ifm-color-emphasis-800); }
+.legend i { display: inline-block; width: 0.85rem; height: 0.85rem; border-radius: 3px; margin-right: 0.35rem; vertical-align: -0.1rem; border: 2px solid var(--c); background: var(--t); }
+.legend i::after { display: none; }

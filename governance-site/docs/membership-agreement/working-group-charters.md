@@ -1,8 +1,8 @@
 ---
-title: Technical Working Group Charter (pages 8–9)
-sidebar_label: Working Group Charter
+title: 'TWG Charter and Appendices A–B'
+sidebar_label: TWG Charter and Appendices
 sidebar_position: 6
-toc_max_heading_level: 2
+toc_max_heading_level: 3
 description: 'The Technical Working Group Charter, with the options Margo selected.'
 ---
 
@@ -23,7 +23,8 @@ By **making a Contribution** to a Working Group, or **adding its name to the Wor
 
 The agreement package also contains a Marketing Working Group Charter (PDF pages 10–11). That group is not currently active, so it is not covered in this guide.
 
-## Technical Working Group Charter {#technical-working-group-charter}
+## Technical Working Group Charter (PDF pages 8–9) {#technical-working-group-charter}
+
 
 <span class="clause-ref">TWG</span> PDF pages 8–9.
 
@@ -43,7 +44,7 @@ Technical Working Group.
 
 <span class="label">In plain terms</span>
 
-The TWG produces **specifications** in **Traditional Mode**, governed by [Appendix A](appendix-a-governance.md). Its scope: technical oversight to achieve edge-based interoperability across automation vendors, system integrators and platform providers; developing and maintaining an **open-source reference implementation**, the associated **open interoperability standards**, and a **compliance framework, process and tooling**; and education and training for adopters.
+The TWG produces **specifications** in **Traditional Mode**, governed by [Appendix A](working-group-charters.md#appendix-a). Its scope: technical oversight to achieve edge-based interoperability across automation vendors, system integrators and platform providers; developing and maintaining an **open-source reference implementation**, the associated **open interoperability standards**, and a **compliance framework, process and tooling**; and education and training for adopters.
 
 <span class="label">Selected for Margo</span>
 
@@ -94,7 +95,7 @@ Royalty-free commitment for Approved Deliverables, with an exclusion window. See
 
 <span class="label">In plain terms</span>
 
-Source code contributions are subject to the **Developer Certificate of Origin 1.1**, the **MIT License**, and the policies and governance rules in the repository. Source code may not be a required element of an Approved Deliverable specification.
+Source code contributions are subject to the [Developer Certificate of Origin 1.1](http://developercertificate.org/), the [MIT License](https://opensource.org/licenses/MIT), and the policies and governance rules in the repository. Source code may not be a required element of an Approved Deliverable specification.
 
 <span class="label">Selected for Margo</span>
 
@@ -116,6 +117,242 @@ With the approval of its participants, the TWG may request feedback from, or all
 <span class="label">What it means for you</span>
 
 End users, academics or other organisations can be involved without joining, on Appendix C terms.
+
+</details>
+
+## Appendix A: Traditional Mode Governance (PDF pages 12–13) {#appendix-a}
+
+Appendix A governs the Technical Working Group: its chair, decisions and the **deliverable development process**.
+
+<Flow label="Deliverable process" steps={[
+  {title: 'Pre-Draft', who: 'WG Chair designates'},
+  {title: 'Draft Deliverable', who: 'WG approves'},
+  {title: 'WG Approved', who: 'WG'},
+  {title: 'Approved Deliverable', who: 'Steering Committee'},
+  {title: 'Publication', who: 'Project Chair'},
+]} />
+
+### §1 Working Group Chair {#a-1}
+
+<details>
+<summary><span class="clause-ref">App. A §1</span>Chair</summary>
+
+<span class="label">In plain terms</span>
+
+Each Working Group designates a chair, and may select a new one with the approval of its participants.
+
+</details>
+
+### §2 Working Group Requirements {#a-2}
+
+<details>
+<summary><span class="clause-ref">App. A §2</span>Minimum size and Joining first</summary>
+
+<span class="label">In plain terms</span>
+
+A Working Group needs at least **2 participants**. Nobody may take part without first **Joining** the group.
+
+<span class="label">What it means for you</span>
+
+Register before you attend or contribute: participation without Joining is not permitted, and Joining is what makes the IP terms apply.
+
+</details>
+
+### §3 Working Group Decision Making {#a-3}
+
+<details>
+<summary><span class="clause-ref">App. A §3.1</span>Consensus, then Supermajority</summary>
+
+<span class="label">In plain terms</span>
+
+Decisions by consensus; failing that, by Supermajority Vote **of the Steering Members and General Members in the Working Group**.
+
+<span class="label">What it means for you</span>
+
+Contributors take part but do not vote on contested decisions.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §3.2</span>Appeals</summary>
+
+<span class="label">In plain terms</span>
+
+Appeals go in writing to the Working Group Chair, who considers them in good faith and responds in writing within a reasonable time.
+
+<span class="label">What it means for you</span>
+
+If unresolved, the Steering Committee is the escalation route.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §3.3</span>Notice and electronic votes</summary>
+
+<span class="label">In plain terms</span>
+
+Same minimums as the Steering Committee: 30 days for in-person, 7 days for the first of a recurring teleconference, electronic yes/no ballots open at least 7 days. Waiver by unanimous consent of eligible Steering and General Members.
+
+</details>
+
+### §4 Deliverable Development Process {#a-4}
+
+<details>
+<summary><span class="clause-ref">App. A §4.1</span>Pre-Draft</summary>
+
+<span class="label">In plain terms</span>
+
+Any participant may submit a proposed initial draft. The chair designates it a **Pre-Draft**.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §4.2</span>Draft Deliverable</summary>
+
+<span class="label">In plain terms</span>
+
+A Pre-Draft becomes a **Draft Deliverable** when approved by the Working Group, and is then the basis for all further work.
+
+<span class="label">What it means for you</span>
+
+Margo holds its [IP exclusion review](intellectual-property.md#ip-exclusion-review) before this step. Withdrawal leaves you bound for Draft Deliverables existing 45 days earlier.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §4.3</span>Working Group Approved</summary>
+
+<span class="label">In plain terms</span>
+
+When the group believes the deliverable meets the objectives in its Scope, it progresses it to **Working Group Approved** status.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §4.4</span>Final approval</summary>
+
+<span class="label">In plain terms</span>
+
+The Project Chair (or designee) presents it to the Steering Committee. On approval it becomes an **Approved Deliverable**.
+
+<span class="label">What it means for you</span>
+
+OWFa 0.9 patent commitments attach here; Exclusion Notices must be filed before it.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §4.5</span>Publication</summary>
+
+<span class="label">In plain terms</span>
+
+The Project Chair publishes the Approved Deliverable as the Working Group agrees (members-only, public, website and so on). Public publication must state the licensing terms.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §4.6</span>Submission to other standards bodies</summary>
+
+<span class="label">In plain terms</span>
+
+No deliverable may go to another organisation without Steering Committee approval. The Chair coordinates the submission with JDF Projects, LLC. Participants that developed it **agree to grant the copyright rights needed** for the submission.
+
+<span class="label">What it means for you</span>
+
+If Margo submits to an SDO (for example IEC), you have already agreed to grant the copyright rights required.
+
+</details>
+
+### §5 Definitions {#a-5}
+
+<details>
+<summary><span class="clause-ref">App. A §5.1</span>Approved Deliverable</summary>
+
+<span class="label">In plain terms</span>
+
+The final version of a Draft Deliverable approved under the Working Group Charter.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §5.2</span>Contribution</summary>
+
+<span class="label">In plain terms</span>
+
+Any material, including modifications or additions, that a member submits for inclusion in a Draft or Approved Deliverable **and that is included**. "Submit" covers any electronic, oral or written communication intended to discuss and improve the deliverable, except communications **conspicuously designated in writing as "not a contribution"**.
+
+<span class="label">What it means for you</span>
+
+Comments in meetings and on issues can become Contributions. If you share something you do not want treated as one, label it clearly in writing.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §5.3</span>Draft Deliverable</summary>
+
+<span class="label">In plain terms</span>
+
+All versions of material developed by a Working Group for a document to be considered for an Approved Deliverable, other than the Approved Deliverable itself.
+
+</details>
+
+<details>
+<summary><span class="clause-ref">App. A §5.4</span>Scope</summary>
+
+<span class="label">In plain terms</span>
+
+The description of the deliverables a Working Group will develop, set by its charter.
+
+</details>
+
+## Appendix B: IP Policy Options (PDF pages 14–16) {#appendix-b}
+
+Appendix B lists the copyright and patent options a Working Group can choose. Participants are bound **only by the options their Working Group selected**, and no other rights are granted. This page covers only the options Margo selected; the other options in the JDF template do not apply to Margo. For a practical summary see [Intellectual property](intellectual-property.md).
+
+### Copyright options used by Margo {#copyright-options}
+
+<details>
+<summary><span class="clause-ref">TWG</span>Open Web Foundation 0.9 (copyright)</summary>
+
+<span class="label">In plain terms</span>
+
+For Working Groups in Open Web Foundation mode, copyright is handled by the OWF CLA 0.9, which participants are deemed to have executed (see Patent Option 3 below).
+
+<span class="label">What it means for you</span>
+
+Used by the **Technical Working Group**.
+
+</details>
+
+### Patent options used by Margo {#patent-options}
+
+#### For each patent option {#patent-general}
+
+<details>
+<summary><span class="clause-ref">App. B general</span>Applies to every patent option</summary>
+
+<span class="label">In plain terms</span>
+
+Patent assurances bind **successors-in-interest**. A participant transferring a covered patent must include terms binding the transferee, and requiring it to bind later transferees.
+
+<span class="label">What it means for you</span>
+
+Tell your patent transactions team: commitments travel with the patent.
+
+</details>
+
+#### Open Web Foundation 0.9 Mode {#patent-option-3}
+
+<details open>
+<summary><span class="clause-ref">App. B Patent 3</span>Open Web Foundation 0.9 Mode</summary>
+
+<span class="label">In plain terms</span>
+
+(1) On Joining, the participant is subject to the [**OWFa 0.9**](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/open-web-foundation-agreement-0-9) for the **current and one immediately prior version** of all Approved Deliverables of the group. (2) The participant is deemed to have executed the [**OWF CLA 0.9**](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9) for its Contributions. (3) Before a Draft Deliverable is approved, the participant may **exclude** claims by written Exclusion Notice to the Working Group Chair (patent numbers for issued patents and published applications; the application text or the affected draft sections for unpublished ones). (4) On approval, OWFa 0.9 obligations apply automatically, except for excluded claims.
+
+<span class="label">What it means for you</span>
+
+Used by the **Technical Working Group**. See [Patents](intellectual-property.md#patents) and the [IP exclusion review](intellectual-property.md#ip-exclusion-review).
 
 </details>
 

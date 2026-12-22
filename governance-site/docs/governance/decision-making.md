@@ -25,7 +25,7 @@ description: 'Consensus, Supermajority votes, notice, appeals and the deliverabl
 
 **Example:** 9 members have Joined the TWG and 8 meet the attendance rule, so a vote needs **6 yes votes**.
 
-Sources: [PC §4.1](../membership-agreement/project-charter.md#pc-4), [§18.10](../membership-agreement/project-charter.md#pc-18); [Appendix A §3.1](../membership-agreement/appendix-a-governance.md#a-3).
+Sources: [PC §4.1](../membership-agreement/project-charter.md#pc-4), [§18.10](../membership-agreement/project-charter.md#pc-18); [Appendix A §3.1](../membership-agreement/working-group-charters.md#a-3).
 
 ## Notice
 
@@ -51,7 +51,7 @@ Appeal **in writing** to the Chair (Steering Committee decisions) or TWG Chair (
   {title: 'Published', who: 'Project Chair', text: 'With licensing terms'},
 ]} />
 
-Exclusions must be filed before Approved Deliverable. A member that leaves stays bound for Draft Deliverables 45 days before it left ([PC §8.5](../membership-agreement/project-charter.md#pc-8)). Submissions to other standards bodies need Steering Committee approval ([Appendix A §4.6](../membership-agreement/appendix-a-governance.md#a-4)).
+Exclusions must be filed before Approved Deliverable. A member that leaves stays bound for Draft Deliverables 45 days before it left ([PC §8.5](../membership-agreement/project-charter.md#pc-8)). Submissions to other standards bodies need Steering Committee approval ([Appendix A §4.6](../membership-agreement/working-group-charters.md#a-4)).
 
 ## Membership decisions
 
