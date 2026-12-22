@@ -263,3 +263,41 @@
     color: var(--ifm-color-emphasis-600);
   }
 }
+
+/* ---------- Progress colouring: red (start) → amber → green (active member) ----------
+   Step colour comes from --h (set per step in index.js). The role is shown by the
+   small dot in the badge, so the role filter still works. */
+.flow { --sat: 78%; --strong-l: 40%; --tint-l: 94%; --edge-l: 72%; --text-l: 28%; }
+:global([data-theme='dark']) .flow { --sat: 70%; --strong-l: 62%; --tint-l: 16%; --edge-l: 40%; --text-l: 72%; }
+.progressBar {
+  display: flex; justify-content: space-between; align-items: center;
+  height: 1.6rem; padding: 0 0.75rem; margin: 0 0 0.75rem; border-radius: 999px;
+  background: linear-gradient(90deg, hsl(4 80% 52%), hsl(38 92% 52%) 50%, hsl(140 60% 40%));
+  color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
+}
+.step, .dnode {
+  --pc: hsl(var(--h) var(--sat) var(--strong-l));
+  --ptint: hsl(var(--h) var(--sat) var(--tint-l));
+  --pedge: hsl(var(--h) var(--sat) var(--edge-l));
+}
+/* timeline */
+.node { background: var(--pc); box-shadow: 0 0 0 4px hsl(var(--h) var(--sat) var(--edge-l) / 0.5); width: 2.4rem; }
+.step::before { background: linear-gradient(var(--pc), hsl(var(--hn) var(--sat) var(--strong-l))); width: 4px; margin-left: -2px; }
+.card { border-left: 6px solid var(--pc); border-color: var(--pedge); border-left-color: var(--pc); }
+.open .card, .card:hover { background: var(--ptint); }
+.badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base);
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+:global([data-theme='dark']) .badge { color: var(--ifm-font-color-base); }
+.badge .dot, .dwho .dot { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--actor); }
+.linkBtn { border-color: var(--pc); color: hsl(var(--h) var(--sat) var(--text-l)) !important; }
+.linkBtn:hover { background: var(--pc); color: #fff !important; }
+/* boxes-and-arrows diagram */
+.dnode { border: 2px solid var(--pedge); border-top: 6px solid var(--pc); background: var(--ptint); }
+.dnum { background: var(--pc); width: 1.9rem; height: 1.9rem; }
+:global([data-theme='dark']) .dnum { color: #0a1426; }
+.dwho { display: inline-flex; align-items: center; gap: 0.35rem; }
+.darrow { color: var(--ifm-color-emphasis-700); }

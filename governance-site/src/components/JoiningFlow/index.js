@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import {ACTORS, STEPS} from './steps';
 import styles from './styles.module.css';
+import {progressHue} from '../Visual';
 
 // Desktop grid position of each step (snaking left-right, right-left, left-right).
 const POS = [[1,1],[1,3],[1,5],[3,5],[3,3],[3,1],[5,1],[5,3],[5,5]];
@@ -23,11 +24,11 @@ function Diagram({filter, onPick}) {
             type="button"
             data-actor={s.actor}
             className={clsx(styles.dnode, dim && styles.dim)}
-            style={{'--r': POS[i][0], '--c': POS[i][1]}}
+            style={{'--r': POS[i][0], '--c': POS[i][1], '--h': progressHue(i, STEPS.length)}}
             onClick={() => onPick(i)}>
             <span className={styles.dnum}>{i + 1}</span>
             <span className={styles.dtitle}>{s.title}</span>
-            <span className={styles.dwho}>{ACTORS[s.actor].label}</span>
+            <span className={styles.dwho}><span className={styles.dot} />{ACTORS[s.actor].label}</span>
           </button>
         );
       })}
@@ -94,6 +95,7 @@ export default function JoiningFlow() {
           </button>
         </div>
 
+        <div className={styles.progressBar} aria-hidden="true"><span>Apply</span><span>Signed</span><span>Active member</span></div>
         <Diagram filter={filter} onPick={pick} />
 
         <ol className={styles.steps}>
@@ -106,6 +108,7 @@ export default function JoiningFlow() {
                 key={s.title}
                 id={`step-${i + 1}`}
                 data-actor={s.actor}
+                style={{'--h': progressHue(i, STEPS.length), '--hn': progressHue(i + 1, STEPS.length)}}
                 className={clsx(styles.step, dim && styles.dim, isOpen && styles.open)}>
                 <div className={styles.node} aria-hidden="true">{i + 1}</div>
                 <div className={styles.card}>
@@ -119,6 +122,7 @@ export default function JoiningFlow() {
                       <span className={styles.summary}>{s.summary}</span>
                     </span>
                     <span className={styles.badge}>
+                      <span className={styles.dot} />
                       {actor.label}
                     </span>
                     <span className={clsx(styles.chev, isOpen && styles.chevOpen)} aria-hidden="true">▾</span>
