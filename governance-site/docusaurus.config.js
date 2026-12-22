@@ -54,6 +54,20 @@ const config = {
     ],
   ],
 
+  plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        // Pages merged in the December 2026 consolidation keep working at their old addresses.
+        redirects: [
+          {from: '/docs/governance/steering-committee', to: '/docs/governance/overview'},
+          {from: '/docs/membership-agreement/appendix-a-governance', to: '/docs/membership-agreement/working-group-charters'},
+          {from: '/docs/membership-agreement/appendix-b-ip-options', to: '/docs/membership-agreement/working-group-charters'},
+        ],
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
@@ -81,7 +95,7 @@ const config = {
             title: 'Operations',
             items: [
               {label: 'Governance overview', to: '/docs/governance/overview'},
-              {label: 'Steering Committee', to: '/docs/governance/steering-committee'},
+              {label: 'Steering Committee', to: '/docs/governance/overview#steering-committee'},
               {label: 'Technical Working Group', to: '/docs/governance/working-groups'},
               {label: 'Decision making', to: '/docs/governance/decision-making'},
             ],

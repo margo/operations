@@ -105,7 +105,7 @@ No. The Membership Agreement is your corporate CLA. Your CLA Manager authorises 
 <details>
 <summary>Can a meeting comment be a Contribution?</summary>
 
-Yes, if it ends up in a draft, unless you mark it *not a contribution* in writing. [Appendix A §5.2](../membership-agreement/appendix-a-governance.md#a-5)
+Yes, if it ends up in a draft, unless you mark it *not a contribution* in writing. [Appendix A §5.2](../membership-agreement/working-group-charters.md#a-5)
 
 </details>
 

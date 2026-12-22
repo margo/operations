@@ -72,10 +72,13 @@ export const STEPS = [
     actor: 'org',
     summary: 'Signed as is, by a person authorised to bind your organisation.',
     todo: [
-      'The signatory completes the Member block and membership level, and signs.',
+      'Membership Agreement, Page 1 of 2 (PDF p. 2): complete any DocuSign field.',
+      'Membership Agreement, Page 2 of 2 (PDF p. 3): enter the membership level, complete the Member block and sign.',
+      'Steering and General: Sponsorship Agreement, Page 2 of 2 (PDF p. 19): sign.',
       'The agreement is signed as is: edits, riders and side letters are not accepted.',
     ],
     links: [
+      {label: 'Page-by-page walkthrough', to: `${MA}/what-you-sign`},
       {label: 'Signature checklist', to: `${MA}/what-you-sign#signature-checklist`},
       {label: 'Why signed as is', to: `${MA}#signed-as-is`},
     ],

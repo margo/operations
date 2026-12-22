@@ -55,7 +55,7 @@ Unlike members, non-members have an explicit, time-limited confidentiality oblig
 
 <span class="label">In plain terms</span>
 
-Source code is subject to DCO 1.1 and the repository licence (MIT for the TWG). Data follows the licence stated in the repository.
+Source code is subject to the [DCO 1.1](http://developercertificate.org/) and the repository licence (MIT for the TWG). Data follows the licence stated in the repository.
 
 </details>
 

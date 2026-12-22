@@ -35,7 +35,7 @@ Margo does not accept edits, redlines, riders, side letters or supplementary agr
   {title: 'Review', who: 'You', text: 'Legal review of the non-executable copy'},
   {title: 'Apply', who: 'You', text: 'LFX AutoJoin; name your signatory'},
   {title: 'Application reviewed', who: 'Margo PM', text: 'Triggers DocuSign'},
-  {title: 'Sign', who: 'Your signatory', text: 'As is'},
+  {title: 'Sign', who: 'Your signatory', text: 'MA pp. 2–3; Sponsorship p. 19', to: '/docs/membership-agreement/what-you-sign'},
   {title: 'Countersign', who: 'Margo Chair', text: 'Your one-year term starts'},
   {title: 'Onboarding', who: 'Margo PM', text: 'Notified when fully executed'},
 ]} />
@@ -44,15 +44,16 @@ Steering and General Members also sign the **Sponsorship Agreement**, countersig
 
 ## The package
 
+New to the document? Read the [page-by-page walkthrough](what-you-sign.md) first: it shows what every PDF page is and which you sign.
+
+
 **JDF 5.0.1, Margo 1.0, 19 March 2024**, 19 pages. The PDF is the authoritative text; the copy here is a non-executable reference copy. The copy for signature comes by DocuSign.
 
 | Document | Purpose | Binds | How | PDF |
 | --- | --- | --- | --- | --- |
 | [Membership Agreement](membership-agreement-form.md) | Margo's selections; your membership level | Every member | **Signed** | 2–3 |
 | [Project Charter](project-charter.md) | Governance and legal terms | Every member | By signing the Membership Agreement | 4–7 |
-| [TWG Charter](working-group-charters.md) | TWG scope and IP terms | Members that Join the TWG | By contributing or joining the member list | 8–9 |
-| [Appendix A](appendix-a-governance.md) | Working Group governance and deliverable process | TWG participants | Through the TWG Charter | 12–13 |
-| [Appendix B](appendix-b-ip-options.md) | Copyright and patent terms | TWG participants | Through the TWG Charter | 14–16 |
+| [TWG Charter and Appendices A–B](working-group-charters.md) | TWG scope, governance, deliverable process and IP terms | Members that Join the TWG | By contributing or joining the member list | 8–9, 12–16 |
 | [Appendix C](appendix-c-non-member.md) | Participation by non-members | Non-members | **Signed** by the non-member | 17 |
 | [Sponsorship Agreement](sponsorship-agreement.md) | Fees to the Linux Foundation's Margo Fund | Steering and General Members | **Signed** | 18–19 |
 

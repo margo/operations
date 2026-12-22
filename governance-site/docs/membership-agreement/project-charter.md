@@ -99,7 +99,7 @@ The body responsible for governing the Project, coordinating Working Groups and 
 
 <span class="label">What it means for you</span>
 
-See [Steering Committee](../governance/steering-committee.md).
+See [Steering Committee](../governance/overview.md#steering-committee).
 
 </details>
 
@@ -418,7 +418,7 @@ Do not contribute export-controlled technology (for example certain cryptography
 
 <span class="label">In plain terms</span>
 
-Margo has adopted a Contributor Covenant code of conduct. Report concerns to the Chair or the JDF General Manager.
+Margo has adopted the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) as its code of conduct. Report concerns to the Chair or the JDF General Manager.
 
 <span class="label">What it means for you</span>
 

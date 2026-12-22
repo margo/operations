@@ -33,9 +33,9 @@ TO CONFIRM: how copyright in the compiled specification is recorded.
 ## Copyright {#copyright}
 
 - **Right to contribute.** Contribute only what you own or are licensed to contribute, and disclose all known copyright owners ([PC §7](project-charter.md#pc-7)). Check contractor terms, third-party material and tool-generated content.
-- **What counts.** Any material you submit (email, issue, pull request, meeting remark) that ends up in a draft. Exclude something only by marking it *not a contribution*, conspicuously and in writing ([Appendix A §5.2](appendix-a-governance.md#a-5)).
-- **OWF CLA 0.9.** TWG participants are deemed to have executed it ([Appendix B, Option 3](appendix-b-ip-options.md#patent-option-3)). It is a copyright-only grant for the development phase, letting all participants copy and build on contributions; it contains no patent grant. [Text](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9)
-- **Other standards bodies.** If the Steering Committee approves a submission, contributors grant the copyright rights it requires ([Appendix A §4.6](appendix-a-governance.md#a-4)).
+- **What counts.** Any material you submit (email, issue, pull request, meeting remark) that ends up in a draft. Exclude something only by marking it *not a contribution*, conspicuously and in writing ([Appendix A §5.2](working-group-charters.md#a-5)).
+- **OWF CLA 0.9.** TWG participants are deemed to have executed it ([Appendix B, Option 3](working-group-charters.md#patent-option-3)). It is a copyright-only grant for the development phase, letting all participants copy and build on contributions; it contains no patent grant. [Text](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9)
+- **Other standards bodies.** If the Steering Committee approves a submission, contributors grant the copyright rights it requires ([Appendix A §4.6](working-group-charters.md#a-4)).
 
 ### EasyCLA {#easycla}
 
@@ -67,11 +67,11 @@ MIT has no express patent licence, and the OWFa 0.9 commitment covers the specif
 
 ## Patents {#patents}
 
-On Joining the TWG, your organisation is bound by the **[OWFa 0.9](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/open-web-foundation-agreement-0-9)** for the **current and immediately prior version** of every TWG Approved Deliverable ([Appendix B, Option 3](appendix-b-ip-options.md#patent-option-3)). OWFa 0.9 carries copyright and patent grants so anyone can make, use and sell implementations.
+On Joining the TWG, your organisation is bound by the **[OWFa 0.9](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/open-web-foundation-agreement-0-9)** for the **current and immediately prior version** of every TWG Approved Deliverable ([Appendix B, Option 3](working-group-charters.md#patent-option-3)). OWFa 0.9 carries copyright and patent grants so anyone can make, use and sell implementations.
 
 - Applies **automatically** when the Steering Committee approves a deliverable.
 - Covers claims owned or controlled by you **and your Affiliates**.
-- **Travels with the patent:** transfer documents must bind the buyer and later buyers ([Appendix B](appendix-b-ip-options.md#patent-general)).
+- **Travels with the patent:** transfer documents must bind the buyer and later buyers ([Appendix B](working-group-charters.md#patent-general)).
 
 ### IP exclusion review {#ip-exclusion-review}
 
@@ -89,7 +89,7 @@ Your TWG representative and patent counsel should watch for the notice. TO CONFI
 
 ### Exclusion Notices {#patent-exclusions}
 
-The agreement's **final deadline** is before the Draft becomes an Approved Deliverable ([Appendix B, Option 3 §3](appendix-b-ip-options.md#patent-option-3)). Unlisted claims stay committed.
+The agreement's **final deadline** is before the Draft becomes an Approved Deliverable ([Appendix B, Option 3 §3](working-group-charters.md#patent-option-3)). Unlisted claims stay committed.
 
 | Patent status | Notice must include |
 | --- | --- |

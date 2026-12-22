@@ -69,7 +69,7 @@ Use the formal name in contracts, purchase orders and legal correspondence ([PC 
 
 <span class="label">In plain terms</span>
 
-Margo's mission is to achieve **edge-based interoperability** across automation vendors, system integrators and platform providers, so users can manage the life cycle of industrial solutions at scale through **open standards for the industrial edge**. Edge devices, apps and orchestration software from multiple suppliers should interoperate in heterogeneous industrial ecosystems. The goal is to build a **reference implementation and a standard**. Procedures and policies are to be published at www.margo.org/Policies.
+Margo's mission is to achieve **edge-based interoperability** across automation vendors, system integrators and platform providers, so users can manage the life cycle of industrial solutions at scale through **open standards for the industrial edge**. Edge devices, apps and orchestration software from multiple suppliers should interoperate in heterogeneous industrial ecosystems. The goal is to build a **reference implementation and a standard**. Procedures and policies are to be published at [www.margo.org/Policies](https://www.margo.org/Policies).
 
 <span class="label">What it means for you</span>
 
@@ -107,7 +107,7 @@ Records the leadership at formation: initial Chairperson **Bart Nieuwborg**; ini
 
 <span class="label">What it means for you</span>
 
-Historical record of the founding members. Current leadership is on [Steering Committee](../governance/steering-committee.md#current-leadership) and the [members page](https://margo.org/about/members/); changes are made under the Project Charter and do not require the agreement to be amended.
+Historical record of the founding members. Current leadership is on [Steering Committee](../governance/overview.md#steering-committee) and the [members page](https://margo.org/about/members/); changes are made under the Project Charter and do not require the agreement to be amended.
 
 </details>
 
