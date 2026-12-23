@@ -30,12 +30,12 @@ Every member, whatever its size or level, conforms to the same rules: the same g
 ]} />
 
 :::danger The Membership Agreement is non-negotiable
-Legal teams reviewing the agreement often ask to update a clause or add text, for example a sentence explaining a change of membership level. **These requests cannot be accepted.** The agreement is a standard Joint Development Foundation document executed unchanged by every member. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org). We will explain how the agreement already addresses the point. Answers explain the agreement; they do not change it.
+Legal teams often ask to update a clause or add text, for example a sentence about a change of membership level. **These requests cannot be accepted.** The agreement is a standard Joint Development Foundation document executed unchanged by every member. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org); we will explain how the agreement already covers the point.
 :::
 
 ## How signing works {#how-signing-works}
 
-The Membership Agreement is signed electronically through **DocuSign**.
+The agreement is signed electronically through **DocuSign**.
 
 <Flow label="How signing works" steps={[
   {title: 'Review', role: 'org', text: 'Legal review of the non-executable copy'},
@@ -46,23 +46,17 @@ The Membership Agreement is signed electronically through **DocuSign**.
   {title: 'Onboarding', role: 'pm', text: 'Starts on full execution', to: '/docs/onboarding/after-joining'},
 ]} />
 
-1. Your organisation submits the **AutoJoin application** in LFX.
-2. The **Margo PM** reviews it. Approval triggers the **DocuSign** envelope, sent to the signatory named in the application.
-3. Your **signatory** completes and signs it.
-4. DocuSign routes it to the **Margo Chair**, who countersigns for the Project.
-5. Once **fully executed**, the Linux Foundation and the Margo PM are notified and the PM starts **[onboarding](../onboarding/after-joining.md)**.
-
-Steering and General Members also sign the **Sponsorship Agreement**, which the Linux Foundation countersigns.
+Steering and General Members also sign the **Sponsorship Agreement**, which the Linux Foundation countersigns. Once the agreement is fully executed, the Margo PM starts [onboarding](../onboarding/after-joining.md).
 
 <SignAreas compact />
 
 :::info How long does it take?
-Signing can move **very quickly**: the Margo steps usually take days. The overall timeline is set by your organisation's internal processes, chiefly **legal review**, budget approval and finding an authorised signatory. Start the legal review early, using the [page-by-page walkthrough](what-you-sign.md).
+The Margo steps usually take days. The overall timeline depends on your organisation's internal processes, chiefly **legal review**, budget approval and finding an authorised signatory. Start the legal review early with the [page-by-page walkthrough](what-you-sign.md).
 :::
 
 ## The package {#the-package}
 
-**JDF 5.0.1, Margo 1.0, 19 March 2024**, 19 pages. The PDF is the authoritative text; the copy here is a non-executable reference copy. The copy for signature comes through DocuSign. See the [page-by-page walkthrough](what-you-sign.md) for every page.
+**JDF 5.0.1, Margo 1.0, 19 March 2024**, 19 pages. The copy here is non-executable; the copy for signature comes through DocuSign. The [walkthrough](what-you-sign.md) takes you through every page.
 
 | Document | Purpose | Binds | How | PDF |
 | --- | --- | --- | --- | --- |
@@ -72,9 +66,7 @@ Signing can move **very quickly**: the Margo steps usually take days. The overal
 | [Appendix C](appendix-c-non-member.md) | Participation by non-members | Non-members | Signed by the non-member | 17 |
 | [Sponsorship Agreement](sponsorship-agreement.md) | Fees to the Linux Foundation's Margo Fund | Steering and General Members | ✍️ **Signed** (area 3) | 18–19 |
 
-Page 1 is JDF background. Pages 10–11 hold the Marketing Working Group Charter; that group is not active.
-
-**How they connect:** signing binds you to the Project Charter and to any Working Group Charter you Join ([PC §18.6](project-charter.md#pc-18)). Terms undefined in one charter take their meaning from the other ([PC §18](project-charter.md#pc-18)).
+Page 1 is JDF background; pages 10–11 (Marketing Working Group) are not active. Signing binds you to the Project Charter and to any Working Group Charter you Join ([PC §18](project-charter.md#pc-18)).
 
 :::caution Not legal advice
 This guide explains the agreement and does not amend it. Take your own legal advice. The PDF and executed agreements prevail.

@@ -6,6 +6,12 @@ toc_max_heading_level: 2
 description: 'The Margo Membership Agreement form, section by section, including the signature page.'
 ---
 
+<ActionBar action="sign" pages="pp. 1–3" to="signature-page">
+
+Read pages 1–2. **Every member signs page 3** (areas ① and ②), including the full postal address.
+
+</ActionBar>
+
 The Membership Agreement is the short form that records the choices made for Margo and that every member signs. Signing it binds your organisation to the [Project Charter](project-charter.md) and to the terms of any [Working Group Charter](working-group-charters.md) it Joins.
 
 <Facts items={[

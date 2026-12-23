@@ -2,107 +2,236 @@
 title: Walk through the agreement
 sidebar_label: Page-by-page walkthrough
 sidebar_position: 2
-description: 'The Membership Agreement PDF page by page: what each page is, what you do with it, and which pages you sign.'
+toc_max_heading_level: 2
+description: 'The Membership Agreement PDF in nine steps: what each page is, what it does, what you do with it and what to confirm.'
 ---
 
 <Summary>
 
-The PDF has 19 pages. Each section restarts its own numbering in the footer (for example *Membership Agreement · Page 1 of 2*). There are **three areas to complete and sign**: two on the Membership Agreement (every member) and one on the Sponsorship Agreement (Steering and General Members). Everything else you read: it binds you by reference.
+The PDF has 19 pages, grouped here into **nine steps**. Open each step in turn: it says what the page is, what it does and what you need to do. There are **three areas to sign**. Every member signs areas ① and ② on PDF page 3; Steering and General Members also sign area ③ on PDF page 19. You read the rest of the pages, which bind you by reference.
 
 </Summary>
 
-<JoinLinks />
-
 ## Three areas to sign {#three-areas}
 
-<SignAreas />
+<SignAreas compact />
 
-## The pages at a glance
+## The 19 pages at a glance {#at-a-glance}
+
+Select a page to open its step.
 
 <PageMap />
 
-## What you sign, by level
+## Step by step {#steps}
 
-<Cards cols={3} items={[
-  {icon: '🔷', title: 'Steering Member', points: ['✍️ Membership Agreement (pp. 2–3)', '✍️ Sponsorship Agreement (p. 19), US$75,000/yr', 'Linux Foundation Silver membership']},
-  {icon: '🔹', title: 'General Member', points: ['✍️ Membership Agreement (pp. 2–3)', '✍️ Sponsorship Agreement (p. 19), US$25,000/yr', 'Linux Foundation Silver membership']},
-  {icon: '⚪', title: 'Contributor', points: ['✍️ Membership Agreement (pp. 2–3)', 'No fee, no Linux Foundation membership']},
-]} />
+<PageStep id="p1" step={1} pages="p. 1" footer="Getting Started" title="Joint Development Foundation background" action="read">
 
-## Page by page
+<StepRow label="What it is">
 
-### PDF page 1 · Getting Started {#p1}
+An introduction from the Joint Development Foundation (JDF) explaining how a JDF project is set up.
 
-**📖 Read.** JDF background and how a Project is set up. No obligations. Contact in the text: [admin@JDFProjects.org](mailto:admin@JDFProjects.org).
+</StepRow>
+<StepRow label="What it does">
 
-### PDF page 2 · Membership Agreement, Page 1 of 2 {#p2}
+It creates no obligations. It explains that Margo is a *series* of JDF Projects, LLC, which is why Margo can hold copyrights and collect funds in its own name.
 
-**📖 Read.** The first page of the document you sign. No signature here. It records Margo's selections: project name, description, Steering Committee composition, initial leadership and funding model. Check it is the Margo agreement. [Clause by clause](membership-agreement-form.md)
+</StepRow>
+<StepRow label="Your action">
 
-### PDF page 3 · Membership Agreement, Page 2 of 2 {#signature-page}
+Read only. Nothing to complete.
 
-**✍️ Sign: areas 1 and 2.** Every member completes this page. Your signatory fills in the *By the Member* column:
+</StepRow>
+</PageStep>
+
+<PageStep id="p2" step={2} pages="p. 2" footer="Membership Agreement · Page 1 of 2" title="Margo's selections" action="read">
+
+<StepRow label="What it is">
+
+The first page of the document you sign. It records the project name, description, Steering Committee composition, initial leadership and funding model.
+
+</StepRow>
+<StepRow label="What it does">
+
+It defines the Project you are joining: **Joint Development Foundation Projects, LLC, Margo Series**. There is no signature on this page.
+
+</StepRow>
+<StepRow label="Your action">
+
+Read and confirm it is the Margo agreement. [Section by section](membership-agreement-form.md)
+
+</StepRow>
+</PageStep>
+
+<PageStep id="signature-page" step={3} pages="p. 3" footer="Membership Agreement · Page 2 of 2" title="Signature page: areas ① and ②" action="sign" who="every member">
+
+<StepRow label="What it is">
+
+The signature page of the Membership Agreement. Your signatory completes the *By the Member* column.
+
+</StepRow>
+<StepRow label="What it does">
+
+It makes your organisation, and its Affiliates, a member. It binds you to the Project Charter and to any Working Group Charter you Join. Your one-year term starts when the Margo Chair countersigns.
+
+</StepRow>
+<StepRow label="Your action">
 
 | Field | Enter |
 | --- | --- |
 | **① Membership Level** | Steering Member, General Member or Contributor |
 | **② Signature, Print Name, Title** | A person **authorised to bind your organisation** |
 | Company Name | Full legal entity name, as on your Linux Foundation membership |
-| Email | Signatory's business email |
+| Email | The signatory's business email |
 | **Address** | **Full postal address**: street, town or city, postcode and country. A region or country alone is not accepted. |
 | Date | Date of signature |
 
-DocuSign then routes it to the **Margo Chair**, who signs *By the Project*. Your one-year term starts on that date ([PC §8.1](project-charter.md#pc-8)). The signature also binds your Affiliates ([PC §18.1](project-charter.md#pc-18)).
+DocuSign then routes the agreement to the **Margo Chair**, who signs *By the Project*.
 
-### PDF pages 4–7 · Project Charter, Pages 1–4 of 4 {#p4-7}
+</StepRow>
+</PageStep>
 
-**📖 Read.** Governance and legal terms: membership levels, decisions, contributions, term and withdrawal, warranties, confidentiality, antitrust, code of conduct, Delaware law, definitions. Binding when you sign page 3. [Clause by clause](project-charter.md)
+<PageStep id="p4-7" step={4} pages="pp. 4–7" footer="Project Charter · Pages 1–4 of 4" title="How Margo is governed" action="read">
 
-### PDF pages 8–9 · Technical Working Group Charter, Pages 1–2 of 2 {#p8-9}
+<StepRow label="What it is">
 
-**🔗 Binds you when you Join the TWG** (by contributing or joining its member list). Scope and IP terms: Traditional Mode, OWF 0.9 copyright, OWFa 0.9 patents, MIT code with DCO. [Explained](working-group-charters.md)
+The governance and legal terms for every member. It is not signed separately.
 
-### PDF pages 10–11 · Marketing Working Group Charter, Pages 1–2 of 2 {#p10-11}
+</StepRow>
+<StepRow label="What it does">
 
-**⏸ Not active.** The Marketing Working Group is not currently operating. No action.
+| Topic | In short |
+| --- | --- |
+| Membership levels | Steering, General and Contributor rights ([§2](project-charter.md#pc-2)) |
+| Decisions | Consensus first; a ¾ Supermajority where required ([§4](project-charter.md#pc-4)) |
+| Contributions | Non-confidential; made under the Working Group Charter ([§7](project-charter.md#pc-7), [§11](project-charter.md#pc-11)) |
+| Term | One year, renewing automatically; 30 days' notice not to renew ([§8](project-charter.md#pc-8)) |
+| Conduct | Antitrust guidelines and the Code of Conduct apply at every meeting ([§13](project-charter.md#pc-13), [§15](project-charter.md#pc-15)) |
+| Law | Delaware ([§17](project-charter.md#pc-17)) |
 
-### PDF pages 12–16 · Appendix A (Pages 1–2 of 2) and Appendix B (Pages 1–3 of 3) {#p12-16}
+</StepRow>
+<StepRow label="Your action">
 
-**🔗 Binds you when you Join the TWG.** Appendix A sets Working Group governance and the deliverable process. Appendix B sets the IP terms; only the options the TWG selected apply. [Explained](working-group-charters.md#appendix-a)
+Read. It binds you when page 3 is signed. [Clause by clause](project-charter.md)
 
-### PDF page 17 · Appendix C, Non-Member Agreement, Page 1 of 1 {#p17}
+</StepRow>
+</PageStep>
 
-**👤 Non-members only.** Signed by an individual or company invited to take part without membership. Members do not sign it. [Explained](appendix-c-non-member.md)
+<PageStep id="p8-9" step={5} pages="pp. 8–9" footer="Technical Working Group Charter · Pages 1–2 of 2" title="Technical Working Group: scope and IP terms" action="join">
 
-### PDF pages 18–19 · Project Sponsorship Agreement, Pages 1–2 of 2 {#p18-19}
+<StepRow label="What it is">
 
-**📖 Read page 1, ✍️ sign page 2: area 3** (Steering and General Members). An agreement with **the Linux Foundation**, which countersigns. [Explained](sponsorship-agreement.md)
+The charter of the Technical Working Group (TWG), the only active Working Group.
+
+</StepRow>
+<StepRow label="What it does">
+
+It sets the TWG's scope and IP terms: **OWF CLA 0.9** for copyright, **OWFa 0.9** for patents, and the **MIT** licence with a **DCO** sign-off for source code.
+
+</StepRow>
+<StepRow label="Your action">
+
+Read. It binds you when you Join the TWG, by contributing or by joining its member list. There is no separate signature. [Explained](working-group-charters.md)
+
+</StepRow>
+</PageStep>
+
+<PageStep id="p10-11" step={6} pages="pp. 10–11" footer="Marketing Working Group Charter · Pages 1–2 of 2" title="Marketing Working Group" action="inactive">
+
+<StepRow label="What it is">
+
+The charter of the Marketing Working Group.
+
+</StepRow>
+<StepRow label="Your action">
+
+None. The group is not currently active.
+
+</StepRow>
+</PageStep>
+
+<PageStep id="p12-16" step={7} pages="pp. 12–16" footer="Appendix A · Pages 1–2 of 2 · Appendix B · Pages 1–3 of 3" title="Working Group governance and IP policy options" action="join">
+
+<StepRow label="What it is">
+
+**Appendix A** sets how a Working Group runs: chair, decisions and the deliverable process. **Appendix B** lists the IP policy options; only those the TWG selected apply.
+
+</StepRow>
+<StepRow label="What it does">
+
+It includes the **IP exclusion review** held before a specification moves into Draft. Patent claims that are not excluded by then are committed to the specification.
+
+</StepRow>
+<StepRow label="Your action">
+
+Read, particularly your IP team. [Explained](working-group-charters.md#appendix-a) · [IP exclusion review](intellectual-property.md#ip-exclusion-review)
+
+</StepRow>
+</PageStep>
+
+<PageStep id="p17" step={8} pages="p. 17" footer="Appendix C · Page 1 of 1" title="Non-Member Agreement" action="nonmember">
+
+<StepRow label="What it is">
+
+The agreement for an individual or company invited to take part without becoming a member.
+
+</StepRow>
+<StepRow label="Your action">
+
+None for members. [Explained](appendix-c-non-member.md)
+
+</StepRow>
+</PageStep>
+
+<PageStep id="p18-19" step={9} pages="pp. 18–19" footer="Project Sponsorship Agreement · Pages 1–2 of 2" title="Sponsorship Agreement: area ③" action="sign" who="Steering and General">
+
+<StepRow label="What it is">
+
+An agreement with **the Linux Foundation** for your annual fee to the Margo Fund. Contributors do not sign it.
+
+</StepRow>
+<StepRow label="What it does">
+
+It commits your fee: US$75,000 a year (Steering) or US$25,000 (General). The fee is due within 30 days of signing and of each anniversary, and is non-refundable. The Linux Foundation countersigns. [Explained](sponsorship-agreement.md)
+
+</StepRow>
+<StepRow label="Your action">
+
+Read page 18. On page 19 complete:
 
 | Field | Enter |
 | --- | --- |
 | Fund Participant | Full legal entity name |
 | Fund Name | Pre-filled: *Margo Fund* |
-| Sponsorship Level | Same level as the Membership Agreement |
-| **③ Signature, Name, Title, Date** | Authorised signatory |
+| Sponsorship Level | The same level as on page 3 |
+| **③ Signature, Name, Title, Date** | Your authorised signatory |
+
+</StepRow>
+</PageStep>
 
 ## Before you sign {#signature-checklist}
 
-- [ ] Membership level matches internal approval and budget.
-- [ ] Signatory can bind the organisation and its Affiliates.
-- [ ] Legal entity name matches the Linux Foundation membership.
+<details>
+<summary>Final checklist</summary>
+
+- [ ] The membership level matches your internal approval and budget.
+- [ ] The signatory can bind the organisation and its Affiliates.
+- [ ] The legal entity name matches your Linux Foundation membership.
 - [ ] The **full postal address** is entered, not just a region or country.
-- [ ] All **three areas** are complete (area 3 for Steering and General only).
-- [ ] Legal and IP teams have reviewed the [IP terms](intellectual-property.md) and [exclusion review](intellectual-property.md#ip-exclusion-review).
+- [ ] All **three areas** are complete (area ③ for Steering and General only).
+- [ ] Legal and IP teams have reviewed the [IP terms](intellectual-property.md) and the [exclusion review](intellectual-property.md#ip-exclusion-review).
 - [ ] A **CLA Manager** is named for [EasyCLA](intellectual-property.md#easycla).
-- [ ] Engineers know that contributing binds the organisation and commits need a DCO sign-off.
-- [ ] Antitrust guidance is shared with attendees ([PC §13](project-charter.md#pc-13)).
+- [ ] Engineers know that contributing binds the organisation and that commits need a DCO sign-off.
+- [ ] Meeting attendees have the antitrust guidance ([PC §13](project-charter.md#pc-13)).
 - [ ] Finance knows fees are due within 30 days and are non-refundable.
-- [ ] Steering: Steering Committee designee chosen.
-- [ ] No changes made: the agreement is [signed as is](index.md#signed-as-is).
+- [ ] Steering Members: a Steering Committee designee has been chosen.
+- [ ] Nothing has been changed: the agreement is [signed as is](index.md#signed-as-is).
+
+</details>
 
 ## Links in the agreement {#links}
 
-Every web address and contact in the PDF, and whether it applies to Margo.
+<details>
+<summary>Every web address and contact in the PDF, and whether it applies to Margo</summary>
 
 | PDF page | Link | Applies to Margo? |
 | --- | --- | --- |
@@ -120,3 +249,7 @@ Every web address and contact in the PDF, and whether it applies to Margo.
 | 15 | [ISO/IEC/ITU patent policy](https://www.iso.org/iso-standards-and-patents.html) · [W3C Patent Policy](http://www.w3.org/Consortium/Patent-Policy-20040205) | No: options not selected |
 | 17 | [Developer Certificate of Origin](http://developercertificate.org/) | Non-members' code contributions |
 | 18 | Linux Foundation policies, "maintained on the Linux Foundation web site" | [linuxfoundation.org](https://www.linuxfoundation.org/) |
+
+</details>
+
+<JoinLinks />
