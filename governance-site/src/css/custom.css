@@ -276,3 +276,16 @@ table { display: table; width: 100%; }
   .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active::before { color: #fff; background: hsl(var(--h) 51% 46%); }
   .theme-doc-toc-desktop .table-of-contents ul { padding-left: 1.8rem; }
 }
+
+/* Slightly smaller type on guide pages and their menus */
+.theme-doc-markdown { font-size: 0.94rem; line-height: 1.6; }
+.theme-doc-markdown h1 { font-size: 1.85rem; }
+.theme-doc-markdown h2 { font-size: 1.3rem; }
+.theme-doc-markdown h3 { font-size: 1.08rem; }
+.theme-doc-markdown table { font-size: 0.88rem; }
+.theme-doc-markdown details > summary { padding-top: 0.65rem !important; padding-bottom: 0.65rem !important; }
+.theme-doc-sidebar-menu { font-size: 0.84rem; }
+.theme-doc-sidebar-menu .menu__link { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+@media (min-width: 997px) {
+  .theme-doc-toc-desktop .table-of-contents { font-size: 0.8rem; }
+}

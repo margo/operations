@@ -6,6 +6,12 @@ toc_max_heading_level: 3
 description: 'The Technical Working Group Charter, with the options Margo selected.'
 ---
 
+<ActionBar action="join" pages="pp. 8–9, 12–16" to="p8-9">
+
+Read. Binds you when you Join the TWG by contributing or joining its member list; no separate signature.
+
+</ActionBar>
+
 Each Working Group Charter sets the group's **scope**, its **governance mode** and its **intellectual property terms**. Only members that have Joined a Working Group are bound by its charter.
 
 ## How you become bound {#how-you-become-bound}
@@ -371,7 +377,7 @@ Tell your patent transactions team: commitments travel with the patent.
 
 #### Open Web Foundation 0.9 Mode {#patent-option-3}
 
-<details open>
+<details>
 <summary><span class="clause-ref">App. B Patent 3</span>Open Web Foundation 0.9 Mode</summary>
 
 <span class="label">In plain terms</span>

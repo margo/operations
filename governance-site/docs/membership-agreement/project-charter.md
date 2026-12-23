@@ -6,7 +6,13 @@ toc_max_heading_level: 2
 description: 'The Margo Project Charter, section by section: membership levels, governance, contributions, term and withdrawal, warranties, confidentiality, antitrust and definitions.'
 ---
 
-The Project Charter sets the governance and legal terms for Margo and its Steering Committee. Every member is bound by it through the Membership Agreement; it is not signed separately.
+<ActionBar action="read" pages="pp. 4–7" to="p4-7">
+
+Read. Binds every member when page 3 is signed; no separate signature.
+
+</ActionBar>
+
+The Project Charter sets the governance and legal terms for Margo and its Steering Committee.
 
 <Facts items={[
   {value: '1 year', label: 'Term', note: 'renews automatically'},

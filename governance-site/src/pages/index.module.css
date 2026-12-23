@@ -288,3 +288,7 @@
   :global(.container).withNav { padding-left: 0.4rem; grid-template-columns: 196px minmax(0, 1fr); gap: 3.5rem; }
   .pageNav { border-radius: 0 12px 12px 0; }
 }
+@media (min-width: 997px) {
+  .pageNav a { font-size: 0.8rem; padding: 0.3rem 0.4rem; }
+  .pageNavTitle { font-size: 0.68rem; }
+}

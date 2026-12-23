@@ -6,6 +6,12 @@ toc_max_heading_level: 2
 description: 'The directed fund agreement between paying Margo members and the Linux Foundation: fees, invoicing, refunds and termination.'
 ---
 
+<ActionBar action="sign" pages="pp. 18–19" to="p18-19">
+
+Steering and General Members read page 18 and **sign page 19** (area ③). Contributors do not sign it.
+
+</ActionBar>
+
 Margo's funds are held in a **Linux Foundation directed fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**. Its signature block (Page 2 of 2, PDF p. 19) is [signing area ③](what-you-sign.md#three-areas).
 
 <Facts items={[

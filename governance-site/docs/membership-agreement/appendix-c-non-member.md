@@ -5,6 +5,12 @@ sidebar_position: 9
 description: 'How a non-member can give feedback or take part in a Margo Working Group, and what they agree to.'
 ---
 
+<ActionBar action="nonmember" pages="p. 17" to="p17">
+
+Signed only by non-members invited to take part. Members take no action.
+
+</ActionBar>
+
 A Working Group may, with its participants' approval, ask non-members for feedback or let them take part. Each non-member signs this one-page agreement first.
 
 <Facts items={[
