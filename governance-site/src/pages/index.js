@@ -28,13 +28,6 @@ const ABOUT = [
   },
 ];
 
-// The three stages of the member journey, coloured red → amber → green like every process on the site.
-const JOURNEY = [
-  {n: 1, hue: 4, stage: 'Before you join', title: 'Understand the agreement', text: 'Levels, the agreement and IP, page by page', to: '/docs/membership-agreement'},
-  {n: 2, hue: 38, stage: 'Joining', title: 'Start your journey: apply and sign', text: 'LFX application, then DocuSign', to: LINKS.startJourney},
-  {n: 3, hue: 140, stage: 'Onboarding', title: 'Onboard into Margo', text: 'Registration, EasyCLA, LFX and channels', to: '/docs/onboarding/after-joining'},
-];
-
 // "Where are you?" — situations grouped by stage.
 const STAGE_SITUATIONS = [
   {n: 1, hue: 4, stage: 'Before you join', items: [
@@ -97,18 +90,27 @@ function Hero() {
           How Margo is governed, what your organisation agrees to when it joins, and how your
           people get started. Written for technical, legal and programme teams.
         </p>
-        <div className={styles.journey}>
-          {JOURNEY.map((j) => (
-            <Link key={j.n} to={j.to} className={styles.journeyCard} style={{'--h': j.hue}}>
-              <span className={styles.journeyNum}>{j.n}</span>
-              <span className={styles.journeyStage}>{j.stage}</span>
-              <span className={styles.journeyTitle}>{j.title} →</span>
-              <span className={styles.journeyText}>{j.text}</span>
-            </Link>
+        <h2 className={styles.heroJourneyTitle}>Your journey to membership</h2>
+        <div className={styles.ojGrid}>
+          {ORG_JOURNEY.map((j) => (
+            <div key={j.n} className={styles.ojCard} style={{'--h': j.hue}}>
+              <p className={styles.ojStage}><span className={styles.ojNum}>{j.n}</span>{j.stage}</p>
+              <Heading as="h3" className={styles.ojTitle}>{j.title}</Heading>
+              <p className={styles.ojText}>{j.text}</p>
+              <div className={styles.ojActions}>
+                <Link className={styles.ojButton} to={j.primary.to} {...(j.primary.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
+                  {j.primary.label} →
+                </Link>
+                <Link className={styles.ojLink} to={j.secondary.to}
+                  {...(j.secondary.download ? {download: true} : j.secondary.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
+                  {j.secondary.label} →
+                </Link>
+              </div>
+            </div>
           ))}
         </div>
-        <a className={styles.textButton} href="#journey">
-          Your journey to membership ↓
+        <a className={styles.textButton} href="#how-joining-works">
+          How joining and signing work ↓
         </a>
       </div>
     </header>
@@ -155,29 +157,10 @@ function SignedAsIs() {
   );
 }
 
-function OrgJourney() {
+function KeyPoints() {
   return (
-    <section id="journey" className={styles.orgJourney}>
+    <section id="key-points" className={styles.orgJourney}>
       <div className="container">
-        <Heading as="h2">Your journey to membership</Heading>
-        <div className={styles.ojGrid}>
-          {ORG_JOURNEY.map((j) => (
-            <div key={j.n} className={styles.ojCard} style={{'--h': j.hue}}>
-              <p className={styles.ojStage}><span className={styles.ojNum}>{j.n}</span>{j.stage}</p>
-              <Heading as="h3" className={styles.ojTitle}>{j.title}</Heading>
-              <p className={styles.ojText}>{j.text}</p>
-              <div className={styles.ojActions}>
-                <Link className={styles.ojButton} to={j.primary.to} {...(j.primary.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
-                  {j.primary.label} →
-                </Link>
-                <Link className={styles.ojLink} to={j.secondary.to}
-                  {...(j.secondary.download ? {download: true} : j.secondary.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
-                  {j.secondary.label} →
-                </Link>
-              </div>
-            </div>
-          ))}
-        </div>
         <div className={styles.ojNotes}>
           <p className={styles.ojNote}>
             <strong>The agreement is non-negotiable.</strong> Every member signs the same documents, as is, so
@@ -266,7 +249,7 @@ function Sections() {
 // "On this page" menu for the cover page. Highlights the section being read.
 const PAGE_NAV = [
   {id: 'about', label: 'About this guide'},
-  {id: 'journey', label: 'Your journey'},
+  {id: 'key-points', label: 'Key points'},
   {id: 'how-joining-works', label: 'How joining works'},
   {id: 'where-are-you', label: 'Where are you?'},
   {id: 'explore', label: 'Governance and reference'},
@@ -324,7 +307,7 @@ export default function Home() {
           </div>
           <div className={styles.mainCol}>
             <About />
-            <OrgJourney />
+            <KeyPoints />
             <JoiningFlow />
             <Situations />
             <Sections />
