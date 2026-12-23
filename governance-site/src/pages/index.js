@@ -54,6 +54,29 @@ const STAGE_SITUATIONS = [
   ]},
 ];
 
+// "Your journey to membership": what the organisation does at each stage.
+const REGISTRATION_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScB4q9c86zeUIngV-z0HfShSNVsU5whWwcgbyUprfeJWMkp4w/viewform';
+const ORG_JOURNEY = [
+  {
+    n: 1, hue: 8, stage: 'Before joining', title: 'Understand the agreement',
+    text: 'Every member signs the same Margo Membership Agreement. Share it with your legal and IP teams, choose your membership level and identify an authorised signatory. The agreement is non-negotiable: redlines are not accepted.',
+    primary: {label: 'What your organisation agrees to', to: '/docs/membership-agreement'},
+    secondary: {label: 'Download the agreement (PDF)', to: LINKS.agreementPdf, download: true},
+  },
+  {
+    n: 2, hue: 38, stage: 'Ready to join', title: 'Start your journey',
+    text: 'Apply through the LFX enrolment form, naming your Authorised Signatory, Primary Contact and Billing Contact. Once approved, your signatory receives the agreement by DocuSign and the Margo Chair countersigns.',
+    primary: {label: 'Apply online', to: LINKS.startJourney, external: true},
+    secondary: {label: 'How joining and signing work', to: '/docs/onboarding/joining'},
+  },
+  {
+    n: 3, hue: 140, stage: 'Once the agreement is signed', title: 'Onboard your people',
+    text: 'Name a CLA Manager to authorise contributors in EasyCLA. Each person then registers to join the Technical Working Group and gets access to the Margo GitHub organisation, mailing lists and Discourse.',
+    primary: {label: 'Onboarding', to: '/docs/onboarding/after-joining'},
+    secondary: {label: 'Registration form', to: REGISTRATION_FORM, external: true},
+  },
+];
+
 const SECTIONS = [
   {kicker: 'Governance', title: 'How Margo is organised', description: 'The Steering Committee, the Technical Working Group and Margo leadership.', to: '/docs/governance/overview'},
   {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Approved Deliverable.', to: '/docs/governance/decision-making'},
@@ -84,8 +107,8 @@ function Hero() {
             </Link>
           ))}
         </div>
-        <a className={styles.textButton} href="#how-joining-works">
-          How joining and signing work ↓
+        <a className={styles.textButton} href="#journey">
+          Your journey to membership ↓
         </a>
       </div>
     </header>
@@ -126,6 +149,46 @@ function SignedAsIs() {
           <Link className={styles.ruleLink} to="/docs/membership-agreement#signed-as-is">
             Why →
           </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function OrgJourney() {
+  return (
+    <section id="journey" className={styles.orgJourney}>
+      <div className="container">
+        <Heading as="h2">Your journey to membership</Heading>
+        <div className={styles.ojGrid}>
+          {ORG_JOURNEY.map((j) => (
+            <div key={j.n} className={styles.ojCard} style={{'--h': j.hue}}>
+              <p className={styles.ojStage}><span className={styles.ojNum}>{j.n}</span>{j.stage}</p>
+              <Heading as="h3" className={styles.ojTitle}>{j.title}</Heading>
+              <p className={styles.ojText}>{j.text}</p>
+              <div className={styles.ojActions}>
+                <Link className={styles.ojButton} to={j.primary.to} {...(j.primary.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
+                  {j.primary.label} →
+                </Link>
+                <Link className={styles.ojLink} to={j.secondary.to}
+                  {...(j.secondary.download ? {download: true} : j.secondary.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
+                  {j.secondary.label} →
+                </Link>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div className={styles.ojNotes}>
+          <p className={styles.ojNote}>
+            <strong>The agreement is non-negotiable.</strong> Every member signs the same documents, as is, so
+            redlines, riders and side letters are not accepted. Your legal team can review it in full before you apply,
+            and questions are always welcome at <a href="mailto:membership@margo.org">membership@margo.org</a>.
+          </p>
+          <p className={styles.ojNote}>
+            <strong>Contributing binds your organisation.</strong> When your people register for the Technical Working
+            Group or contribute, its copyright, patent and licence terms apply to your organisation. Register with your
+            work email so your CLA Manager can authorise you in EasyCLA.
+          </p>
         </div>
       </div>
     </section>
@@ -203,8 +266,8 @@ function Sections() {
 // "On this page" menu for the cover page. Highlights the section being read.
 const PAGE_NAV = [
   {id: 'about', label: 'About this guide'},
+  {id: 'journey', label: 'Your journey'},
   {id: 'how-joining-works', label: 'How joining works'},
-  {id: 'ready', label: 'Ready to join?'},
   {id: 'where-are-you', label: 'Where are you?'},
   {id: 'explore', label: 'Governance and reference'},
   {id: 'leadership', label: 'Margo leadership'},
@@ -261,9 +324,8 @@ export default function Home() {
           </div>
           <div className={styles.mainCol}>
             <About />
-            <SignedAsIs />
+            <OrgJourney />
             <JoiningFlow />
-            <Ready />
             <Situations />
             <Sections />
             <Leadership />

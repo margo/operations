@@ -9,7 +9,7 @@
   --margo-blue: #00358c;
   --margo-navy: #001942;
   --margo-sky: #3d7be0;
-  --margo-cyan: #1597c4;
+  --margo-cyan: #4a8aa3;
   --margo-amber: #e0a03a;
   --margo-ink: #0b1b36;
 
@@ -187,8 +187,8 @@ table { display: table; width: 100%; }
   color: var(--ifm-color-emphasis-600);
   margin: 0.9rem 0 0.2rem;
 }
-.selected { color: #1a7f4b; font-weight: 700; }
-[data-theme='dark'] .selected { color: #5ad19a; }
+.selected { color: #46805c; font-weight: 700; }
+[data-theme='dark'] .selected { color: #93c4a4; }
 .not-selected { color: var(--ifm-color-emphasis-600); }
 
 /* A prominent statement panel (used for the "signed as is" rule) */
@@ -267,13 +267,13 @@ table { display: table; width: 100%; }
   .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link::before {
     content: counter(toc); flex: none; width: 1.3rem; height: 1.3rem; margin-top: 0.05rem; border-radius: 50%;
     display: grid; place-items: center; font-size: 0.68rem; font-weight: 700;
-    color: hsl(var(--h) 51% 39%); border: 2px solid hsl(var(--h) 51% 49%); background: var(--ifm-background-surface-color);
+    color: hsl(var(--h) 35% 39%); border: 2px solid hsl(var(--h) 35% 49%); background: var(--ifm-background-surface-color);
   }
   .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active {
-    background: hsl(var(--h) 54% 95%); box-shadow: inset 3px 0 0 hsl(var(--h) 51% 49%);
+    background: hsl(var(--h) 37% 95%); box-shadow: inset 3px 0 0 hsl(var(--h) 35% 49%);
   }
-  [data-theme='dark'] .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active { background: hsl(var(--h) 41% 22%); }
-  .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active::before { color: #fff; background: hsl(var(--h) 51% 46%); }
+  [data-theme='dark'] .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active { background: hsl(var(--h) 28% 22%); }
+  .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active::before { color: #fff; background: hsl(var(--h) 35% 46%); }
   .theme-doc-toc-desktop .table-of-contents ul { padding-left: 1.8rem; }
 }
 
@@ -288,4 +288,19 @@ table { display: table; width: 100%; }
 .theme-doc-sidebar-menu .menu__link { padding-top: 0.3rem; padding-bottom: 0.3rem; }
 @media (min-width: 997px) {
   .theme-doc-toc-desktop .table-of-contents { font-size: 0.8rem; }
+}
+
+/* Softer admonition colours */
+:root {
+  --ifm-color-danger-contrast-background: #f8efed;
+  --ifm-color-danger-dark: #a2544a;
+  --ifm-color-danger-contrast-foreground: #5a2a24;
+  --ifm-color-warning-contrast-background: #faf5ea;
+  --ifm-color-warning-dark: #b98d45;
+  --ifm-color-warning-contrast-foreground: #4d3a17;
+  --ifm-color-info-contrast-background: #eef3f7;
+  --ifm-color-info-dark: #5a83a3;
+  --ifm-color-success-contrast-background: #eef5f0;
+  --ifm-color-success-dark: #46805c;
+  --ifm-color-success-contrast-foreground: #23402e;
 }

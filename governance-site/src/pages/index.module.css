@@ -175,15 +175,15 @@
   position: relative; display: flex; flex-direction: column; gap: 0.25rem;
   padding: 1.1rem 1.2rem 1.15rem 3.6rem; border-radius: 14px;
   background: rgba(255, 255, 255, 0.97); color: var(--margo-ink) !important; text-decoration: none !important;
-  border-top: 6px solid hsl(var(--h) 54% 49%);
+  border-top: 6px solid hsl(var(--h) 37% 49%);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .journeyCard:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(0, 0, 0, 0.3); }
 .journeyNum {
   position: absolute; left: 1rem; top: 1.05rem; width: 2rem; height: 2rem; border-radius: 50%;
-  display: grid; place-items: center; font-weight: 700; color: #fff; background: hsl(var(--h) 54% 46%);
-  box-shadow: 0 0 0 4px hsl(var(--h) 54% 75% / 0.5);
+  display: grid; place-items: center; font-weight: 700; color: #fff; background: hsl(var(--h) 37% 46%);
+  box-shadow: 0 0 0 4px hsl(var(--h) 37% 75% / 0.5);
 }
 .journeyTitle { font-weight: 700; font-size: 1.05rem; color: #001942; }
 .journeyText { font-size: 0.9rem; color: #42506b; }
@@ -205,12 +205,12 @@
 .pageNavTitle { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
 .navNum {
   flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; display: grid; place-items: center;
-  font-size: 0.72rem; font-weight: 700; color: hsl(var(--h) 51% 39%);
-  border: 2px solid hsl(var(--h) 51% 49%); background: var(--ifm-background-surface-color);
+  font-size: 0.72rem; font-weight: 700; color: hsl(var(--h) 35% 39%);
+  border: 2px solid hsl(var(--h) 35% 49%); background: var(--ifm-background-surface-color);
 }
-.navActive { color: var(--ifm-color-primary) !important; font-weight: 700 !important; border-left-color: hsl(var(--h) 51% 49%) !important; background: hsl(var(--h) 54% 95%); }
-:global([data-theme='dark']) .navActive { background: hsl(var(--h) 41% 22%); }
-.navActive .navNum { color: #fff; background: hsl(var(--h) 51% 46%); }
+.navActive { color: var(--ifm-color-primary) !important; font-weight: 700 !important; border-left-color: hsl(var(--h) 35% 49%) !important; background: hsl(var(--h) 37% 95%); }
+:global([data-theme='dark']) .navActive { background: hsl(var(--h) 28% 22%); }
+.navActive .navNum { color: #fff; background: hsl(var(--h) 35% 46%); }
 @media (max-width: 996px) {
   .withNav { display: block; }
   .navCol {
@@ -253,7 +253,7 @@
 :global([data-theme='dark']) .pageNavTitle { color: var(--ifm-color-primary); }
 .pageNav ol { border-left: none; margin-top: 0.25rem; }
 .pageNav a { border-left: none; border-radius: 8px; margin-left: 0; padding: 0.4rem 0.5rem; }
-.navActive { border-left: none !important; box-shadow: inset 3px 0 0 hsl(var(--h) 51% 49%); }
+.navActive { border-left: none !important; box-shadow: inset 3px 0 0 hsl(var(--h) 35% 49%); }
 .aboutGrid { grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); }
 .about { margin-top: -2rem; }
 @media (max-width: 996px) {
@@ -294,11 +294,11 @@
 }
 
 /* Hero: stage label above each entry card */
-.journeyStage { grid-column: 2; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--h) 45% 38%); }
+.journeyStage { grid-column: 2; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--h) 31% 38%); }
 
 /* "Where are you?" grouped by stage */
 .stageGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
-.stageCol { --c: hsl(var(--h) 45% 42%); display: flex; flex-direction: column; gap: 0.5rem; padding: 0.75rem; border-radius: 12px; background: hsl(var(--h) 50% 97%); border-top: 4px solid var(--c); }
+.stageCol { --c: hsl(var(--h) 31% 42%); display: flex; flex-direction: column; gap: 0.5rem; padding: 0.75rem; border-radius: 12px; background: hsl(var(--h) 34% 97%); border-top: 4px solid var(--c); }
 :global([data-theme='dark']) .stageCol { background: hsl(var(--h) 25% 14%); }
 .stageHead { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.15rem; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); }
 .stageNum { width: 1.4rem; height: 1.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-size: 0.75rem; letter-spacing: 0; }
@@ -312,3 +312,31 @@
 .stageCardTitle { flex: 1; font-weight: 600; font-size: 0.9rem; line-height: 1.3; }
 .stageCard .cta { flex-basis: 100%; padding-top: 0; font-size: 0.8rem; }
 @media (max-width: 996px) { .stageGrid { grid-template-columns: 1fr; } }
+
+/* ---------- Your journey to membership ---------- */
+.orgJourney { padding: 2.25rem 0 0.5rem; scroll-margin-top: 5rem; }
+.ojGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.1rem; }
+.ojCard {
+  --c: hsl(var(--h) 34% 50%);
+  display: flex; flex-direction: column; padding: 1.25rem 1.4rem 1.3rem; border-radius: 14px;
+  background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-color-emphasis-200);
+  border-top: 6px solid var(--c); box-shadow: 0 2px 10px rgba(0, 25, 66, 0.06);
+}
+.ojStage { display: flex; align-items: center; gap: 0.7rem; margin: 0 0 0.6rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ifm-color-emphasis-700); }
+.ojNum { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-size: 0.95rem; letter-spacing: 0; }
+.ojTitle { font-size: 1.3rem; margin: 0 0 0.5rem; }
+.ojText { font-size: 0.92rem; color: var(--ifm-color-emphasis-800); line-height: 1.6; margin-bottom: 1rem; }
+.ojActions { margin-top: auto; display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; }
+.ojButton {
+  display: inline-block; padding: 0.55rem 1rem; border-radius: 8px; background: var(--margo-navy, #001942);
+  color: #fff !important; font-weight: 600; font-size: 0.92rem; text-decoration: none !important;
+}
+.ojButton:hover { background: var(--ifm-color-primary); }
+:global([data-theme='dark']) .ojButton { background: var(--ifm-color-primary-darker); }
+.ojLink { font-weight: 600; font-size: 0.9rem; }
+.ojNotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; margin-top: 1.1rem; }
+.ojNote {
+  margin: 0; padding: 1rem 1.25rem; border-radius: 12px; border-left: 5px solid hsl(38 42% 62%);
+  background: var(--ifm-color-emphasis-100); font-size: 0.9rem; line-height: 1.6;
+}
+@media (max-width: 996px) { .ojGrid, .ojNotes { grid-template-columns: 1fr; } }

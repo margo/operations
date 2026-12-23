@@ -1,5 +1,5 @@
 .chart {
-  --sc: #00358c; --wg: #1597c4; --fg: #6a4fd1;
+  --sc: #00358c; --wg: #4a8aa3; --fg: #6a62a6;
   margin: 1.5rem 0 2rem;
   padding: 1.75rem 1.25rem 1.25rem;
   border-radius: 14px;
@@ -8,7 +8,7 @@
     radial-gradient(circle at 1px 1px, var(--ifm-color-emphasis-200) 1px, transparent 0) 0 0 / 22px 22px,
     var(--ifm-background-surface-color);
 }
-:global([data-theme='dark']) .chart { --sc: #8fb4ff; --wg: #5cc8ea; --fg: #b6a3ff; }
+:global([data-theme='dark']) .chart { --sc: #8fb4ff; --wg: #8cbccc; --fg: #b3abd8; }
 .row { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
 .branch { position: relative; padding-top: 1rem; border-top: 2px solid var(--ifm-color-emphasis-300); margin: 0 3%; }
 .connector { width: 2px; height: 1.8rem; margin: 0 auto; background: var(--ifm-color-emphasis-300); }
