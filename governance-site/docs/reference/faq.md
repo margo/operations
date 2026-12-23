@@ -86,14 +86,28 @@ On countersignature. One-year term, renewing automatically unless notice is give
 <details>
 <summary>Who owns what we contribute?</summary>
 
-You do. Margo uses licences, not assignment: OWF CLA 0.9 for specification text, MIT for code. [Who owns what](../membership-agreement/intellectual-property.md#who-owns-what)
+You do. Margo takes no ownership of a member's contribution: you grant licences (OWF CLA 0.9 for specification text, MIT for code) and nothing in the agreement assigns copyright. [Who owns what](../membership-agreement/intellectual-property.md#who-owns-what)
 
 </details>
 
 <details>
 <summary>Do we keep copyright in a donated project?</summary>
 
-As a rule, yes. Any transfer of ownership is a separate arrangement between legal teams and does not change the agreement. [Details](../membership-agreement/intellectual-property.md#contributing-an-existing-project)
+Yes. The project is contributed under the TWG licences (MIT for code) and you keep the copyright and its notices. Margo does not take assignments. [Details](../membership-agreement/intellectual-property.md#contributing-an-existing-project)
+
+</details>
+
+<details>
+<summary>Does Margo own the specification?</summary>
+
+No clause selected for the Technical Working Group gives the Project ownership of the assembled specification; the JDF option that would (Copyright Option 1) is not selected. Each contribution in it stays yours, under licence. How copyright in the compiled specification is recorded is still to be confirmed. [Who owns what](../membership-agreement/intellectual-property.md#who-owns-what)
+
+</details>
+
+<details>
+<summary>We need a record of our contribution for audit. Can Margo provide one?</summary>
+
+You can ask for a letter of acknowledgement. It records the contribution and its acceptance and changes nothing about ownership. Margo and Linux Foundation Legal agree the wording (to be confirmed). [Details](../membership-agreement/intellectual-property.md#acknowledgement-letter)
 
 </details>
 
