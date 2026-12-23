@@ -301,3 +301,7 @@
 :global([data-theme='dark']) .dnum { color: #0a1426; }
 .dwho { display: inline-flex; align-items: center; gap: 0.35rem; }
 .darrow { color: var(--ifm-color-emphasis-700); }
+
+/* compact */
+.flow { padding: 2rem 0 1rem; scroll-margin-top: 5rem; }
+.card { padding-top: 0.6rem; padding-bottom: 0.6rem; }

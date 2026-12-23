@@ -188,3 +188,55 @@
 .journeyTitle { font-weight: 700; font-size: 1.05rem; color: #001942; }
 .journeyText { font-size: 0.9rem; color: #42506b; }
 @media (max-width: 900px) { .journey { grid-template-columns: 1fr; } }
+
+/* ---------- Layout with "On this page" menu ---------- */
+.withNav { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 2rem; align-items: start; }
+.mainCol :global(.container) { max-width: none; padding-left: 0; padding-right: 0; }
+.mainCol section { scroll-margin-top: 5rem; }
+.navCol { position: sticky; top: calc(var(--ifm-navbar-height) + 1.25rem); padding-top: 2rem; }
+.pageNav ol { list-style: none; margin: 0.5rem 0 0; padding: 0; border-left: 2px solid var(--ifm-color-emphasis-200); }
+.pageNav li { margin: 0; }
+.pageNav a {
+  display: flex; align-items: center; gap: 0.55rem; margin-left: -2px; padding: 0.45rem 0.6rem;
+  border-left: 3px solid transparent; font-size: 0.9rem; font-weight: 500;
+  color: var(--ifm-color-emphasis-700); text-decoration: none !important; transition: background 0.15s, color 0.15s;
+}
+.pageNav a:hover { color: var(--ifm-color-primary); background: var(--ifm-color-emphasis-100); }
+.pageNavTitle { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+.navNum {
+  flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; display: grid; place-items: center;
+  font-size: 0.72rem; font-weight: 700; color: hsl(var(--h) 75% 35%);
+  border: 2px solid hsl(var(--h) 75% 45%); background: var(--ifm-background-surface-color);
+}
+.navActive { color: var(--ifm-color-primary) !important; font-weight: 700 !important; border-left-color: hsl(var(--h) 75% 45%) !important; background: hsl(var(--h) 80% 95%); }
+:global([data-theme='dark']) .navActive { background: hsl(var(--h) 60% 18%); }
+.navActive .navNum { color: #fff; background: hsl(var(--h) 75% 42%); }
+@media (max-width: 996px) {
+  .withNav { display: block; }
+  .navCol {
+    position: sticky; top: var(--ifm-navbar-height); z-index: 5; padding: 0.4rem 0;
+    margin: 1rem calc(-1 * var(--ifm-spacing-horizontal)) 0; background: var(--ifm-background-color);
+    border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  }
+  .pageNavTitle { display: none; }
+  .pageNav ol { display: flex; gap: 0.25rem; overflow-x: auto; border-left: none; margin: 0; padding: 0 var(--ifm-spacing-horizontal); }
+  .pageNav a { white-space: nowrap; border-left: none; border-radius: 999px; padding: 0.3rem 0.7rem; font-size: 0.82rem; }
+}
+
+/* ---------- Compact cards ---------- */
+.situations { padding: 2rem 0 0.25rem; }
+.sections { padding: 2rem 0 0.5rem; }
+.situationGrid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+.situationCard { padding: 0.85rem 1rem; border-radius: 12px; border-top-width: 4px; gap: 0.3rem; flex-direction: row; flex-wrap: wrap; align-items: center; }
+.situationCard .icon { font-size: 1.25rem; }
+.situationCard h3 { font-size: 0.95rem; flex: 1 1 0; min-width: 0; }
+.situationCard .cta { flex-basis: 100%; padding-top: 0.1rem; font-size: 0.85rem; }
+.sectionGrid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+.sectionCard { padding: 0.85rem 1rem; border-radius: 12px; }
+.sectionCard h3 { font-size: 1rem; margin: 0.15rem 0 0.3rem; }
+.sectionCard p { font-size: 0.86rem; line-height: 1.45; }
+.lede { margin-bottom: 0; font-size: 0.95rem; }
+.aboutItem { padding: 1rem 1.2rem; }
+.aboutItem p { font-size: 0.9rem; }
+.ruleWrap { padding-top: 1.75rem; }
+.rule { padding: 1rem 1.25rem; }
