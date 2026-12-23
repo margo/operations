@@ -7,7 +7,7 @@ description: 'Copyright, patents, source code, the IP exclusion review, EasyCLA 
 
 <Summary>
 
-**You keep ownership** of what you contribute and give Margo **licences** to use it. Once a specification moves into **Draft**, contributed IP that was not excluded is committed to the Project under those licences and cannot be withdrawn. The terms come from the [TWG Charter](working-group-charters.md) and bind your organisation **and its Affiliates** once it Joins the TWG.
+**You keep the copyright** in what you contribute. Margo takes no ownership of it: you grant **licences**, and nothing in the agreement assigns copyright. Once a specification moves into **Draft**, contributed IP that was not excluded is committed to the Project under those licences and cannot be withdrawn. The terms come from the [TWG Charter](working-group-charters.md) and bind your organisation **and its Affiliates** once it Joins the TWG.
 
 </Summary>
 
@@ -31,44 +31,69 @@ description: 'Copyright, patents, source code, the IP exclusion review, EasyCLA 
 
 | Stage | Copyright | Patents | Can you still exclude? | If you leave Margo |
 | --- | --- | --- | --- | --- |
-| **Contribution** | You own it; Margo has a perpetual licence | Not yet committed | Yes | Licence already given stays |
+| **Contribution** | You own it; a perpetual licence is granted | Not yet committed | Yes | Licence already given stays |
 | **Pre-Draft** | As above | Not yet committed | Yes, in the IP exclusion review | As above |
 | **Draft Deliverable** | As above | **Committed** unless excluded | Formally yes, until approval; in practice the review is the moment | Bound for drafts that existed 45 days before you left ([PC §8.5](project-charter.md#pc-8)) |
 | **Approved Deliverable** | As above | **Licensed** under OWFa 0.9 (current and prior version) | No | Licence continues |
 
-## Copyright and ownership {#who-owns-what}
+## Who owns what {#who-owns-what}
 
-:::tip The rule
-**Copyright stays with the contributing organisation.** Whether you contribute a line of specification text, code or an entire project, your organisation remains the copyright owner. Margo receives a licence, not ownership. None of the Technical Working Group's terms assigns copyright to the Project.
-:::
+<div class="rule-panel">
 
-| You contribute | You keep | Margo receives |
-| --- | --- | --- |
-| Specification text | Copyright | Perpetual, worldwide, royalty-free copyright licence ([OWF CLA 0.9](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9)) |
-| Source code | Copyright and copyright notices | [MIT License](https://opensource.org/licenses/MIT), certified by a [DCO](https://developercertificate.org/) sign-off |
-| An existing project | Copyright and notices | The TWG licence (MIT for code) |
+Your organisation keeps the copyright in what it contributes.
 
-**Transferring copyright is never automatic.** If an organisation wants to transfer ownership of copyright (or a trademark or domain) to Margo, that is a **separate legal agreement between the contributing organisation's legal entity and the Linux Foundation / Joint Development Foundation legal entity**. It is negotiated by those legal teams and does not change the Membership Agreement.
+Margo takes no ownership of a member's contribution. Under the agreement your organisation grants licences, and nothing in the agreement assigns copyright.
+
+</div>
+
+**In one line:** you own your contribution; Margo, and anyone who uses the specification, receives a licence to it.
+
+| Material | Who owns the copyright | What is granted | Clause |
+| --- | --- | --- | --- |
+| **Your contribution** to a TWG specification, including comments that end up in a draft | Your organisation, or the owners you disclosed when contributing | A perpetual, worldwide, non-exclusive, royalty-free copyright licence to copy, adapt, display, perform, sublicense, distribute and implement it, to the extent of your copyright. It runs to anyone who exercises those rights, not only to Margo. | [TWG Charter §2](working-group-charters.md#twg-2) (OWF 0.9 selected) · [Appendix B, Option 3 §2](working-group-charters.md#patent-option-3) · OWF CLA 0.9 §2.1 · [PC §7](project-charter.md#pc-7) |
+| **What the Project may do with it** | Unchanged: your organisation | Use it within that licence; publish an Approved Deliverable with its licensing terms; submit it to another standards body only with Steering Committee approval, for which contributors grant the copyright rights needed | [Appendix A §4.5–4.6](working-group-charters.md#a-4) |
+| **Source code** | Your organisation; keep your copyright notices | [MIT License](https://opensource.org/licenses/MIT), with a [DCO 1.1](https://developercertificate.org/) sign-off on every commit | [TWG Charter §2](working-group-charters.md#twg-2) (Source Code: MIT selected) |
+| **Datasets** | Not applicable | No dataset licence is selected: the TWG Charter does not list datasets as a deliverable | [TWG Charter §2](working-group-charters.md#twg-2) (Dataset: not selected) |
+| **The assembled specification** (the collective work) | No clause selected for the TWG gives it to the Project. The JDF option that would, Copyright Option 1 §2 (*"all copyright created in the collective work belongs to the Project"*), is not selected for the TWG. TO CONFIRM how copyright in the compiled specification is recorded. | Each contribution in it stays licensed as above | [TWG Charter §2](working-group-charters.md#twg-2) · [Appendix B, copyright options](working-group-charters.md#copyright-options) |
+
+**Ownership of the assembled work is not ownership of contributions.** Even in a group that selects Copyright Option 1, the Project's ownership covers the collective work as assembled; each participant still grants only a licence to its own contribution (Option 1 §1). Margo's TWG has not selected that option.
+
+Non-members taking part under [Appendix C](appendix-c-non-member.md) also grant a licence, not ownership.
 
 | Copyright rule | Source |
 | --- | --- |
 | Contribute only what you own or are licensed to contribute, and name all known copyright owners | [PC §7](project-charter.md#pc-7) |
 | A Contribution is anything you submit (email, issue, pull request, meeting remark) that ends up in a draft, unless marked *not a contribution* in writing | [Appendix A §5.2](working-group-charters.md#a-5) |
 | TWG participants are deemed to have executed the OWF CLA 0.9: a copyright-only licence, no patent grant | [Appendix B, Option 3](working-group-charters.md#patent-option-3) |
-| If the Steering Committee approves a submission to another standards body, contributors grant the copyright rights it needs | [Appendix A §4.6](working-group-charters.md#a-4) |
 
-TO CONFIRM: how copyright in the compiled specification is recorded.
+### For Margo and Linux Foundation staff {#staff-rule}
+
+:::danger Do not offer deeds, side letters or assignments
+These change the agreement, which every member signs [as is](index.md#signed-as-is). Do not draft, offer or agree to a copyright assignment, a deed or a side letter about ownership. Refer any such question to Linux Foundation Legal through the Margo PM (TO CONFIRM contact).
+:::
+
+:::warning Don't say
+- "Margo (or the Linux Foundation) owns your contribution."
+- "You can assign your copyright to Margo."
+- "Margo owns the specification", unless Legal confirms how the compiled specification is recorded.
+
+Say instead: **"You keep the copyright; Margo receives a licence under the agreement."**
+:::
+
+### Paperwork for audit or reporting {#acknowledgement-letter}
+
+A member that needs a record for internal audit or reporting can ask for a **letter of acknowledgement**. It records that the contribution was made and accepted. It does not change ownership or the agreement. Margo and Linux Foundation Legal agree the wording. TO CONFIRM that these letters are offered. Ask at [membership@margo.org](mailto:membership@margo.org).
 
 ## Contributing an existing project {#contributing-an-existing-project}
 
 | Check | What to confirm | Why |
 | --- | --- | --- |
 | **Ownership** | You own the project, or are licensed to contribute it, and have listed every copyright owner | [PC §7](project-charter.md#pc-7) |
-| **Copyright** | It stays with you; existing copyright notices are kept | TWG terms are licences |
+| **Copyright** | It stays with you; existing copyright notices are kept | TWG terms are licences ([who owns what](#who-owns-what)) |
 | **Licence** | Code is contributed under MIT; dependencies are MIT-compatible | [TWG Charter §2](working-group-charters.md#twg-2) |
 | **Sign-off** | Every commit is signed off, or a single DCO-compliant import commit is made | [DCO](https://developercertificate.org/) |
 | **Trademarks** | Third-party names and logos are removed or licensed | [PC §10](project-charter.md#pc-10) |
-| **Transfer of ownership** | Only by separate agreement between the legal entities. Raise it early. | Not part of the Membership Agreement |
+| **Ownership** | Not transferred. Margo does not take assignments; a [letter of acknowledgement](#acknowledgement-letter) can record the contribution | The agreement grants licences only |
 | **Acceptance** | The TWG (and, if significant, the Steering Committee) agrees to take it on | TO CONFIRM approval process |
 
 ## Patents {#patents}

@@ -38,16 +38,20 @@ One agreement. The same terms for every member. Signed as is.
 
 Every member, whatever its size or level, conforms to the same rules: the same governance, the same intellectual property commitments and the same obligations. Margo does not accept edits, redlines, additional clauses, riders, side letters or supplementary agreements.
 
+**Copyright stays with the contributor.** The agreement grants licences; nothing in it assigns copyright, and Margo does not take assignments or deeds. [Who owns what](intellectual-property.md#who-owns-what)
+
 </div>
 
 <Cards cols={3} items={[
   {icon: '🤝', title: 'Why it is the same for everyone', text: 'The charters create mutual IP commitments between all members. Changing the terms for one member would change what every other member, and every implementer of the specification, receives.'},
   {icon: '✅', title: 'What you can do', text: 'Ask questions · choose your level · decide whether to Join the TWG · file patent Exclusion Notices · mark material not a contribution.'},
-  {icon: '📎', title: 'Anything else', text: 'For example transferring ownership of a codebase: a separate arrangement between the legal entities concerned. It does not modify the agreement.', to: '/docs/membership-agreement/intellectual-property#contributing-an-existing-project'},
+  {icon: '📎', title: 'Paperwork for audit', text: 'A letter of acknowledgement can record a contribution and its acceptance. It changes nothing about ownership or the agreement.', to: '/docs/membership-agreement/intellectual-property#acknowledgement-letter'},
 ]} />
 
 :::danger The Membership Agreement is non-negotiable
 Legal teams often ask to update a clause or add text, for example a sentence about a change of membership level. **These requests cannot be accepted.** The agreement is a standard Joint Development Foundation document executed unchanged by every member. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org); we will explain how the agreement already covers the point.
+
+**Don't say** that Margo owns a member's contribution or can take an assignment of it. Say: *you keep the copyright; Margo receives a licence.*
 :::
 
 ## The package {#the-package}

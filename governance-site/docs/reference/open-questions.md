@@ -23,3 +23,6 @@ Items to settle before approval. Each is marked **TO CONFIRM** where it appears.
 | 13 | The existing onboarding page links the Code of Conduct to Contributor Covenant 1.0.0; the agreement links 2.1 | [After you join](../onboarding/after-joining.md) | Programme team |
 | 14 | Which X account is current (x.com/Margo_Edge or twitter.com/margo_project), and are chat.margo.org and members.margo.org still in use? | [After you join](../onboarding/after-joining.md#4-joins-the-channels) | Programme team |
 | 15 | The existing onboarding page lists focus group repositories; focus groups are not active. Retire that page once this guide is approved? | [After you join](../onboarding/after-joining.md) | Programme team |
+| 16 | Can Linux Foundation Legal publish a short statement on copyright ownership (contributors keep copyright; licences only; no assignments) for this guide to cite? | [Who owns what](../membership-agreement/intellectual-property.md#who-owns-what) | Legal |
+| 17 | Are letters of acknowledgement offered to members for audit or reporting, and what is the agreed wording? | [Paperwork for audit](../membership-agreement/intellectual-property.md#acknowledgement-letter) | Legal, programme team |
+| 18 | Who is the legal contact staff should refer ownership questions to? | [For staff](../membership-agreement/intellectual-property.md#staff-rule) | Legal |

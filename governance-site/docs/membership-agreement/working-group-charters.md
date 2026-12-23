@@ -354,7 +354,7 @@ For Working Groups in Open Web Foundation mode, copyright is handled by the OWF 
 
 <span class="label">What it means for you</span>
 
-Used by the **Technical Working Group**.
+Used by the **Technical Working Group**. It is a licence: your organisation keeps the copyright. Copyright Option 1 (*Copyright Grant to Project*), under which the collective work belongs to the Project, is **not** selected. [Who owns what](intellectual-property.md#who-owns-what)
 
 </details>
 
