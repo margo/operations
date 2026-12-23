@@ -87,7 +87,7 @@ function Hero() {
 
 function About() {
   return (
-    <section className={styles.about}>
+    <section id="about" className={styles.about}>
       <div className="container">
         <div className={styles.aboutGrid}>
           {ABOUT.map((item) => (
@@ -190,6 +190,7 @@ function Sections() {
 
 // "On this page" menu for the cover page. Highlights the section being read.
 const PAGE_NAV = [
+  {id: 'about', label: 'About this guide'},
   {id: 'ready', label: 'Ready to join?'},
   {id: 'where-are-you', label: 'Where are you?'},
   {id: 'explore', label: 'Explore the guide'},
@@ -242,13 +243,13 @@ export default function Home() {
       description="How Margo is governed, what members sign and how to get started: governance, the Membership Agreement explained section by section, and onboarding.">
       <Hero />
       <main>
-        <About />
-        <SignedAsIs />
         <div className={clsx('container', styles.withNav)}>
           <div className={styles.navCol}>
             <PageNav />
           </div>
           <div className={styles.mainCol}>
+            <About />
+            <SignedAsIs />
             <Ready />
             <Situations />
             <Sections />
