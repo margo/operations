@@ -1,0 +1,40 @@
+.wrap { position: relative; display: flex; align-items: center; margin-right: 0.5rem; }
+.button {
+  display: inline-flex; align-items: center; gap: 0.45rem; max-width: 330px;
+  padding: 0.35rem 0.85rem; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.92rem; font-weight: 600; color: #fff;
+  background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.55);
+  transition: background 0.15s;
+}
+.button:hover, .button[aria-expanded='true'] { background: rgba(255, 255, 255, 0.2); }
+.icon { font-size: 0.95rem; line-height: 1; }
+.label { white-space: nowrap; }
+.current {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+  font-weight: 400; color: var(--margo-on-dark-muted);
+  padding-left: 0.45rem; border-left: 1px solid rgba(255, 255, 255, 0.35);
+}
+.caret { font-size: 0.75rem; }
+.menu {
+  position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 100;
+  width: 320px; max-height: 70vh; overflow-y: auto;
+  list-style: none; margin: 0; padding: 0.5rem;
+  background: #fff; border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: 0 16px 40px rgba(0, 25, 66, 0.28);
+}
+[data-theme='dark'] .menu { background: var(--ifm-background-surface-color); }
+.menu li { margin: 0; }
+.menu a {
+  display: flex; align-items: center; gap: 0.55rem; padding: 0.45rem 0.55rem; border-radius: 8px;
+  font-size: 0.9rem; font-weight: 500; color: var(--ifm-color-emphasis-800); text-decoration: none !important;
+}
+.menu a:hover { background: var(--ifm-color-emphasis-100); color: var(--ifm-color-primary); }
+.num {
+  flex: none; width: 1.35rem; height: 1.35rem; border-radius: 50%; display: grid; place-items: center;
+  font-size: 0.7rem; font-weight: 700; color: hsl(var(--h) 75% 35%); border: 2px solid hsl(var(--h) 75% 45%);
+}
+.active { color: var(--ifm-color-primary) !important; font-weight: 700 !important; background: hsl(var(--h) 80% 95%); }
+[data-theme='dark'] .active { background: hsl(var(--h) 60% 18%); }
+.active .num { color: #fff; background: hsl(var(--h) 75% 42%); }
+@media (max-width: 1499px) { .current { display: none; } }
+@media (max-width: 1150px) { .label { display: none; } .button { padding: 0.35rem 0.6rem; } }

@@ -83,6 +83,7 @@ const config = {
           {to: '/docs/membership-agreement', label: 'Membership Agreement', position: 'left', activeBaseRegex: '/docs/membership-agreement'},
           {to: '/docs/onboarding/joining', label: 'Joining and onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/'},
           {to: '/docs/reference/faq', label: 'FAQ', position: 'left'},
+          {type: 'custom-onThisPage', position: 'right'},
           {href: `${SITE}/about/members/join/`, label: 'Become a Member', position: 'right', className: 'navbar-cta'},
           {href: 'https://github.com/margo', position: 'right', className: 'header-github-link', 'aria-label': 'Margo on GitHub'},
         ],

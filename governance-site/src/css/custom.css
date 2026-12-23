@@ -239,3 +239,10 @@ table { display: table; width: 100%; }
   .theme-doc-toc-desktop .table-of-contents__link:hover { background: var(--ifm-color-emphasis-100); color: var(--ifm-color-primary); }
   .theme-doc-toc-desktop .table-of-contents__link--active { color: var(--ifm-color-primary); font-weight: 700; background: color-mix(in srgb, var(--margo-blue) 9%, transparent); box-shadow: inset 3px 0 0 var(--margo-sky); }
 }
+
+/* Keep the top bar on one line */
+.navbar__item, .navbar__link { white-space: nowrap; }
+@media (max-width: 1250px) {
+  .navbar__title { display: none; }
+  .navbar__items .navbar__link { padding-left: 0.55rem; padding-right: 0.55rem; }
+}
