@@ -31,10 +31,10 @@
 .menu a:hover { background: var(--ifm-color-emphasis-100); color: var(--ifm-color-primary); }
 .num {
   flex: none; width: 1.35rem; height: 1.35rem; border-radius: 50%; display: grid; place-items: center;
-  font-size: 0.7rem; font-weight: 700; color: hsl(var(--h) 75% 35%); border: 2px solid hsl(var(--h) 75% 45%);
+  font-size: 0.7rem; font-weight: 700; color: hsl(var(--h) 51% 39%); border: 2px solid hsl(var(--h) 51% 49%);
 }
-.active { color: var(--ifm-color-primary) !important; font-weight: 700 !important; background: hsl(var(--h) 80% 95%); }
-[data-theme='dark'] .active { background: hsl(var(--h) 60% 18%); }
-.active .num { color: #fff; background: hsl(var(--h) 75% 42%); }
+.active { color: var(--ifm-color-primary) !important; font-weight: 700 !important; background: hsl(var(--h) 54% 95%); }
+[data-theme='dark'] .active { background: hsl(var(--h) 41% 22%); }
+.active .num { color: #fff; background: hsl(var(--h) 51% 46%); }
 @media (max-width: 1499px) { .current { display: none; } }
 @media (max-width: 1150px) { .label { display: none; } .button { padding: 0.35rem 0.6rem; } }

@@ -7,7 +7,7 @@
 .progressBar {
   display: flex; justify-content: space-between; align-items: center;
   height: 1.5rem; padding: 0 0.6rem; margin-bottom: 0.6rem; border-radius: 999px;
-  background: linear-gradient(90deg, hsl(4 80% 52%), hsl(38 92% 52%) 50%, hsl(140 60% 40%));
+  background: linear-gradient(90deg, hsl(4 54% 52%), hsl(38 63% 52%) 50%, hsl(140 41% 44%));
   color: #fff; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
 }
