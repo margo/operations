@@ -246,3 +246,33 @@ table { display: table; width: 100%; }
   .navbar__title { display: none; }
   .navbar__items .navbar__link { padding-left: 0.55rem; padding-right: 0.55rem; }
 }
+
+/* ---------- Doc pages: page index matches the cover page menu ----------
+   Numbered, colour-coded red → amber → green, and sits close under the top bar. */
+@media (min-width: 997px) {
+  .theme-doc-toc-desktop { top: calc(var(--ifm-navbar-height) + 0.5rem); }
+  .theme-doc-toc-desktop .table-of-contents { counter-reset: toc; }
+  .theme-doc-toc-desktop .table-of-contents > li { counter-increment: toc; --h: 140; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(1) { --h: 4; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(2) { --h: 22; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(3) { --h: 38; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(4) { --h: 54; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(5) { --h: 72; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(6) { --h: 92; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(7) { --h: 112; }
+  .theme-doc-toc-desktop .table-of-contents > li:nth-child(n+8) { --h: 140; }
+  .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link {
+    display: flex; align-items: flex-start; gap: 0.5rem;
+  }
+  .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link::before {
+    content: counter(toc); flex: none; width: 1.3rem; height: 1.3rem; margin-top: 0.05rem; border-radius: 50%;
+    display: grid; place-items: center; font-size: 0.68rem; font-weight: 700;
+    color: hsl(var(--h) 75% 35%); border: 2px solid hsl(var(--h) 75% 45%); background: var(--ifm-background-surface-color);
+  }
+  .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active {
+    background: hsl(var(--h) 80% 95%); box-shadow: inset 3px 0 0 hsl(var(--h) 75% 45%);
+  }
+  [data-theme='dark'] .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active { background: hsl(var(--h) 60% 18%); }
+  .theme-doc-toc-desktop .table-of-contents > li > .table-of-contents__link--active::before { color: #fff; background: hsl(var(--h) 75% 42%); }
+  .theme-doc-toc-desktop .table-of-contents ul { padding-left: 1.8rem; }
+}

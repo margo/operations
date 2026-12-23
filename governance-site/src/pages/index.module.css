@@ -263,3 +263,24 @@
   .navActive { box-shadow: none; }
   .about { margin-top: 1rem; }
 }
+
+/* Side menu sits higher and stays in view while scrolling */
+.navCol { top: calc(var(--ifm-navbar-height) + 0.5rem); margin-top: -3.5rem; }
+
+/* Menu floats at the far left; the page widens so content keeps its full width */
+@media (min-width: 997px) {
+  .withNav {
+    max-width: 1560px; grid-template-columns: 180px minmax(0, 1fr); gap: 2rem;
+    padding-left: 1rem; padding-right: 2rem;
+  }
+  .pageNav { padding: 0.85rem 0.55rem 0.7rem; }
+  .pageNav a { font-size: 0.86rem; padding: 0.35rem 0.4rem; }
+}
+@media (min-width: 997px) {
+  :global(.container).withNav { max-width: none; margin: 0; padding-left: 1rem; padding-right: 2rem; grid-template-columns: 190px minmax(0, 1fr); gap: 2.5rem; }
+  .mainCol { width: 100%; max-width: 1400px; justify-self: center; }
+}
+@media (min-width: 1200px) {
+  .sectionGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .situationGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
