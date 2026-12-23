@@ -240,3 +240,26 @@
 .aboutItem p { font-size: 0.9rem; }
 .ruleWrap { padding-top: 1.75rem; }
 .rule { padding: 1rem 1.25rem; }
+
+/* ---------- Page index as a white card, visible from the top ---------- */
+.navCol { padding-top: 0; margin-top: -2rem; z-index: 3; }
+.pageNav {
+  background: #fff; border-radius: 14px; padding: 1rem 0.75rem 0.85rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: 0 12px 32px rgba(0, 25, 66, 0.16);
+}
+:global([data-theme='dark']) .pageNav { background: var(--ifm-background-surface-color); }
+.pageNavTitle { display: block; padding: 0 0.4rem 0.35rem; color: var(--margo-navy); font-size: 0.74rem; }
+:global([data-theme='dark']) .pageNavTitle { color: var(--ifm-color-primary); }
+.pageNav ol { border-left: none; margin-top: 0.25rem; }
+.pageNav a { border-left: none; border-radius: 8px; margin-left: 0; padding: 0.4rem 0.5rem; }
+.navActive { border-left: none !important; box-shadow: inset 3px 0 0 hsl(var(--h) 75% 45%); }
+.aboutGrid { grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); }
+.about { margin-top: -2rem; }
+@media (max-width: 996px) {
+  .navCol { margin-top: 0; }
+  .pageNav { border-radius: 0; box-shadow: 0 4px 10px rgba(0, 25, 66, 0.08); border: none; padding: 0.4rem 0; }
+  .pageNavTitle { display: none; }
+  .navActive { box-shadow: none; }
+  .about { margin-top: 1rem; }
+}
