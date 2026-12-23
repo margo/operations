@@ -2,11 +2,12 @@
 sidebar_position: 3
 title: After you join
 description: 'Getting each participant access: registration, EasyCLA, LFX and community channels.'
+sidebar_label: 'After you join'
 ---
 
 <Summary>
 
-When the agreement is fully executed, the Margo PM sends a welcome email. Each person who will take part then completes five steps.
+Onboarding starts when the agreement is fully executed: the Margo PM sends a welcome email to your contacts. Your organisation names a **CLA Manager**, then each person who will take part completes five steps.
 
 </Summary>
 

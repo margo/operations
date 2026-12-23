@@ -1,6 +1,6 @@
 ---
 title: 'TWG Charter and Appendices A–B'
-sidebar_label: TWG Charter and Appendices
+sidebar_label: 'TWG Charter and Appendices · pp. 8–16'
 sidebar_position: 6
 toc_max_heading_level: 3
 description: 'The Technical Working Group Charter, with the options Margo selected.'

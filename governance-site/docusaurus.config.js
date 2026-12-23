@@ -79,9 +79,10 @@ const config = {
         logo: {alt: 'Margo home', src: LOGO_WHITE},
         title: 'Operations',
         items: [
+          {to: '/docs/onboarding/membership-levels', label: 'Before you join', position: 'left', activeBaseRegex: '/docs/(onboarding/membership-levels|membership-agreement/?$|membership-agreement/intellectual-property)'},
+          {to: '/docs/onboarding/joining', label: 'Joining', position: 'left', activeBaseRegex: '/docs/(onboarding/joining|membership-agreement/(what-you-sign|membership-agreement-form|project-charter|working-group-charters|sponsorship-agreement|appendix-c))'},
+          {to: '/docs/onboarding/after-joining', label: 'Onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/(after-joining|technical-orientation)'},
           {to: '/docs/governance/overview', label: 'Governance', position: 'left', activeBaseRegex: '/docs/governance/'},
-          {to: '/docs/membership-agreement', label: 'Membership Agreement', position: 'left', activeBaseRegex: '/docs/membership-agreement'},
-          {to: '/docs/onboarding/joining', label: 'Joining and onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/'},
           {to: '/docs/reference/faq', label: 'FAQ', position: 'left'},
           {href: `${SITE}/about/members/join/`, label: 'Become a Member', position: 'right', className: 'navbar-cta'},
           {href: 'https://github.com/margo', position: 'right', className: 'header-github-link', 'aria-label': 'Margo on GitHub'},
@@ -103,10 +104,11 @@ const config = {
           {
             title: 'Membership',
             items: [
-              {label: 'Membership Agreement guide', to: '/docs/membership-agreement'},
-              {label: 'What you sign', to: '/docs/membership-agreement/what-you-sign'},
-              {label: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
               {label: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
+              {label: 'The Membership Agreement', to: '/docs/membership-agreement'},
+              {label: 'How joining and signing work', to: '/docs/onboarding/joining'},
+              {label: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
+              {label: 'After you join', to: '/docs/onboarding/after-joining'},
               {label: 'FAQ', to: '/docs/reference/faq'},
             ],
           },

@@ -292,3 +292,23 @@
   .pageNav a { font-size: 0.8rem; padding: 0.3rem 0.4rem; }
   .pageNavTitle { font-size: 0.68rem; }
 }
+
+/* Hero: stage label above each entry card */
+.journeyStage { grid-column: 2; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: hsl(var(--h) 45% 38%); }
+
+/* "Where are you?" grouped by stage */
+.stageGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.stageCol { --c: hsl(var(--h) 45% 42%); display: flex; flex-direction: column; gap: 0.5rem; padding: 0.75rem; border-radius: 12px; background: hsl(var(--h) 50% 97%); border-top: 4px solid var(--c); }
+:global([data-theme='dark']) .stageCol { background: hsl(var(--h) 25% 14%); }
+.stageHead { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.15rem; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); }
+.stageNum { width: 1.4rem; height: 1.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #fff; font-size: 0.75rem; letter-spacing: 0; }
+.stageCard {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.5rem; padding: 0.6rem 0.75rem; border-radius: 9px;
+  background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-color-emphasis-200);
+  color: inherit !important; text-decoration: none !important; transition: border-color 0.15s, transform 0.15s;
+}
+.stageCard:hover { border-color: var(--c); transform: translateY(-1px); }
+.stageCard .icon { font-size: 1.1rem; }
+.stageCardTitle { flex: 1; font-weight: 600; font-size: 0.9rem; line-height: 1.3; }
+.stageCard .cta { flex-basis: 100%; padding-top: 0; font-size: 0.8rem; }
+@media (max-width: 996px) { .stageGrid { grid-template-columns: 1fr; } }

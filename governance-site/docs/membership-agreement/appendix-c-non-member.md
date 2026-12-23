@@ -1,6 +1,6 @@
 ---
 title: 'Appendix C: Non-Member Agreement (page 17)'
-sidebar_label: 'Appendix C: Non-members'
+sidebar_label: 'Appendix C: Non-members · p. 17'
 sidebar_position: 9
 description: 'How a non-member can give feedback or take part in a Margo Working Group, and what they agree to.'
 ---

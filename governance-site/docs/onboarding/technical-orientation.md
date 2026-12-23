@@ -6,28 +6,28 @@ description: 'What Margo delivers, how releases work, where the work lives and h
 
 <Summary>
 
-Margo defines how edge **applications**, **edge devices** and **workload fleet managers** from different suppliers work together, building on existing IT standards.
+Margo defines how edge **applications**, the **workload targets** they run on (called devices before PR4) and **workload fleet managers** from different suppliers work together, building on existing IT standards. The latest release is **Preview Release 4 (PR4)**; see [docs.margo.org](https://docs.margo.org/).
 
 </Summary>
 
 ## What Margo delivers
 
 <Cards cols={3} items={[
-  {icon: '📘', title: 'Specification', text: 'Pre-Draft, published at docs.margo.org.', to: 'https://docs.margo.org/'},
-  {icon: '🧪', title: 'Reference implementation', text: 'Code-first sandbox: application repository, fleet manager, edge devices. A few weeks behind the spec.', to: 'https://github.com/margo/sandbox'},
+  {icon: '📘', title: 'Specification', text: 'Pre-Draft, published at docs.margo.org. From PR4 a core specification plus deployment specifications (Helm, Compose).', to: 'https://docs.margo.org/'},
+  {icon: '🧪', title: 'Reference implementation', text: 'Code-first sandbox: application registry, fleet manager and workload targets. Trails each specification release by a few weeks.', to: 'https://github.com/margo/sandbox'},
   {icon: '✅', title: 'Compliance toolkit', text: 'Conformance tests, planned for General Availability (GA1).'},
 ]} />
 
 ## Releases
 
 <Flow label="Release path" steps={[
-  {title: 'Preview Releases', who: 'Quarterly', text: 'PR1, PR2… Pre-Draft snapshots (mid-Mar, Jun, Sep, Dec)'},
+  {title: 'Preview Releases', who: 'Quarterly', text: 'PR1, PR2… Pre-Draft snapshots cut on 15 March, June, September and December'},
   {title: 'Evaluate and feed back', who: 'Suppliers', text: 'Prototypes only: APIs may change'},
   {title: 'Plugfests', who: 'Members', text: 'Test implementations against each other', to: 'https://margo.org/events/'},
   {title: 'GA1', who: 'General Availability', text: 'Stable APIs, conformance tools, conformant reference implementations'},
 ]} />
 
-Today's workflows: enrolling devices and application repositories with a fleet manager, deploying and removing applications, and viewing telemetry (OpenTelemetry) and infrastructure metrics. Roadmap: [project dashboard](https://margo.github.io/project-dashboard/) · Source: [Margo FAQ](https://margo.org/about/faq/)
+No GA1 date is set yet. Roadmap: [project dashboard](https://margo.github.io/project-dashboard/) · Source: [Margo FAQ](https://margo.org/about/faq/)
 
 ## Where the work lives
 

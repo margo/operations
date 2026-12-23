@@ -1,6 +1,6 @@
 ---
 title: Project Charter (pages 4–7)
-sidebar_label: Project Charter
+sidebar_label: 'Project Charter · pp. 4–7'
 sidebar_position: 5
 toc_max_heading_level: 2
 description: 'The Margo Project Charter, section by section: membership levels, governance, contributions, term and withdrawal, warranties, confidentiality, antitrust and definitions.'

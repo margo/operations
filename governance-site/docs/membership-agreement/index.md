@@ -1,6 +1,6 @@
 ---
 title: Understanding the Margo Membership Agreement
-sidebar_label: Overview
+sidebar_label: 'The Membership Agreement'
 sidebar_position: 1
 description: 'What the Margo Membership Agreement is, why it is signed as is, how signing works and what the package contains.'
 ---
@@ -11,9 +11,26 @@ Every organisation joins Margo by signing the **Margo Membership Agreement**: on
 
 </Summary>
 
-<JoinLinks />
+## How signing works {#how-signing-works}
 
-## The Margo Membership Agreement {#signed-as-is}
+The agreement is signed electronically through **DocuSign**, after your LFX application is approved. [All nine steps of joining](../onboarding/joining.md)
+
+<Flow label="How signing works" steps={[
+  {title: 'Agreement sent by DocuSign', role: 'lf', text: 'To your Authorised Signatory'},
+  {title: 'Signatory signs', role: 'org', who: 'Your signatory', text: 'The three areas, signed as is', to: '/docs/membership-agreement/what-you-sign#three-areas'},
+  {title: 'Countersigned', role: 'chair', text: 'Margo Chair; your one-year term starts'},
+  {title: 'Fully executed', role: 'lf', text: 'PM notified; onboarding starts', to: '/docs/onboarding/after-joining'},
+]} />
+
+Steering and General Members also sign the **Sponsorship Agreement**, which the Linux Foundation countersigns.
+
+<SignAreas compact />
+
+:::info How long does it take?
+The Margo steps usually take days. The overall timeline depends on your organisation's internal processes, chiefly **legal review**, budget approval and finding an authorised signatory. Start the legal review early with the [page-by-page walkthrough](what-you-sign.md).
+:::
+
+## Signed as is, by every member {#signed-as-is}
 
 <div class="rule-panel">
 
@@ -33,27 +50,6 @@ Every member, whatever its size or level, conforms to the same rules: the same g
 Legal teams often ask to update a clause or add text, for example a sentence about a change of membership level. **These requests cannot be accepted.** The agreement is a standard Joint Development Foundation document executed unchanged by every member. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org); we will explain how the agreement already covers the point.
 :::
 
-## How signing works {#how-signing-works}
-
-The agreement is signed electronically through **DocuSign**.
-
-<Flow label="How signing works" steps={[
-  {title: 'Review', role: 'org', text: 'Legal review of the non-executable copy'},
-  {title: 'Apply', role: 'org', text: 'Submit the LFX AutoJoin application; name your signatory'},
-  {title: 'Application reviewed', role: 'pm', text: 'Approval triggers the DocuSign envelope'},
-  {title: 'Sign', role: 'org', who: 'Your signatory', text: 'The three areas to sign', to: '/docs/membership-agreement/what-you-sign#three-areas'},
-  {title: 'Countersign', role: 'chair', text: 'Agreement fully executed; your one-year term starts'},
-  {title: 'Onboarding', role: 'pm', text: 'Starts on full execution', to: '/docs/onboarding/after-joining'},
-]} />
-
-Steering and General Members also sign the **Sponsorship Agreement**, which the Linux Foundation countersigns. Once the agreement is fully executed, the Margo PM starts [onboarding](../onboarding/after-joining.md).
-
-<SignAreas compact />
-
-:::info How long does it take?
-The Margo steps usually take days. The overall timeline depends on your organisation's internal processes, chiefly **legal review**, budget approval and finding an authorised signatory. Start the legal review early with the [page-by-page walkthrough](what-you-sign.md).
-:::
-
 ## The package {#the-package}
 
 **JDF 5.0.1, Margo 1.0, 19 March 2024**, 19 pages. The copy here is non-executable; the copy for signature comes through DocuSign. The [walkthrough](what-you-sign.md) takes you through every page.
@@ -71,3 +67,5 @@ Page 1 is JDF background; pages 10–11 (Marketing Working Group) are not active
 :::caution Not legal advice
 This guide explains the agreement and does not amend it. Take your own legal advice. The PDF and executed agreements prevail.
 :::
+
+<JoinLinks />
