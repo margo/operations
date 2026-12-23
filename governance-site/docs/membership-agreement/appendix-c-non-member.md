@@ -35,6 +35,10 @@ Broader than the member terms: it covers all IP rights, including patents, for t
 
 The non-member warrants, to the best of its knowledge, that it has the right to provide the Contributions (and to do so for its company). The Project need not use them.
 
+<span class="label">What it means for you</span>
+
+Contribute only what you have the right to share.
+
 </details>
 
 <details>
@@ -56,6 +60,10 @@ Unlike members, non-members have an explicit, time-limited confidentiality oblig
 <span class="label">In plain terms</span>
 
 Source code is subject to the [DCO 1.1](http://developercertificate.org/) and the repository licence (MIT for the TWG). Data follows the licence stated in the repository.
+
+<span class="label">What it means for you</span>
+
+Sign off every commit (`git commit -s`).
 
 </details>
 

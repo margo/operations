@@ -3,7 +3,7 @@
 // Roles are used rather than names so the page stays correct when people change.
 
 export const ACTORS = {
-  org: {label: 'Applicant organisation'},
+  org: {label: 'Joining organisation'},
   pm: {label: 'Margo PM (Linux Foundation)'},
   mo: {label: 'Linux Foundation (DocuSign)'},
   chair: {label: 'Margo Chair'},
@@ -72,9 +72,8 @@ export const STEPS = [
     actor: 'org',
     summary: 'Signed as is, by a person authorised to bind your organisation.',
     todo: [
-      'Membership Agreement, Page 1 of 2 (PDF p. 2): complete any DocuSign field.',
-      'Membership Agreement, Page 2 of 2 (PDF p. 3): enter the membership level, complete the Member block and sign.',
-      'Steering and General: Sponsorship Agreement, Page 2 of 2 (PDF p. 19): sign.',
+      'Three areas: ① membership level and ② Member signature block (Membership Agreement, PDF p. 3); ③ Sponsorship Agreement signature (PDF p. 19, Steering and General only).',
+      'Enter the full postal address, not just a region or country.',
       'The agreement is signed as is: edits, riders and side letters are not accepted.',
     ],
     links: [

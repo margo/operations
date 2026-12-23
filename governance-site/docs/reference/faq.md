@@ -26,7 +26,7 @@ No. Every member signs the same agreement, as is. [Why](../membership-agreement/
 <details>
 <summary>What do we sign?</summary>
 
-The Membership Agreement (p. 3). Steering and General Members also sign the Sponsorship Agreement (pp. 18–19). [What you sign](../membership-agreement/what-you-sign.md)
+Three areas: ① membership level and ② the Member signature block, with the full postal address, on the Membership Agreement (PDF p. 3); ③ for Steering and General Members, the Sponsorship Agreement signature (PDF p. 19). [What you sign](../membership-agreement/what-you-sign.md)
 
 </details>
 

@@ -125,3 +125,46 @@ a.flink:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0, 0, 0
 .slabel { display: block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--margo-cyan); margin-bottom: 0.25rem; }
 .cpoints { margin: 0.25rem 0 0; padding-left: 1.1rem; font-size: 0.9rem; }
 .cpoints li { margin-bottom: 0.15rem; }
+
+/* ---------- Role chips (who does a step) ---------- */
+.role {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.1rem 0.55rem 0.1rem 0.4rem; border-radius: 999px; margin: 0.1rem 0;
+  font-size: 0.72rem; font-weight: 700; line-height: 1.4;
+  color: var(--rc); background: color-mix(in srgb, var(--rc) 12%, var(--ifm-background-surface-color));
+  border: 1.5px solid var(--rc);
+}
+[data-theme='dark'] .role { color: color-mix(in srgb, var(--rc) 45%, #fff); border-color: color-mix(in srgb, var(--rc) 55%, #fff); }
+.role i, .roleLegend i { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--rc); display: inline-block; }
+.roleLegend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; margin-top: 0.75rem; font-size: 0.8rem; color: var(--ifm-color-emphasis-800); }
+.roleLegend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.rlTitle { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+
+/* ---------- Three areas to sign ---------- */
+.sign {
+  margin: 1.25rem 0 1.75rem; padding: 1rem 1.1rem 1.1rem; border-radius: 14px;
+  border: 2px solid #15803d; background: color-mix(in srgb, #15803d 7%, var(--ifm-background-surface-color));
+}
+[data-theme='dark'] .sign { border-color: #4ade80; }
+.signHead { font-weight: 700; font-size: 1.05rem; color: #15803d; margin-bottom: 0.75rem; }
+[data-theme='dark'] .signHead { color: #4ade80; }
+.signGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.75rem; }
+.signArea {
+  position: relative; display: flex; flex-direction: column; gap: 0.15rem;
+  padding: 0.8rem 0.9rem 0.85rem 3rem; border-radius: 10px;
+  background: var(--ifm-background-surface-color); border: 1px solid color-mix(in srgb, #15803d 35%, transparent);
+}
+.signNum {
+  position: absolute; left: 0.75rem; top: 0.8rem; width: 1.7rem; height: 1.7rem; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; color: #fff; background: #15803d;
+}
+.signTitle { font-weight: 700; }
+.signWhere { font-size: 0.8rem; color: var(--ifm-color-emphasis-800); }
+.signWho { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #15803d; }
+[data-theme='dark'] .signWho { color: #4ade80; }
+.signText { font-size: 0.86rem; margin-top: 0.25rem; }
+.signFoot { margin-top: 0.7rem; font-size: 0.88rem; }
+.signCompact .signArea { padding-top: 0.65rem; padding-bottom: 0.65rem; }
+.role { align-items: flex-start; border-radius: 10px; }
+.role i { flex: none; margin-top: 0.32rem; }
+.roleLegend i { flex: none; }

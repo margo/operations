@@ -1,16 +1,16 @@
 /* Colour per role. Edit here to change the palette. */
 .flow {
-  --c-org: #d48a1c;
-  --c-pm: #00358c;
-  --c-mo: #1597c4;
-  --c-chair: #6a4fd1;
+  --c-org: #4f46e5;
+  --c-pm: #0f766e;
+  --c-mo: #00358c;
+  --c-chair: #9333ea;
   padding: 3rem 0 1rem;
 }
 :global([data-theme='dark']) .flow {
-  --c-org: #f2b552;
-  --c-pm: #8fb4ff;
-  --c-mo: #5cc8ea;
-  --c-chair: #b6a3ff;
+  --c-org: #a5b4fc;
+  --c-pm: #5eead4;
+  --c-mo: #8fb4ff;
+  --c-chair: #d8b4fe;
 }
 
 .heading { margin-bottom: 0.25rem; }

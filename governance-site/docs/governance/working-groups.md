@@ -44,11 +44,11 @@ Your organisation is bound by the TWG Charter as soon as it **contributes** or *
 ## How a specification is approved
 
 <Flow label="Specification approval" steps={[
-  {title: 'Pre-Draft', who: 'TWG Chair'},
-  {title: 'IP exclusion review', who: 'Each participant', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
-  {title: 'Draft Deliverable', who: 'TWG'},
-  {title: 'WG Approved', who: 'TWG'},
-  {title: 'Approved Deliverable', who: 'Steering Committee'},
+  {title: 'Pre-Draft', role: 'twg', who: 'TWG Chair'},
+  {title: 'IP exclusion review', role: 'org', who: 'Each participant', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
+  {title: 'Draft Deliverable', role: 'twg'},
+  {title: 'WG Approved', role: 'twg'},
+  {title: 'Approved Deliverable', role: 'sc'},
 ]} />
 
 Detail: [Decision making](decision-making.md) · Repositories and how to contribute: [Technical orientation](../onboarding/technical-orientation.md)

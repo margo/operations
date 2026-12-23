@@ -7,11 +7,15 @@ description: 'The Membership Agreement PDF page by page: what each page is, what
 
 <Summary>
 
-The PDF has 19 pages. Each section restarts its own numbering in the footer (for example *Membership Agreement · Page 1 of 2*). Your organisation **completes and signs the Membership Agreement** (PDF pages 2–3) and, for Steering and General Members, **signs the Sponsorship Agreement** (PDF page 19). Everything else you read: it binds you by reference.
+The PDF has 19 pages. Each section restarts its own numbering in the footer (for example *Membership Agreement · Page 1 of 2*). There are **three areas to complete and sign**: two on the Membership Agreement (every member) and one on the Sponsorship Agreement (Steering and General Members). Everything else you read: it binds you by reference.
 
 </Summary>
 
 <JoinLinks />
+
+## Three areas to sign {#three-areas}
+
+<SignAreas />
 
 ## The pages at a glance
 
@@ -33,18 +37,19 @@ The PDF has 19 pages. Each section restarts its own numbering in the footer (for
 
 ### PDF page 2 · Membership Agreement, Page 1 of 2 {#p2}
 
-**📝 Complete in DocuSign.** The first page of the document you sign. It records Margo's selections: project name, description, Steering Committee composition, initial leadership and funding model. Check it is the Margo agreement, then complete any field DocuSign presents on this page. [Clause by clause](membership-agreement-form.md)
+**📖 Read.** The first page of the document you sign. No signature here. It records Margo's selections: project name, description, Steering Committee composition, initial leadership and funding model. Check it is the Margo agreement. [Clause by clause](membership-agreement-form.md)
 
 ### PDF page 3 · Membership Agreement, Page 2 of 2 {#signature-page}
 
-**✍️ Sign.** Your signatory completes the *By the Member* column:
+**✍️ Sign: areas 1 and 2.** Every member completes this page. Your signatory fills in the *By the Member* column:
 
 | Field | Enter |
 | --- | --- |
-| Membership Level | Steering Member, General Member or Contributor |
-| Signature, Print Name, Title | A person **authorised to bind your organisation** |
+| **① Membership Level** | Steering Member, General Member or Contributor |
+| **② Signature, Print Name, Title** | A person **authorised to bind your organisation** |
 | Company Name | Full legal entity name, as on your Linux Foundation membership |
-| Email, Address | Signatory's business email; registered address |
+| Email | Signatory's business email |
+| **Address** | **Full postal address**: street, town or city, postcode and country. A region or country alone is not accepted. |
 | Date | Date of signature |
 
 DocuSign then routes it to the **Margo Chair**, who signs *By the Project*. Your one-year term starts on that date ([PC §8.1](project-charter.md#pc-8)). The signature also binds your Affiliates ([PC §18.1](project-charter.md#pc-18)).
@@ -71,20 +76,22 @@ DocuSign then routes it to the **Margo Chair**, who signs *By the Project*. Your
 
 ### PDF pages 18–19 · Project Sponsorship Agreement, Pages 1–2 of 2 {#p18-19}
 
-**📖 Read page 1, ✍️ sign page 2** (Steering and General Members). An agreement with **the Linux Foundation**, which countersigns. [Explained](sponsorship-agreement.md)
+**📖 Read page 1, ✍️ sign page 2: area 3** (Steering and General Members). An agreement with **the Linux Foundation**, which countersigns. [Explained](sponsorship-agreement.md)
 
 | Field | Enter |
 | --- | --- |
 | Fund Participant | Full legal entity name |
 | Fund Name | Pre-filled: *Margo Fund* |
 | Sponsorship Level | Same level as the Membership Agreement |
-| Signature, Name, Title, Date | Authorised signatory |
+| **③ Signature, Name, Title, Date** | Authorised signatory |
 
 ## Before you sign {#signature-checklist}
 
 - [ ] Membership level matches internal approval and budget.
 - [ ] Signatory can bind the organisation and its Affiliates.
 - [ ] Legal entity name matches the Linux Foundation membership.
+- [ ] The **full postal address** is entered, not just a region or country.
+- [ ] All **three areas** are complete (area 3 for Steering and General only).
 - [ ] Legal and IP teams have reviewed the [IP terms](intellectual-property.md) and [exclusion review](intellectual-property.md#ip-exclusion-review).
 - [ ] A **CLA Manager** is named for [EasyCLA](intellectual-property.md#easycla).
 - [ ] Engineers know that contributing binds the organisation and commits need a DCO sign-off.

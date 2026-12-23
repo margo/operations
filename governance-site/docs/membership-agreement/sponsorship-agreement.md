@@ -6,7 +6,7 @@ toc_max_heading_level: 2
 description: 'The directed fund agreement between paying Margo members and the Linux Foundation: fees, invoicing, refunds and termination.'
 ---
 
-Margo's funds are held in a **Linux Foundation directed fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**.
+Margo's funds are held in a **Linux Foundation directed fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**. Its signature block (Page 2 of 2, PDF p. 19) is [signing area ③](what-you-sign.md#three-areas).
 
 <Facts items={[
   {value: 'US$75k / 25k / 0', label: 'Steering / General / Contributor'},
@@ -53,6 +53,10 @@ Expect a part-year invoice after year one, then annual invoices each January.
 <span class="label">In plain terms</span>
 
 It ends automatically when your Project membership ends. The LF may also end it if the Project stops operating, you materially breach Project or LF charters or policies, the Steering Committee asks, you cease to be a Project member, or law prevents the LF accepting the fee. **No refunds for any reason.**
+
+<span class="label">What it means for you</span>
+
+Leaving Margo ends the Sponsorship Agreement automatically; fees already paid stay with the fund.
 
 </details>
 

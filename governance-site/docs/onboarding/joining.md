@@ -16,6 +16,8 @@ Apply in LFX; the agreement is signed by your signatory and then the Margo Chair
 
 <JoiningFlow />
 
+<SignAreas compact />
+
 ## Have ready
 
 | Item | Why |

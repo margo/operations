@@ -43,7 +43,7 @@ The Project became effective when two Steering Committee members executed the Me
 
 <span class="label">What it means for you</span>
 
-The Steering Committee approves new members; in practice this happens through application review and the Chair's countersignature (TO CONFIRM).
+The Steering Committee approves new members. In practice the Margo PM reviews the application and the Chair countersigns the agreement (TO CONFIRM that this is the approval mechanism).
 
 </details>
 
@@ -239,7 +239,7 @@ A member may withdraw from a Working Group or from the Project **at any time** b
 
 <span class="label">What it means for you</span>
 
-Withdrawal is immediate, but fees already paid are not refunded ([Sponsorship Agreement](sponsorship-agreement.md#sa-3)) and some obligations continue (§8.5).
+Withdrawal is immediate, but fees are not refunded ([Sponsorship Agreement](sponsorship-agreement.md#sa-3)) and licences and patent commitments already given continue (§8.5). To change level instead, see [Levels and fees](../onboarding/membership-levels.md#changing-level).
 
 </details>
 
@@ -278,7 +278,7 @@ Members that signed a Project Sponsorship Agreement must stay current on payment
 
 <span class="label">What it means for you</span>
 
-Pay invoices within the 30-day term to keep your voting rights and access.
+Pay invoices within the 30-day term to avoid the risk of suspension.
 
 </details>
 
@@ -418,7 +418,7 @@ Do not contribute export-controlled technology (for example certain cryptography
 
 <span class="label">In plain terms</span>
 
-Margo has adopted the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/) as its code of conduct. Report concerns to the Chair or the JDF General Manager.
+Margo has adopted a code of conduct, named in the charter as the "Community Covenant 1.0" and linked to the [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/). Report concerns to the Chair or the JDF General Manager.
 
 <span class="label">What it means for you</span>
 
@@ -480,6 +480,10 @@ Your membership, and your IP commitments, extend to your group companies within 
 
 A decision made under §4.1: consensus, or failing that a Supermajority Vote.
 
+<span class="label">What it means for you</span>
+
+Wherever the agreement says a body must "Approve" something, this is the process.
+
 </details>
 
 <details>
@@ -488,6 +492,10 @@ A decision made under §4.1: consensus, or failing that a Supermajority Vote.
 <span class="label">In plain terms</span>
 
 Each level means the party **and its Affiliates** that signed at that level, unless they have withdrawn, been terminated or changed level.
+
+<span class="label">What it means for you</span>
+
+Your group companies within the Affiliate definition share your membership and your commitments.
 
 </details>
 
@@ -500,7 +508,7 @@ A party Joins a Working Group by entering into the Membership Agreement **and** 
 
 <span class="label">What it means for you</span>
 
-This is the trigger for the Working Group's IP terms. See [What you sign](what-you-sign.md#what-you-do-not-sign).
+This is the trigger for the Working Group's IP terms. See [How you become bound](working-group-charters.md#how-you-become-bound).
 
 </details>
 
@@ -510,6 +518,10 @@ This is the trigger for the Working Group's IP terms. See [What you sign](what-y
 <span class="label">In plain terms</span>
 
 The Project is Margo as established under this Charter. The Series Agreement is the agreement creating the Margo Series under JDF Projects, LLC.
+
+<span class="label">What it means for you</span>
+
+This is why legal documents name *Joint Development Foundation Projects, LLC, Margo Series*.
 
 </details>
 
@@ -522,7 +534,7 @@ At least **3/4** of the Steering Members (or Working Group Participants) that at
 
 <span class="label">What it means for you</span>
 
-Attendance affects your voting rights. See the [worked example](../governance/decision-making.md#worked-example).
+Attendance affects your voting rights. See the [example](../governance/decision-making.md#consensus-then-supermajority).
 
 </details>
 
@@ -532,6 +544,10 @@ Attendance affects your voting rights. See the [worked example](../governance/de
 <span class="label">In plain terms</span>
 
 A Working Group is established by a Working Group Charter with a defined Scope. A Working Group Participant is a member that has Joined it.
+
+<span class="label">What it means for you</span>
+
+Margo's only active Working Group is the Technical Working Group.
 
 </details>
 

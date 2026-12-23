@@ -11,11 +11,11 @@ When the agreement is fully executed, the Margo PM sends a welcome email. Each p
 </Summary>
 
 <Flow label="Participant onboarding" steps={[
-  {title: 'Register', text: 'Registration form; GitHub invite', to: '#1-registers'},
-  {title: 'EasyCLA', text: 'Authorised by your CLA Manager', to: '#2-gets-authorised-in-easycla'},
-  {title: 'Linux Foundation ID', text: 'For mailing lists and LFX', to: '#3-creates-a-linux-foundation-id'},
-  {title: 'Join channels', text: 'Lists, Discourse, GitHub, events', to: '#4-joins-the-channels'},
-  {title: 'Get oriented', text: 'Releases, repos, contributing', to: '/docs/onboarding/technical-orientation'},
+  {title: 'Register', role: 'org', who: 'Each participant', text: 'Registration form; GitHub invite', to: '#1-registers'},
+  {title: 'EasyCLA', role: 'org', who: 'Each participant', text: 'Authorised by your CLA Manager', to: '#2-gets-authorised-in-easycla'},
+  {title: 'Linux Foundation ID', role: 'org', who: 'Each participant', text: 'For mailing lists and LFX', to: '#3-creates-a-linux-foundation-id'},
+  {title: 'Join channels', role: 'org', who: 'Each participant', text: 'Lists, Discourse, GitHub, events', to: '#4-joins-the-channels'},
+  {title: 'Get oriented', role: 'org', who: 'Each participant', text: 'Releases, repos, contributing', to: '/docs/onboarding/technical-orientation'},
 ]} />
 
 ## 1. Registers

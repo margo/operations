@@ -43,12 +43,12 @@ Appeal **in writing** to the Chair (Steering Committee decisions) or TWG Chair (
 ## From draft to Approved Deliverable
 
 <Flow label="Deliverable path" steps={[
-  {title: 'Pre-Draft', who: 'TWG Chair', text: 'Any participant submits'},
-  {title: 'IP exclusion review', who: 'Margo practice', text: 'File Exclusion Notices', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
-  {title: 'Draft Deliverable', who: 'TWG', text: 'Basis for further work'},
-  {title: 'WG Approved', who: 'TWG', text: 'Scope objectives met'},
-  {title: 'Approved Deliverable', who: 'Steering Committee', text: 'Patent commitments attach'},
-  {title: 'Published', who: 'Project Chair', text: 'With licensing terms'},
+  {title: 'Pre-Draft', role: 'twg', who: 'TWG Chair', text: 'Any participant submits'},
+  {title: 'IP exclusion review', role: 'org', who: 'Each participant', text: 'File Exclusion Notices', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
+  {title: 'Draft Deliverable', role: 'twg', text: 'Basis for further work'},
+  {title: 'WG Approved', role: 'twg', text: 'Scope objectives met'},
+  {title: 'Approved Deliverable', role: 'sc', text: 'Patent commitments attach'},
+  {title: 'Published', role: 'chair', who: 'Project Chair', text: 'With licensing terms'},
 ]} />
 
 Exclusions must be filed before Approved Deliverable. A member that leaves stays bound for Draft Deliverables 45 days before it left ([PC §8.5](../membership-agreement/project-charter.md#pc-8)). Submissions to other standards bodies need Steering Committee approval ([Appendix A §4.6](../membership-agreement/working-group-charters.md#a-4)).
