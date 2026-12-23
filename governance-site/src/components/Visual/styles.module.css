@@ -168,3 +168,26 @@ a.flink:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0, 0, 0
 .role { align-items: flex-start; border-radius: 10px; }
 .role i { flex: none; margin-top: 0.32rem; }
 .roleLegend i { flex: none; }
+
+/* ---------- Compact sizing (site-wide) ---------- */
+.cards { gap: 0.65rem; margin: 0.75rem 0 1.4rem; }
+.card { padding: 0.75rem 0.9rem; gap: 0.15rem; border-radius: 10px; }
+.cicon { font-size: 1.15rem; margin-bottom: 0.1rem; }
+.ctitle { font-size: 0.95rem; }
+.ctext, .cpoints { font-size: 0.85rem; line-height: 1.4; }
+.facts { gap: 0.6rem; margin: 0.75rem 0 1.4rem; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); }
+.fact { padding: 0.65rem 0.8rem; border-radius: 10px; }
+.fvalue { font-size: 1.12rem; }
+.flabel { font-size: 0.8rem; }
+.fnote { font-size: 0.74rem; }
+.pricing { gap: 0.75rem; margin: 0.9rem 0 1.4rem; }
+.tier { padding: 1rem 1.05rem 0.8rem; }
+.tprice { font-size: 1.6rem; }
+.tier ul { font-size: 0.85rem; }
+.summary { padding: 0.8rem 1.05rem; font-size: 0.97rem; margin-bottom: 1.2rem; }
+.flowWrap { margin: 1rem 0 1.4rem; }
+.flink { padding: 0.7rem 0.75rem 0.75rem; }
+.ftext { font-size: 0.82rem; }
+.decision { padding: 1rem; margin: 1rem 0 1.4rem; }
+.sign { padding: 0.85rem 0.95rem 0.95rem; margin: 1rem 0 1.4rem; }
+.signArea { padding: 0.65rem 0.8rem 0.7rem 2.8rem; }

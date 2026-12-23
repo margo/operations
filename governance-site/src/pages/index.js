@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect, useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
@@ -127,7 +127,7 @@ function SignedAsIs() {
 
 function Ready() {
   return (
-    <section className={styles.situations}>
+    <section id="ready" className={styles.situations}>
       <div className="container">
         <Heading as="h2">Ready to join?</Heading>
         <p className={styles.lede}>Review the agreement with your legal team, compare the levels, then apply through LFX.</p>
@@ -139,7 +139,7 @@ function Ready() {
 
 function Leadership() {
   return (
-    <section className={styles.sections}>
+    <section id="leadership" className={styles.sections}>
       <div className="container">
         <Heading as="h2">Margo leadership</Heading>
         <p className={styles.lede}>The Chair leads the Steering Committee and countersigns Membership Agreements for the Project. The Technical Working Group Chair leads the specification and reference implementation work.</p>
@@ -151,7 +151,7 @@ function Leadership() {
 
 function Situations() {
   return (
-    <section className={styles.situations}>
+    <section id="where-are-you" className={styles.situations}>
       <div className="container">
         <Heading as="h2">Where are you?</Heading>
         <p className={styles.lede}>Pick the situation you are in. Each page says what applies, what to do and where the detail is.</p>
@@ -171,7 +171,7 @@ function Situations() {
 
 function Sections() {
   return (
-    <section className={styles.sections}>
+    <section id="explore" className={styles.sections}>
       <div className="container">
         <Heading as="h2">Explore the guide</Heading>
         <div className={styles.sectionGrid}>
@@ -188,6 +188,53 @@ function Sections() {
   );
 }
 
+// "On this page" menu for the cover page. Highlights the section being read.
+const PAGE_NAV = [
+  {id: 'ready', label: 'Ready to join?'},
+  {id: 'where-are-you', label: 'Where are you?'},
+  {id: 'explore', label: 'Explore the guide'},
+  {id: 'leadership', label: 'Margo leadership'},
+  {id: 'how-joining-works', label: 'How joining works'},
+];
+
+function PageNav() {
+  const [active, setActive] = useState(PAGE_NAV[0].id);
+  useEffect(() => {
+    const els = PAGE_NAV.map((n) => document.getElementById(n.id)).filter(Boolean);
+    const io = new IntersectionObserver(
+      (entries) => {
+        const seen = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (seen.length) setActive(seen[0].target.id);
+      },
+      {rootMargin: '-90px 0px -55% 0px', threshold: 0},
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+  // On small screens the menu is a horizontal chip bar: keep the active chip visible.
+  useEffect(() => {
+    if (window.innerWidth > 996) return;
+    const el = document.querySelector(`nav[aria-label="On this page"] a[href="#${active}"]`);
+    const bar = el && el.closest('ol');
+    if (bar) bar.scrollTo({left: el.offsetLeft - 16, behavior: 'smooth'});
+  }, [active]);
+  return (
+    <nav className={styles.pageNav} aria-label="On this page">
+      <span className={styles.pageNavTitle}>On this page</span>
+      <ol>
+        {PAGE_NAV.map((n, i) => (
+          <li key={n.id}>
+            <a href={`#${n.id}`} className={clsx(active === n.id && styles.navActive)} style={{'--h': Math.round(4 + (136 * i) / (PAGE_NAV.length - 1))}}>
+              <span className={styles.navNum}>{i + 1}</span>
+              {n.label}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
 export default function Home() {
   return (
     <Layout
@@ -197,11 +244,18 @@ export default function Home() {
       <main>
         <About />
         <SignedAsIs />
-        <Ready />
-        <Situations />
-        <Sections />
-        <Leadership />
-        <JoiningFlow />
+        <div className={clsx('container', styles.withNav)}>
+          <div className={styles.navCol}>
+            <PageNav />
+          </div>
+          <div className={styles.mainCol}>
+            <Ready />
+            <Situations />
+            <Sections />
+            <Leadership />
+            <JoiningFlow />
+          </div>
+        </div>
       </main>
     </Layout>
   );

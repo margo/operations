@@ -12,3 +12,10 @@
 .icon { font-size: 1.5rem; line-height: 1; }
 .title { font-weight: 700; color: var(--ifm-color-primary); }
 .text { font-size: 0.9rem; color: var(--ifm-color-emphasis-700); }
+
+/* compact */
+.grid { gap: 0.7rem; margin: 0.9rem 0 1.3rem; }
+.card { padding: 0.75rem 0.95rem; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.5rem; border-radius: 10px; }
+.icon { font-size: 1.15rem; }
+.title { font-size: 0.95rem; }
+.text { flex-basis: 100%; font-size: 0.84rem; }
