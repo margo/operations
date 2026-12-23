@@ -141,7 +141,7 @@ By signing, the parties agree to be bound by the Membership Agreement, the Proje
 
 <span class="label">What it means for you</span>
 
-Signed by a person authorised to bind your organisation, without changes. Field-by-field guidance is in [What you sign](what-you-sign.md#signature-page).
+This page holds two of the [three areas to sign](what-you-sign.md#three-areas): ① membership level and ② the Member signature block. Use the **full postal address**, not just a region or country. Signed by a person authorised to bind your organisation, without changes.
 
 </details>
 

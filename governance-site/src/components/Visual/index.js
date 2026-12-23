@@ -14,6 +14,20 @@ export function progressHue(i, n) {
   return Math.round(4 + (136 * i) / (n - 1));
 }
 
+/**
+ * Who does a step. Role colours are deliberately distinct from the red → amber → green
+ * progress colours, so a step shows both: progress (number and top bar) and owner (chip).
+ */
+export const ROLES = {
+  org: {label: 'Joining organisation', color: '#4f46e5'},
+  pm: {label: 'Margo PM (Linux Foundation)', color: '#0f766e'},
+  lf: {label: 'Linux Foundation / DocuSign', color: '#00358c'},
+  chair: {label: 'Margo Chair', color: '#9333ea'},
+  sc: {label: 'Steering Committee', color: '#be185d'},
+  twg: {label: 'Technical Working Group', color: '#0369a1'},
+  auto: {label: 'Automatic', color: '#475569'},
+};
+
 /** Horizontal numbered process, coloured red → amber → green as it progresses.
  *  steps: [{title, who?, text?, to?, optional?}] */
 export function Flow({steps, label}) {
@@ -29,7 +43,11 @@ export function Flow({steps, label}) {
             <>
               <span className={styles.num}>{i + 1}</span>
               <span className={styles.ftitle}>{s.title}</span>
-              {s.who && <span className={styles.who}>{s.who}</span>}
+              {s.role ? (
+                <span className={styles.role} style={{'--rc': ROLES[s.role].color}}>
+                  <i />{s.who || ROLES[s.role].label}
+                </span>
+              ) : s.who && <span className={styles.who}>{s.who}</span>}
               {s.text && <span className={styles.ftext}>{s.text}</span>}
               {s.optional && <span className={styles.opt}>Review step</span>}
             </>
@@ -42,6 +60,41 @@ export function Flow({steps, label}) {
           );
         })}
       </ol>
+      {steps.some((s) => s.role) && (
+        <div className={styles.roleLegend}>
+          <span className={styles.rlTitle}>Who</span>
+          {Array.from(new Set(steps.filter((s) => s.role).map((s) => s.role))).map((r) => (
+            <span key={r} style={{'--rc': ROLES[r].color}}><i />{ROLES[r].label}</span>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** The three areas a member completes and signs. Used wherever signing is mentioned. */
+export function SignAreas({compact}) {
+  const areas = [
+    {n: 1, title: 'Membership Level', where: 'Membership Agreement · Page 2 of 2 (PDF p. 3)', who: 'Every member', text: 'Steering Member, General Member or Contributor.'},
+    {n: 2, title: 'Member signature block', where: 'Membership Agreement · Page 2 of 2 (PDF p. 3)', who: 'Every member', text: 'Signature, name, title, company, email and the **full postal address**: street, town or city, postcode and country. A region or country alone is not accepted.'},
+    {n: 3, title: 'Sponsorship Agreement signature', where: 'Sponsorship Agreement · Page 2 of 2 (PDF p. 19)', who: 'Steering and General Members', text: 'Fund Participant, sponsorship level and signature. The Linux Foundation countersigns.'},
+  ];
+  const md = (t) => t.split('**').map((x, i) => (i % 2 ? <strong key={i}>{x}</strong> : x));
+  return (
+    <div className={`${styles.sign} ${compact ? styles.signCompact : ''}`}>
+      <div className={styles.signHead}>✍️ Three areas to complete and sign</div>
+      <div className={styles.signGrid}>
+        {areas.map((a) => (
+          <div key={a.n} className={styles.signArea}>
+            <span className={styles.signNum}>{a.n}</span>
+            <span className={styles.signTitle}>{a.title}</span>
+            <span className={styles.signWhere}>{a.where}</span>
+            <span className={styles.signWho}>{a.who}</span>
+            {!compact && <span className={styles.signText}>{md(a.text)}</span>}
+          </div>
+        ))}
+      </div>
+      {compact && <div className={styles.signFoot}>Use the <strong>full postal address</strong> in area 2, not just a region or country. <Link to="/docs/membership-agreement/what-you-sign#three-areas">Details</Link></div>}
     </div>
   );
 }

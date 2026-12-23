@@ -165,3 +165,26 @@
 .kicker { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--margo-cyan); }
 .sectionCard h3 { margin: 0.3rem 0 0.5rem; color: var(--ifm-color-primary); font-size: 1.2rem; }
 .sectionCard p { margin: 0; color: var(--ifm-color-emphasis-700); font-size: 0.95rem; }
+
+/* Three entry points in the hero: red → amber → green */
+.journey {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem;
+  max-width: 960px; margin: 2.2rem auto 1rem; text-align: left;
+}
+.journeyCard {
+  position: relative; display: flex; flex-direction: column; gap: 0.25rem;
+  padding: 1.1rem 1.2rem 1.15rem 3.6rem; border-radius: 14px;
+  background: rgba(255, 255, 255, 0.97); color: var(--margo-ink) !important; text-decoration: none !important;
+  border-top: 6px solid hsl(var(--h) 80% 45%);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.journeyCard:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(0, 0, 0, 0.3); }
+.journeyNum {
+  position: absolute; left: 1rem; top: 1.05rem; width: 2rem; height: 2rem; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; color: #fff; background: hsl(var(--h) 80% 42%);
+  box-shadow: 0 0 0 4px hsl(var(--h) 80% 75% / 0.5);
+}
+.journeyTitle { font-weight: 700; font-size: 1.05rem; color: #001942; }
+.journeyText { font-size: 0.9rem; color: #42506b; }
+@media (max-width: 900px) { .journey { grid-template-columns: 1fr; } }

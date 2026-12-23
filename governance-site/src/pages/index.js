@@ -16,6 +16,23 @@ const ABOUT = [
   {label: 'Who it is for', text: 'Prospective and current members: technical leads, legal and IP reviewers, programme managers and authorised signatories.'},
   {label: 'How to use it', text: 'Start from the situation you are in, or open a section. Every summary links to the clause it explains.'},
   {label: 'What governs', text: 'The Margo Membership Agreement (JDF 5.0.1, Margo 1.0, 19 March 2024). This guide explains it and does not replace it.'},
+  {
+    label: 'Leadership',
+    text: (
+      <>
+        Chair: <Link to="/docs/governance/overview#leadership">Bart Nieuwborg</Link>
+        <br />
+        TWG Chair: <Link to="/docs/governance/overview#leadership">Armand Craig</Link>
+      </>
+    ),
+  },
+];
+
+// The three entry points, coloured red → amber → green like every process on the site.
+const JOURNEY = [
+  {n: 1, hue: 4, title: 'Understand the agreement', text: 'What you sign, the IP terms, page by page', to: '/docs/membership-agreement'},
+  {n: 2, hue: 38, title: 'Start your journey: apply to join', text: 'LFX AutoJoin application', to: LINKS.startJourney},
+  {n: 3, hue: 140, title: 'Onboard into Margo', text: 'Registration, EasyCLA, LFX and channels', to: '/docs/onboarding/after-joining'},
 ];
 
 const SECTIONS = [
@@ -51,17 +68,18 @@ function Hero() {
           How Margo is governed, what your organisation agrees to when it joins, and how your
           people get started. Written for technical, legal and programme teams.
         </p>
-        <div className={styles.buttons}>
-          <Link className={clsx('button button--lg', styles.primaryBtn)} to="/docs/membership-agreement">
-            Understand the agreement
-          </Link>
-          <Link className={clsx('button button--lg', styles.ghostBtn)} to={LINKS.startJourney}>
-            Start your journey now
-          </Link>
-          <a className={styles.textButton} href="#how-joining-works">
-            See the joining steps ↓
-          </a>
+        <div className={styles.journey}>
+          {JOURNEY.map((j) => (
+            <Link key={j.n} to={j.to} className={styles.journeyCard} style={{'--h': j.hue}}>
+              <span className={styles.journeyNum}>{j.n}</span>
+              <span className={styles.journeyTitle}>{j.title} →</span>
+              <span className={styles.journeyText}>{j.text}</span>
+            </Link>
+          ))}
         </div>
+        <a className={styles.textButton} href="#how-joining-works">
+          See all the joining steps ↓
+        </a>
       </div>
     </header>
   );

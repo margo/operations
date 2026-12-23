@@ -6,8 +6,8 @@ import styles from './styles.module.css';
 // action: sign | complete | read | join | nonmember | inactive
 export const PAGES = [
   {pdf: 1, doc: 'Getting Started', page: 'Cover', action: 'read', to: '#p1'},
-  {pdf: 2, doc: 'Membership Agreement', page: '1 of 2', action: 'complete', to: '#p2'},
-  {pdf: 3, doc: 'Membership Agreement', page: '2 of 2', action: 'sign', to: '#signature-page'},
+  {pdf: 2, doc: 'Membership Agreement', page: '1 of 2', action: 'read', to: '#p2'},
+  {pdf: 3, doc: 'Membership Agreement', page: '2 of 2', action: 'sign', note: 'Areas ① ②: every member', to: '#signature-page'},
   {pdf: 4, doc: 'Project Charter', page: '1 of 4', action: 'read', to: '#p4-7'},
   {pdf: 5, doc: 'Project Charter', page: '2 of 4', action: 'read', to: '#p4-7'},
   {pdf: 6, doc: 'Project Charter', page: '3 of 4', action: 'read', to: '#p4-7'},
@@ -23,12 +23,11 @@ export const PAGES = [
   {pdf: 16, doc: 'Appendix B', page: '3 of 3', action: 'join', to: '#p12-16'},
   {pdf: 17, doc: 'Appendix C', page: '1 of 1', action: 'nonmember', to: '#p17'},
   {pdf: 18, doc: 'Sponsorship Agreement', page: '1 of 2', action: 'read', to: '#p18-19'},
-  {pdf: 19, doc: 'Sponsorship Agreement', page: '2 of 2', action: 'sign', note: 'Steering & General', to: '#p18-19'},
+  {pdf: 19, doc: 'Sponsorship Agreement', page: '2 of 2', action: 'sign', note: 'Area ③: Steering & General', to: '#p18-19'},
 ];
 
 const LEGEND = [
-  ['sign', '✍️ Sign'],
-  ['complete', '📝 Complete in DocuSign'],
+  ['sign', '✍️ Sign (areas 1–3)'],
   ['read', '📖 Read: binds you on signing'],
   ['join', '🔗 Binds you when you Join the TWG'],
   ['nonmember', '👤 Non-members only'],

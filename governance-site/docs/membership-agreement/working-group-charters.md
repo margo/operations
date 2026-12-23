@@ -52,7 +52,7 @@ The TWG produces **specifications** in **Traditional Mode**, governed by [Append
 
 <span class="label">What it means for you</span>
 
-Anything within this scope is TWG work. See [Working Groups](../governance/working-groups.md#technical-working-group).
+Anything within this scope is TWG work. See [Technical Working Group](../governance/working-groups.md).
 
 </details>
 
@@ -69,7 +69,7 @@ The copyright mode for specification work is **Open Web Foundation 0.9**: contri
 
 <span class="label">What it means for you</span>
 
-You keep copyright and grant a broad royalty-free licence. See [Copyright](intellectual-property.md#copyright).
+You keep copyright and grant a broad royalty-free licence. See [Copyright](intellectual-property.md#who-owns-what).
 
 </details>
 
@@ -125,11 +125,11 @@ End users, academics or other organisations can be involved without joining, on 
 Appendix A governs the Technical Working Group: its chair, decisions and the **deliverable development process**.
 
 <Flow label="Deliverable process" steps={[
-  {title: 'Pre-Draft', who: 'WG Chair designates'},
-  {title: 'Draft Deliverable', who: 'WG approves'},
-  {title: 'WG Approved', who: 'WG'},
-  {title: 'Approved Deliverable', who: 'Steering Committee'},
-  {title: 'Publication', who: 'Project Chair'},
+  {title: 'Pre-Draft', role: 'twg', who: 'TWG Chair'},
+  {title: 'Draft Deliverable', role: 'twg'},
+  {title: 'WG Approved', role: 'twg'},
+  {title: 'Approved Deliverable', role: 'sc'},
+  {title: 'Publication', role: 'chair', who: 'Project Chair'},
 ]} />
 
 ### §1 Working Group Chair {#a-1}
@@ -140,6 +140,10 @@ Appendix A governs the Technical Working Group: its chair, decisions and the **d
 <span class="label">In plain terms</span>
 
 Each Working Group designates a chair, and may select a new one with the approval of its participants.
+
+<span class="label">What it means for you</span>
+
+The current TWG Chair is listed under [Leadership](../governance/overview.md#leadership).
 
 </details>
 
@@ -182,7 +186,7 @@ Appeals go in writing to the Working Group Chair, who considers them in good fai
 
 <span class="label">What it means for you</span>
 
-If unresolved, the Steering Committee is the escalation route.
+Put the appeal in writing and keep a copy. Steering Committee decisions are appealed to the Chair instead ([PC §4.2](project-charter.md#pc-4)).
 
 </details>
 
@@ -192,6 +196,10 @@ If unresolved, the Steering Committee is the escalation route.
 <span class="label">In plain terms</span>
 
 Same minimums as the Steering Committee: 30 days for in-person, 7 days for the first of a recurring teleconference, electronic yes/no ballots open at least 7 days. Waiver by unanimous consent of eligible Steering and General Members.
+
+<span class="label">What it means for you</span>
+
+Watch the TWG mailing list for ballots: they close after 7 days whether or not you have voted.
 
 </details>
 
@@ -226,6 +234,10 @@ Margo holds its [IP exclusion review](intellectual-property.md#ip-exclusion-revi
 
 When the group believes the deliverable meets the objectives in its Scope, it progresses it to **Working Group Approved** status.
 
+<span class="label">What it means for you</span>
+
+The last TWG step before Steering Committee approval: check any outstanding Exclusion Notices are filed.
+
 </details>
 
 <details>
@@ -247,6 +259,10 @@ OWFa 0.9 patent commitments attach here; Exclusion Notices must be filed before 
 <span class="label">In plain terms</span>
 
 The Project Chair publishes the Approved Deliverable as the Working Group agrees (members-only, public, website and so on). Public publication must state the licensing terms.
+
+<span class="label">What it means for you</span>
+
+Do not publish a deliverable yourself until the Project Chair has.
 
 </details>
 
@@ -272,6 +288,10 @@ If Margo submits to an SDO (for example IEC), you have already agreed to grant t
 
 The final version of a Draft Deliverable approved under the Working Group Charter.
 
+<span class="label">What it means for you</span>
+
+The point at which OWFa 0.9 patent commitments apply.
+
 </details>
 
 <details>
@@ -294,6 +314,10 @@ Comments in meetings and on issues can become Contributions. If you share someth
 
 All versions of material developed by a Working Group for a document to be considered for an Approved Deliverable, other than the Approved Deliverable itself.
 
+<span class="label">What it means for you</span>
+
+Content in a Draft is committed to the Project unless excluded; see the [IP exclusion review](intellectual-property.md#ip-exclusion-review).
+
 </details>
 
 <details>
@@ -302,6 +326,10 @@ All versions of material developed by a Working Group for a document to be consi
 <span class="label">In plain terms</span>
 
 The description of the deliverables a Working Group will develop, set by its charter.
+
+<span class="label">What it means for you</span>
+
+Work outside the Scope needs a charter change or a new Working Group.
 
 </details>
 
