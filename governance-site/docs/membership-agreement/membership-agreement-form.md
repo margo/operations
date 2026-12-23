@@ -1,6 +1,6 @@
 ---
 title: Membership Agreement (pages 1–3)
-sidebar_label: Membership Agreement
+sidebar_label: 'Membership Agreement · pp. 1–3'
 sidebar_position: 4
 toc_max_heading_level: 2
 description: 'The Margo Membership Agreement form, section by section, including the signature page.'

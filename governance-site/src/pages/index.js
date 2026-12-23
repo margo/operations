@@ -14,7 +14,7 @@ import styles from './index.module.css';
 const ABOUT = [
   {label: 'What it is', text: 'One place that explains how Margo is governed and what a member organisation signs, in plain language, with clause references.'},
   {label: 'Who it is for', text: 'Prospective and current members: technical leads, legal and IP reviewers, programme managers and authorised signatories.'},
-  {label: 'How to use it', text: 'Start from the situation you are in, or open a section. Every summary links to the clause it explains.'},
+  {label: 'How to use it', text: 'Follow the three stages: before you join, joining, onboarding. Every summary links to the clause it explains.'},
   {label: 'What governs', text: 'The Margo Membership Agreement (JDF 5.0.1, Margo 1.0, 19 March 2024). This guide explains it and does not replace it.'},
   {
     label: 'Leadership',
@@ -28,31 +28,37 @@ const ABOUT = [
   },
 ];
 
-// The three entry points, coloured red → amber → green like every process on the site.
+// The three stages of the member journey, coloured red → amber → green like every process on the site.
 const JOURNEY = [
-  {n: 1, hue: 4, title: 'Understand the agreement', text: 'What you sign, the IP terms, page by page', to: '/docs/membership-agreement'},
-  {n: 2, hue: 38, title: 'Start your journey: apply to join', text: 'LFX AutoJoin application', to: LINKS.startJourney},
-  {n: 3, hue: 140, title: 'Onboard into Margo', text: 'Registration, EasyCLA, LFX and channels', to: '/docs/onboarding/after-joining'},
+  {n: 1, hue: 4, stage: 'Before you join', title: 'Understand the agreement', text: 'Levels, the agreement and IP, page by page', to: '/docs/membership-agreement'},
+  {n: 2, hue: 38, stage: 'Joining', title: 'Start your journey: apply and sign', text: 'LFX application, then DocuSign', to: LINKS.startJourney},
+  {n: 3, hue: 140, stage: 'Onboarding', title: 'Onboard into Margo', text: 'Registration, EasyCLA, LFX and channels', to: '/docs/onboarding/after-joining'},
+];
+
+// "Where are you?" — situations grouped by stage.
+const STAGE_SITUATIONS = [
+  {n: 1, hue: 4, stage: 'Before you join', items: [
+    {icon: '⭐', title: 'We are comparing levels', cta: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
+    {icon: '⚖️', title: 'Our legal team is reviewing the agreement', cta: 'The Membership Agreement', to: '/docs/membership-agreement'},
+    {icon: '©️', title: 'We plan to contribute code, specifications or an existing project', cta: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
+  ]},
+  {n: 2, hue: 38, stage: 'Joining', items: [
+    {icon: '📝', title: 'We are ready to apply', cta: 'How joining and signing work', to: '/docs/onboarding/joining'},
+    {icon: '✍️', title: 'We are ready to sign', cta: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
+    {icon: '🔎', title: 'We need a clause explained', cta: 'The agreement in detail', to: '/docs/membership-agreement/membership-agreement-form'},
+  ]},
+  {n: 3, hue: 140, stage: 'Onboarding', items: [
+    {icon: '🚀', title: 'We have just joined', cta: 'Get your people set up', to: '/docs/onboarding/after-joining'},
+    {icon: '🧑‍💻', title: 'Our engineers are getting started', cta: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
+    {icon: '🔁', title: 'We want to change level or leave', cta: 'Term, renewal and withdrawal', to: '/docs/membership-agreement/project-charter#pc-8'},
+  ]},
 ];
 
 const SECTIONS = [
   {kicker: 'Governance', title: 'How Margo is organised', description: 'The Steering Committee, the Technical Working Group and Margo leadership.', to: '/docs/governance/overview'},
   {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Approved Deliverable.', to: '/docs/governance/decision-making'},
-  {kicker: 'Membership Agreement', title: 'Understanding the agreement', description: 'What the package contains and how its documents relate. Signed as is, by every member.', to: '/docs/membership-agreement'},
-  {kicker: 'Membership Agreement', title: 'Page-by-page walkthrough', description: 'All 19 PDF pages: what each one is and exactly which pages you sign.', to: '/docs/membership-agreement/what-you-sign'},
-  {kicker: 'Membership Agreement', title: 'Intellectual property', description: 'Copyright, patents and source code licensing for each Working Group, and who owns what.', to: '/docs/membership-agreement/intellectual-property'},
-  {kicker: 'Membership Agreement', title: 'Section by section', description: 'Every clause of the Membership Agreement, Project Charter, Working Group Charters and appendices, explained.', to: '/docs/membership-agreement/membership-agreement-form'},
-  {kicker: 'Joining', title: 'Levels and fees', description: 'Steering, General and Contributor: what each level can do and what it costs.', to: '/docs/onboarding/membership-levels'},
-  {kicker: 'Onboarding', title: 'Technical orientation', description: 'What Margo delivers, Preview Releases, repositories and how to contribute.', to: '/docs/onboarding/technical-orientation'},
-];
-
-const SITUATIONS = [
-  {icon: '⚖️', accent: 'blue', title: 'Our legal team is reviewing the agreement', cta: 'Section-by-section guide', to: '/docs/membership-agreement'},
-  {icon: '✍️', accent: 'cyan', title: 'We are ready to sign', cta: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
-  {icon: '©️', accent: 'amber', title: 'We plan to contribute code, specifications or an existing project', cta: 'Copyright, patents and licences', to: '/docs/membership-agreement/intellectual-property'},
-  {icon: '📝', accent: 'navy', title: 'We are ready to apply', cta: 'How joining works', to: '/docs/onboarding/joining'},
-  {icon: '🚀', accent: 'blue', title: 'We have just joined', cta: 'Get your people set up', to: '/docs/onboarding/after-joining'},
-  {icon: '🔁', accent: 'cyan', title: 'We want to change level or leave', cta: 'Term, renewal and withdrawal', to: '/docs/membership-agreement/project-charter#pc-8'},
+  {kicker: 'Reference', title: 'FAQ', description: 'Short answers before you join, while you join and after you join.', to: '/docs/reference/faq'},
+  {kicker: 'Reference', title: 'Glossary', description: 'Defined terms from the agreement and the Margo specification.', to: '/docs/reference/glossary'},
 ];
 
 function Hero() {
@@ -72,13 +78,14 @@ function Hero() {
           {JOURNEY.map((j) => (
             <Link key={j.n} to={j.to} className={styles.journeyCard} style={{'--h': j.hue}}>
               <span className={styles.journeyNum}>{j.n}</span>
+              <span className={styles.journeyStage}>{j.stage}</span>
               <span className={styles.journeyTitle}>{j.title} →</span>
               <span className={styles.journeyText}>{j.text}</span>
             </Link>
           ))}
         </div>
         <a className={styles.textButton} href="#how-joining-works">
-          See all the joining steps ↓
+          How joining and signing work ↓
         </a>
       </div>
     </header>
@@ -155,13 +162,18 @@ function Situations() {
       <div className="container">
         <Heading as="h2">Where are you?</Heading>
         <p className={styles.lede}>Pick the situation you are in. Each page says what applies, what to do and where the detail is.</p>
-        <div className={styles.situationGrid}>
-          {SITUATIONS.map((item) => (
-            <Link key={item.title} className={clsx(styles.situationCard, styles[item.accent])} to={item.to}>
-              <span className={styles.icon} aria-hidden="true">{item.icon}</span>
-              <Heading as="h3">{item.title}</Heading>
-              <span className={styles.cta}>{item.cta} →</span>
-            </Link>
+        <div className={styles.stageGrid}>
+          {STAGE_SITUATIONS.map((st) => (
+            <div key={st.n} className={styles.stageCol} style={{'--h': st.hue}}>
+              <p className={styles.stageHead}><span className={styles.stageNum}>{st.n}</span>{st.stage}</p>
+              {st.items.map((item) => (
+                <Link key={item.title} className={styles.stageCard} to={item.to}>
+                  <span className={styles.icon} aria-hidden="true">{item.icon}</span>
+                  <span className={styles.stageCardTitle}>{item.title}</span>
+                  <span className={styles.cta}>{item.cta} →</span>
+                </Link>
+              ))}
+            </div>
           ))}
         </div>
       </div>
@@ -173,7 +185,7 @@ function Sections() {
   return (
     <section id="explore" className={styles.sections}>
       <div className="container">
-        <Heading as="h2">Explore the guide</Heading>
+        <Heading as="h2">Governance and reference</Heading>
         <div className={styles.sectionGrid}>
           {SECTIONS.map((item) => (
             <Link key={item.to} className={styles.sectionCard} to={item.to}>
@@ -191,11 +203,11 @@ function Sections() {
 // "On this page" menu for the cover page. Highlights the section being read.
 const PAGE_NAV = [
   {id: 'about', label: 'About this guide'},
+  {id: 'how-joining-works', label: 'How joining works'},
   {id: 'ready', label: 'Ready to join?'},
   {id: 'where-are-you', label: 'Where are you?'},
-  {id: 'explore', label: 'Explore the guide'},
+  {id: 'explore', label: 'Governance and reference'},
   {id: 'leadership', label: 'Margo leadership'},
-  {id: 'how-joining-works', label: 'How joining works'},
 ];
 
 function PageNav() {
@@ -250,11 +262,11 @@ export default function Home() {
           <div className={styles.mainCol}>
             <About />
             <SignedAsIs />
+            <JoiningFlow />
             <Ready />
             <Situations />
             <Sections />
             <Leadership />
-            <JoiningFlow />
           </div>
         </div>
       </main>

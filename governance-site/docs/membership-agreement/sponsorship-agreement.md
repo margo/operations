@@ -1,6 +1,6 @@
 ---
 title: Project Sponsorship Agreement (pages 18–19)
-sidebar_label: Sponsorship Agreement
+sidebar_label: 'Sponsorship Agreement · pp. 18–19'
 sidebar_position: 10
 toc_max_heading_level: 2
 description: 'The directed fund agreement between paying Margo members and the Linux Foundation: fees, invoicing, refunds and termination.'

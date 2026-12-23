@@ -18,3 +18,8 @@ Items to settle before approval. Each is marked **TO CONFIRM** where it appears.
 | 8 | How the Steering Committee approves new members in practice (PC §1) | [PC §1](../membership-agreement/project-charter.md#pc-1) | Chair |
 | 9 | Non-profit rights, and the Working Groups designated for Contributors | [Levels and fees](../onboarding/membership-levels.md) | Steering Committee |
 | 10 | Whether this guide should state an order of precedence between the documents | [Agreement overview](../membership-agreement/index.md#the-package) | JDF |
+| 11 | margo.org lists a Product Management Group seat (Steering) and marketing committee participation (General) as benefits, but neither group is active. Update margo.org, or describe them here? | [Levels and fees](../onboarding/membership-levels.md) | Programme team |
+| 12 | Who reviews LFX applications for Margo: the Margo PM, Linux Foundation membership operations, or both? | [How joining and signing work](../onboarding/joining.md) | Programme team |
+| 13 | The existing onboarding page links the Code of Conduct to Contributor Covenant 1.0.0; the agreement links 2.1 | [After you join](../onboarding/after-joining.md) | Programme team |
+| 14 | Which X account is current (x.com/Margo_Edge or twitter.com/margo_project), and are chat.margo.org and members.margo.org still in use? | [After you join](../onboarding/after-joining.md#4-joins-the-channels) | Programme team |
+| 15 | The existing onboarding page lists focus group repositories; focus groups are not active. Retire that page once this guide is approved? | [After you join](../onboarding/after-joining.md) | Programme team |

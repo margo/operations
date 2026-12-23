@@ -1,7 +1,7 @@
 import React, {useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import {ACTORS, STEPS} from './steps';
+import {ACTORS, STEPS, STAGES} from './steps';
 import styles from './styles.module.css';
 import {progressHue} from '../Visual';
 
@@ -40,7 +40,7 @@ function Diagram({filter, onPick}) {
 }
 
 export default function JoiningFlow() {
-  const [open, setOpen] = useState(new Set([0]));
+  const [open, setOpen] = useState(new Set());
   const [filter, setFilter] = useState('all');
 
   const toggle = (i) => {
@@ -62,8 +62,8 @@ export default function JoiningFlow() {
       <div className="container">
         <h2 className={styles.heading}>How joining works</h2>
         <p className={styles.lede}>
-          Nine steps from first contact to an active member. Select a step to see what happens.
-          Pick a role to see only the steps that involve it.
+          Nine steps in three stages: <strong>before you join</strong>, <strong>joining</strong> (apply and sign) and <strong>onboarding</strong>.
+          Select a step to see what happens, or pick a role to see only its steps.
         </p>
 
         <div className={styles.controls}>
@@ -95,7 +95,7 @@ export default function JoiningFlow() {
           </button>
         </div>
 
-        <div className={styles.progressBar} aria-hidden="true"><span>Apply</span><span>Signed</span><span>Active member</span></div>
+        <div className={styles.progressBar} aria-hidden="true"><span>1 · Before you join</span><span>2 · Joining: apply and sign</span><span>3 · Onboarding</span></div>
         <Diagram filter={filter} onPick={pick} />
 
         <ol className={styles.steps}>
@@ -118,6 +118,7 @@ export default function JoiningFlow() {
                     aria-expanded={isOpen}
                     onClick={() => toggle(i)}>
                     <span className={styles.titleBlock}>
+                      <span className={styles.stage}>Stage {s.stage} · {STAGES[s.stage]}</span>
                       <span className={styles.stepTitle}>{s.title}</span>
                       <span className={styles.summary}>{s.summary}</span>
                     </span>

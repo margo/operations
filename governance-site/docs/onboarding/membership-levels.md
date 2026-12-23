@@ -30,7 +30,7 @@ Rights: [Project Charter §2](../membership-agreement/project-charter.md#pc-2). 
 | Comment on specifications; early access to programmes | ✅ | ✅ | ✅ |
 | Logo on margo.org | ✅ | ✅ | ✅ |
 
-Non-profits join at US$0. TO CONFIRM their rights and the Working Groups designated for Contributors.
+**Non-profit** organisations join at US$0, with the same participation as Contributors. TO CONFIRM their rights and the Working Groups designated for Contributors.
 
 ## Linux Foundation Silver membership
 
@@ -56,10 +56,10 @@ Paid in US dollars to the Linux Foundation **Margo Fund**.
 
 [Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md)
 
-<JoinLinks />
-
 ## Changing level
 
 - **Upgrade:** contact [membership@margo.org](mailto:membership@margo.org); new agreements are issued.
 - **Downgrade or leave:** give non-renewal notice at least **30 days** before your term ends ([PC §8.1](../membership-agreement/project-charter.md#pc-8)).
 - The Steering Committee may move a Steering Member to General at term end, by Supermajority ([PC §8.2](../membership-agreement/project-charter.md#pc-8)).
+
+**Next:** have your legal team review [the Membership Agreement](../membership-agreement/index.md).

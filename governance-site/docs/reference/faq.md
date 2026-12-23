@@ -7,12 +7,19 @@ description: 'Short answers on joining, the agreement, IP, participation, the te
 
 Not answered here? [membership@margo.org](mailto:membership@margo.org)
 
-## Joining and the agreement
+## Before you join
 
 <details>
-<summary>How do we join?</summary>
+<summary>What does it cost?</summary>
 
-Review the [non-executable agreement](pathname:///files/Margo-Membership-Agreement-JDF-5.0.1-Margo-1.0-2024-03-19.pdf) and [benefits](https://margo.org/about/members/join/), then [apply in LFX](https://enrollment.lfx.linuxfoundation.org/?project=margo). After review, DocuSign goes to your signatory; the Margo Chair countersigns; the Margo PM starts onboarding. [How joining works](../onboarding/joining.md)
+Steering US$75,000, General US$25,000, Contributor US$0 a year, plus Linux Foundation Silver membership for Steering and General. [Levels and fees](../onboarding/membership-levels.md)
+
+</details>
+
+<details>
+<summary>Who is our counterparty?</summary>
+
+*Joint Development Foundation Projects, LLC, Margo Series* for membership; the Linux Foundation for fees. [MA preamble](../membership-agreement/membership-agreement-form.md#ma-preamble)
 
 </details>
 
@@ -20,6 +27,36 @@ Review the [non-executable agreement](pathname:///files/Margo-Membership-Agreeme
 <summary>Can we amend the agreement or add a side letter?</summary>
 
 No. Every member signs the same agreement, as is. [Why](../membership-agreement/index.md#signed-as-is)
+
+</details>
+
+<details>
+<summary>Are subsidiaries covered?</summary>
+
+Yes: Affiliates under more than 50% common control, including for IP commitments. [PC §18.1](../membership-agreement/project-charter.md#pc-18)
+
+</details>
+
+<details>
+<summary>Which law governs?</summary>
+
+Delaware law and courts. [PC §17](../membership-agreement/project-charter.md#pc-17)
+
+</details>
+
+## Joining and signing
+
+<details>
+<summary>How do we join?</summary>
+
+Review the [non-executable agreement](pathname:///files/Margo-Membership-Agreement-JDF-5.0.1-Margo-1.0-2024-03-19.pdf) and [benefits](https://margo.org/about/members/join/), then [apply in LFX](https://enrollment.lfx.linuxfoundation.org/?project=margo). After review, DocuSign goes to your signatory; the Margo Chair countersigns; the Margo PM starts onboarding. [How joining and signing work](../onboarding/joining.md)
+
+</details>
+
+<details>
+<summary>What do we need for the LFX application?</summary>
+
+Your membership level, billing details (and whether you need a purchase order) and three contacts: the Authorised Signatory, the Primary Contact and the Billing Contact. The form takes about 10–15 minutes and does not save progress. [Have ready](../onboarding/joining.md#have-ready)
 
 </details>
 
@@ -38,30 +75,9 @@ The Margo Chair countersigns the Membership Agreement; the Linux Foundation coun
 </details>
 
 <details>
-<summary>Who is our counterparty?</summary>
-
-*Joint Development Foundation Projects, LLC, Margo Series* for membership; the Linux Foundation for fees. [MA preamble](../membership-agreement/membership-agreement-form.md#ma-preamble)
-
-</details>
-
-<details>
 <summary>When does membership start and end?</summary>
 
 On countersignature. One-year term, renewing automatically unless notice is given 30 days before expiry. [PC §8.1](../membership-agreement/project-charter.md#pc-8)
-
-</details>
-
-<details>
-<summary>Are subsidiaries covered?</summary>
-
-Yes: Affiliates under more than 50% common control, including for IP commitments. [PC §18.1](../membership-agreement/project-charter.md#pc-18)
-
-</details>
-
-<details>
-<summary>Which law governs?</summary>
-
-Delaware law and courts. [PC §17](../membership-agreement/project-charter.md#pc-17)
 
 </details>
 
@@ -116,7 +132,7 @@ No. Licences given continue, and patent commitments cover Draft Deliverables 45 
 
 </details>
 
-## Participation
+## After you join
 
 <details>
 <summary>Is what we share confidential?</summary>
@@ -153,8 +169,6 @@ In writing to the Chair (Steering Committee) or TWG Chair. [Appeals](../governan
 
 </details>
 
-## The technology
-
 <details>
 <summary>What is a Preview Release?</summary>
 
@@ -179,13 +193,6 @@ Pull request for fixes; Specification Enhancement Request for new function. [How
 ## Fees and leaving
 
 <details>
-<summary>What does it cost?</summary>
-
-Steering US$75,000, General US$25,000, Contributor US$0 a year, plus Linux Foundation Silver membership for Steering and General. [Levels and fees](../onboarding/membership-levels.md)
-
-</details>
-
-<details>
 <summary>Why a second invoice in year one?</summary>
 
 A pro-rated stub period moves renewal to the calendar year. [Sponsorship §2](../membership-agreement/sponsorship-agreement.md#sa-2)
@@ -198,4 +205,3 @@ A pro-rated stub period moves renewal to the calendar year. [Sponsorship §2](..
 Written notice to the Chair, effective on receipt. No refunds. [PC §8.3](../membership-agreement/project-charter.md#pc-8)
 
 </details>
-
