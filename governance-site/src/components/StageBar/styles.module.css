@@ -1,7 +1,7 @@
 .bar { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 1.1rem; }
 .label { flex: none; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
 .list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; list-style: none; margin: 0; padding: 0; flex: 1; }
-.item { margin: 0 !important; --c: hsl(var(--h) 45% 42%); --t: hsl(var(--h) 55% 96%); }
+.item { margin: 0 !important; --c: hsl(var(--h) 31% 42%); --t: hsl(var(--h) 37% 96%); }
 .link {
   display: flex; align-items: center; gap: 0.5rem; height: 100%; padding: 0.4rem 0.6rem;
   border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px; background: var(--ifm-background-surface-color);
@@ -19,7 +19,7 @@
 .active .num { background: var(--c); color: #fff; }
 .active .name { color: var(--ifm-color-primary); }
 .done .num { background: var(--t); }
-:global([data-theme='dark']) .item { --t: hsl(var(--h) 35% 18%); --c: hsl(var(--h) 55% 60%); }
+:global([data-theme='dark']) .item { --t: hsl(var(--h) 35% 18%); --c: hsl(var(--h) 37% 60%); }
 @media (max-width: 700px) {
   .label { display: none; }
   .sub { display: none; }

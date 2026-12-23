@@ -1,16 +1,16 @@
 /* Colour per role. Edit here to change the palette. */
 .flow {
-  --c-org: #4f46e5;
-  --c-pm: #0f766e;
+  --c-org: #5c6094;
+  --c-pm: #44807a;
   --c-mo: #00358c;
-  --c-chair: #9333ea;
+  --c-chair: #7d6199;
   padding: 3rem 0 1rem;
 }
 :global([data-theme='dark']) .flow {
-  --c-org: #a5b4fc;
-  --c-pm: #5eead4;
+  --c-org: #aeb1d0;
+  --c-pm: #9cc9c2;
   --c-mo: #8fb4ff;
-  --c-chair: #d8b4fe;
+  --c-chair: #c2b1d3;
 }
 
 .heading { margin-bottom: 0.25rem; }
@@ -267,12 +267,12 @@
 /* ---------- Progress colouring: red (start) → amber → green (active member) ----------
    Step colour comes from --h (set per step in index.js). The role is shown by the
    small dot in the badge, so the role filter still works. */
-.flow { --sat: 78%; --strong-l: 40%; --tint-l: 94%; --edge-l: 72%; --text-l: 28%; }
-:global([data-theme='dark']) .flow { --sat: 70%; --strong-l: 62%; --tint-l: 16%; --edge-l: 40%; --text-l: 72%; }
+.flow { --sat: 34%; --strong-l: 46%; --tint-l: 96%; --edge-l: 80%; --text-l: 32%; }
+:global([data-theme='dark']) .flow { --sat: 32%; --strong-l: 62%; --tint-l: 17%; --edge-l: 38%; --text-l: 74%; }
 .progressBar {
   display: flex; justify-content: space-between; align-items: center;
   height: 1.6rem; padding: 0 0.75rem; margin: 0 0 0.75rem; border-radius: 999px;
-  background: linear-gradient(90deg, hsl(4 54% 52%), hsl(38 63% 52%) 50%, hsl(140 41% 44%));
+  background: linear-gradient(90deg, hsl(8 38% 56%), hsl(38 42% 56%) 50%, hsl(140 26% 48%));
   color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
 }

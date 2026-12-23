@@ -19,12 +19,12 @@ export function progressHue(i, n) {
  * progress colours, so a step shows both: progress (number and top bar) and owner (chip).
  */
 export const ROLES = {
-  org: {label: 'Joining organisation', color: '#4f46e5'},
-  pm: {label: 'Margo PM (Linux Foundation)', color: '#0f766e'},
+  org: {label: 'Joining organisation', color: '#5c6094'},
+  pm: {label: 'Margo PM (Linux Foundation)', color: '#44807a'},
   lf: {label: 'Linux Foundation (DocuSign)', color: '#00358c'},
-  chair: {label: 'Margo Chair', color: '#9333ea'},
-  sc: {label: 'Steering Committee', color: '#be185d'},
-  twg: {label: 'Technical Working Group', color: '#0369a1'},
+  chair: {label: 'Margo Chair', color: '#7d6199'},
+  sc: {label: 'Steering Committee', color: '#9a5470'},
+  twg: {label: 'Technical Working Group', color: '#45718f'},
   auto: {label: 'Automatic', color: '#475569'},
 };
 
