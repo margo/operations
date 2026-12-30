@@ -21,13 +21,7 @@ The Technical Working Group (TWG) is Margo's only active Working Group. It build
 
 ## IP terms
 
-<Facts items={[
-  {value: 'OWF CLA 0.9', label: 'Copyright', note: 'You keep ownership'},
-  {value: 'OWFa 0.9', label: 'Patents', note: 'Royalty-free, with exclusions'},
-  {value: 'MIT + DCO', label: 'Source code', note: 'Sign off every commit'},
-]} />
-
-[Intellectual property in detail](../membership-agreement/intellectual-property.md)
+Copyright under the OWF CLA 0.9 (you keep ownership), patents under the OWFa 0.9 (royalty-free, with exclusions), and source code under MIT with a DCO sign-off. [Intellectual property](../membership-agreement/intellectual-property.md)
 
 ## Who can take part
 
@@ -43,12 +37,4 @@ Your organisation is bound by the TWG Charter as soon as it **contributes** or *
 
 ## How a specification is approved
 
-<Flow label="Specification approval" steps={[
-  {title: 'Pre-Draft', role: 'twg', who: 'TWG Chair'},
-  {title: 'IP exclusion review', role: 'org', who: 'Each participant', optional: true, to: '/docs/membership-agreement/intellectual-property#ip-exclusion-review'},
-  {title: 'Draft Deliverable', role: 'twg'},
-  {title: 'WG Approved', role: 'twg'},
-  {title: 'Approved Deliverable', role: 'sc'},
-]} />
-
-Detail: [Decision making](decision-making.md) · Repositories and how to contribute: [Technical orientation](../onboarding/technical-orientation.md)
+Pre-Draft → IP exclusion review → Draft Deliverable → WG Approved → Approved Deliverable. [The full path in Decision making](decision-making.md#from-draft-to-approved-deliverable) · Repositories and how to contribute: [Technical orientation](../onboarding/technical-orientation.md)

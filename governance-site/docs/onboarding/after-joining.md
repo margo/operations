@@ -11,15 +11,13 @@ Onboarding starts when the agreement is fully executed: the Margo PM sends a wel
 
 </Summary>
 
-<Flow label="Participant onboarding" steps={[
-  {title: 'Register', role: 'org', who: 'Each participant', text: 'Registration form; GitHub invite', to: '#1-registers'},
-  {title: 'EasyCLA', role: 'org', who: 'Each participant', text: 'Authorised by your CLA Manager', to: '#2-gets-authorised-in-easycla'},
-  {title: 'Linux Foundation ID', role: 'org', who: 'Each participant', text: 'For mailing lists and LFX', to: '#3-creates-a-linux-foundation-id'},
-  {title: 'Join channels', role: 'org', who: 'Each participant', text: 'Lists, Discourse, GitHub, events', to: '#4-joins-the-channels'},
-  {title: 'Get oriented', role: 'org', who: 'Each participant', text: 'Releases, repos, contributing', to: '/docs/onboarding/technical-orientation'},
-]} />
+## Five steps for each participant {#steps}
 
-## 1. Registers
+Select a step to open it; use the arrows to move through them.
+
+<InfoCards cols={5} label="Step">
+
+<InfoCard id="1-registers" num="1" title="Register" summary="Registration form and GitHub invitation" hue={8}>
 
 Complete the **[Margo registration form](https://docs.google.com/forms/d/e/1FAIpQLScB4q9c86zeUIngV-z0HfShSNVsU5whWwcgbyUprfeJWMkp4w/viewform)**. You are added to the TWG and invited to the [Margo GitHub organisation](https://github.com/margo); accept the invitation ([create a GitHub account](https://github.com/signup) if needed). Unsure whether your employer is a member? See [members](https://margo.org/about/members/).
 
@@ -27,15 +25,21 @@ Complete the **[Margo registration form](https://docs.google.com/forms/d/e/1FAIp
 Joining the TWG member list binds your organisation to the TWG Charter and its IP terms ([PC §18.6](../membership-agreement/project-charter.md#pc-18)).
 :::
 
-## 2. Gets authorised in EasyCLA
+</InfoCard>
+
+<InfoCard id="2-gets-authorised-in-easycla" num="2" title="EasyCLA" summary="Authorised by your CLA Manager" hue={38}>
 
 Your CLA Manager authorises you at [easycla.lfx.linuxfoundation.org](https://easycla.lfx.linuxfoundation.org). Check coverage with a trivial pull request on [margo/EasyCLA](https://github.com/margo/EasyCLA). Sign off every commit (`git commit -s`). [Details](../membership-agreement/intellectual-property.md#easycla)
 
-## 3. Creates a Linux Foundation ID
+</InfoCard>
+
+<InfoCard id="3-creates-a-linux-foundation-id" num="3" title="Linux Foundation ID" summary="For mailing lists and LFX" hue={70}>
 
 Needed for mailing lists and LFX. [Create an account](https://docs.linuxfoundation.org/lfx/sso/create-an-account/) · [LFX quick start](https://docs.linuxfoundation.org/lfx/my-profile/quick-start-guide)
 
-## 4. Joins the channels
+</InfoCard>
+
+<InfoCard id="4-joins-the-channels" num="4" title="Join the channels" summary="Lists, Discourse, GitHub, events" hue={105}>
 
 | Channel | For |
 | --- | --- |
@@ -47,16 +51,18 @@ Needed for mailing lists and LFX. [Create an account](https://docs.linuxfoundati
 
 The [Code of Conduct](../membership-agreement/project-charter.md#pc-15) applies everywhere.
 
-## 5. Gets oriented
+</InfoCard>
+
+<InfoCard id="5-gets-oriented" num="5" title="Get oriented" summary="Releases, repositories, contributing" hue={140}>
 
 Read [Technical orientation](technical-orientation.md): what Margo delivers, release cadence, repositories and how to contribute.
 
+</InfoCard>
+
+</InfoCards>
+
 ## Remember
 
-<Cards cols={3} items={[
-  {icon: '🔓', title: 'Not confidential, not public', text: 'Bring nothing confidential; publish nothing unapproved.', to: '/docs/membership-agreement/project-charter#pc-11'},
-  {icon: '🚫', title: 'Antitrust', text: 'No pricing, market or customer discussions.', to: '/docs/membership-agreement/project-charter#pc-13'},
-  {icon: '🗓️', title: 'Attend', text: 'Voting needs 50% attendance of the last four meetings.', to: '/docs/governance/decision-making'},
-]} />
+The [ground rules](../getting-started.md#ground-rules) apply to everyone: nothing you share is confidential, nothing is published without approval, no antitrust-sensitive discussion, and voting needs attendance at 50% of the last four meetings ([Decision making](../governance/decision-making.md)).
 
 **Help:** [operations@margo.org](mailto:operations@margo.org) (general, GitHub access and training) · [membership@margo.org](mailto:membership@margo.org) (membership, contacts, invoices)

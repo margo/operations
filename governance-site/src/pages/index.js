@@ -253,7 +253,6 @@ const PAGE_NAV = [
   {id: 'how-joining-works', label: 'How joining works'},
   {id: 'where-are-you', label: 'Where are you?'},
   {id: 'explore', label: 'Governance and reference'},
-  {id: 'leadership', label: 'Margo leadership'},
 ];
 
 function PageNav() {
@@ -311,7 +310,6 @@ export default function Home() {
             <JoiningFlow />
             <Situations />
             <Sections />
-            <Leadership />
           </div>
         </div>
       </main>

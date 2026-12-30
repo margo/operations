@@ -271,7 +271,7 @@ Commitments and obligations up to the effective date of leaving stay in force; n
 
 <span class="label">What it means for you</span>
 
-Leaving does not withdraw licences you have given. If you are concerned about a specific patent in a current draft, use the [exclusion process](intellectual-property.md#patent-exclusions) rather than relying on withdrawal.
+Leaving does not withdraw licences you have given. If you are concerned about a specific patent in a current draft, use the [exclusion process](intellectual-property.md#ip-exclusion-review) rather than relying on withdrawal.
 
 </details>
 

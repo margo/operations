@@ -28,7 +28,7 @@ Governs the Project, coordinates Working Groups and manages assets. Each **Steer
   {value: '¾', label: 'to pass a vote', note: 'of eligible members'},
 ]} />
 
-Founding members: Schneider Electric, Rockwell Automation, Capgemini, Microsoft, Siemens, ABB ([MA §4](../membership-agreement/membership-agreement-form.md#ma-4)). Current members: [margo.org/about/members](https://margo.org/about/members/).
+Initial Steering Committee members: Schneider Electric, Rockwell Automation, Capgemini, Microsoft, Siemens, ABB ([MA §4](../membership-agreement/membership-agreement-form.md#ma-4)). Current members: [margo.org/about/members](https://margo.org/about/members/).
 
 ### Powers
 

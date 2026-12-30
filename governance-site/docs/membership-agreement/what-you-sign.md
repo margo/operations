@@ -8,7 +8,7 @@ description: 'The Membership Agreement PDF in nine steps: what each page is, wha
 
 <Summary>
 
-The PDF has 19 pages, grouped here into **nine steps**. Open each step in turn: it says what the page is, what it does and what you need to do. There are **three areas to sign**. Every member signs areas ① and ② on PDF page 3; Steering and General Members also sign area ③ on PDF page 19. You read the rest of the pages, which bind you by reference.
+The PDF has 19 pages, grouped here into **nine steps**. Each step says what the pages are, what they do and what you need to do. There are **three areas to sign**. Every member signs areas ① and ② on PDF page 3; Steering and General Members also sign area ③ on PDF page 19. You read the rest of the pages, which bind you by reference.
 
 </Summary>
 
@@ -16,15 +16,13 @@ The PDF has 19 pages, grouped here into **nine steps**. Open each step in turn: 
 
 <SignAreas compact />
 
-## The 19 pages at a glance {#at-a-glance}
-
-Select a page to open its step.
-
-<PageMap />
-
 ## Step by step {#steps}
 
-<PageStep id="p1" step={1} pages="p. 1" footer="Getting Started" title="Joint Development Foundation background" action="read">
+Select a step to open it; use the arrows to move through the agreement.
+
+<InfoCards cols={3} label="Step">
+
+<InfoCard id="p1" num="1" kicker="PDF p. 1" note="Footer: Getting Started" title="Joint Development Foundation background" summary="JDF background. Nothing to complete." tone="read">
 
 <StepRow label="What it is">
 
@@ -41,9 +39,9 @@ It creates no obligations. It explains that Margo is a *series* of JDF Projects,
 Read only. Nothing to complete.
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p2" step={2} pages="p. 2" footer="Membership Agreement · Page 1 of 2" title="Margo's selections" action="read">
+<InfoCard id="p2" num="2" kicker="PDF p. 2" note="Footer: Membership Agreement · Page 1 of 2" title="Margo's selections" summary="Name, scope, leadership and funding. No signature." tone="read">
 
 <StepRow label="What it is">
 
@@ -60,9 +58,9 @@ It defines the Project you are joining: **Joint Development Foundation Projects,
 Read and confirm it is the Margo agreement. [Section by section](membership-agreement-form.md)
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="signature-page" step={3} pages="p. 3" footer="Membership Agreement · Page 2 of 2" title="Signature page: areas ① and ②" action="sign" who="every member">
+<InfoCard id="signature-page" num="3" kicker="PDF p. 3" note="Footer: Membership Agreement · Page 2 of 2" title="Signature page: areas ① and ②" summary="Areas ① and ②, with the full postal address." tone="sign" who="every member">
 
 <StepRow label="What it is">
 
@@ -88,9 +86,9 @@ It makes your organisation, and its Affiliates, a member. It binds you to the Pr
 DocuSign then routes the agreement to the **Margo Chair**, who signs *By the Project*.
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p4-7" step={4} pages="pp. 4–7" footer="Project Charter · Pages 1–4 of 4" title="How Margo is governed" action="read">
+<InfoCard id="p4-7" num="4" kicker="PDF pp. 4–7" note="Footer: Project Charter · Pages 1–4 of 4" title="How Margo is governed" summary="Governance and legal terms; binds on signing." tone="read">
 
 <StepRow label="What it is">
 
@@ -114,9 +112,9 @@ The governance and legal terms for every member. It is not signed separately.
 Read. It binds you when page 3 is signed. [Clause by clause](project-charter.md)
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p8-9" step={5} pages="pp. 8–9" footer="Technical Working Group Charter · Pages 1–2 of 2" title="Technical Working Group: scope and IP terms" action="join">
+<InfoCard id="p8-9" num="5" kicker="PDF pp. 8–9" note="Footer: Technical Working Group Charter · Pages 1–2 of 2" title="Technical Working Group: scope and IP terms" summary="TWG scope and IP terms; binds when you Join." tone="join">
 
 <StepRow label="What it is">
 
@@ -133,9 +131,9 @@ It sets the TWG's scope and IP terms: **OWF CLA 0.9** for copyright, **OWFa 0.9*
 Read. It binds you when you Join the TWG, by contributing or by joining its member list. There is no separate signature. [Explained](working-group-charters.md)
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p10-11" step={6} pages="pp. 10–11" footer="Marketing Working Group Charter · Pages 1–2 of 2" title="Marketing Working Group" action="inactive">
+<InfoCard id="p10-11" num="6" kicker="PDF pp. 10–11" note="Footer: Marketing Working Group Charter · Pages 1–2 of 2" title="Marketing Working Group" summary="Not active. No action." tone="inactive">
 
 <StepRow label="What it is">
 
@@ -147,9 +145,9 @@ The charter of the Marketing Working Group.
 None. The group is not currently active.
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p12-16" step={7} pages="pp. 12–16" footer="Appendix A · Pages 1–2 of 2 · Appendix B · Pages 1–3 of 3" title="Working Group governance and IP policy options" action="join">
+<InfoCard id="p12-16" num="7" kicker="PDF pp. 12–16" note="Footer: Appendix A · Pages 1–2 of 2 · Appendix B · Pages 1–3 of 3" title="Working Group governance and IP policy options" summary="Working Group rules and IP options, including the exclusion review." tone="join">
 
 <StepRow label="What it is">
 
@@ -166,9 +164,9 @@ It includes the **IP exclusion review** held before a specification moves into D
 Read, particularly your IP team. [Explained](working-group-charters.md#appendix-a) · [IP exclusion review](intellectual-property.md#ip-exclusion-review)
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p17" step={8} pages="p. 17" footer="Appendix C · Page 1 of 1" title="Non-Member Agreement" action="nonmember">
+<InfoCard id="p17" num="8" kicker="PDF p. 17" note="Footer: Appendix C · Page 1 of 1" title="Non-Member Agreement" summary="For non-members only." tone="nonmember">
 
 <StepRow label="What it is">
 
@@ -180,9 +178,9 @@ The agreement for an individual or company invited to take part without becoming
 None for members. [Explained](appendix-c-non-member.md)
 
 </StepRow>
-</PageStep>
+</InfoCard>
 
-<PageStep id="p18-19" step={9} pages="pp. 18–19" footer="Project Sponsorship Agreement · Pages 1–2 of 2" title="Sponsorship Agreement: area ③" action="sign" who="Steering and General">
+<InfoCard id="p18-19" num="9" kicker="PDF pp. 18–19" note="Footer: Project Sponsorship Agreement · Pages 1–2 of 2" title="Sponsorship Agreement: area ③" summary="Area ③: your annual fee." tone="sign" who="Steering and General">
 
 <StepRow label="What it is">
 
@@ -206,7 +204,9 @@ Read page 18. On page 19 complete:
 | **③ Signature, Name, Title, Date** | Your authorised signatory |
 
 </StepRow>
-</PageStep>
+</InfoCard>
+
+</InfoCards>
 
 ## Before you sign {#signature-checklist}
 

@@ -11,7 +11,8 @@ description: 'Rights, benefits and fees for Steering, General and Contributor me
   {name: 'Contributor', price: 'US$0', points: ['Join designated Working Groups', 'Contribute and comment on specifications', 'Logo on margo.org', 'No Linux Foundation membership needed']},
 ]} />
 
-## Full comparison
+<details>
+<summary>Full comparison of rights and benefits</summary>
 
 Rights: [Project Charter §2](../membership-agreement/project-charter.md#pc-2). Benefits and fees: [margo.org/about/members/join](https://margo.org/about/members/join/), which prevails if this page is out of date.
 
@@ -31,6 +32,8 @@ Rights: [Project Charter §2](../membership-agreement/project-charter.md#pc-2). 
 | Logo on margo.org | ✅ | ✅ | ✅ |
 
 **Non-profit** organisations join at US$0, with the same participation as Contributors. TO CONFIRM their rights and the Working Groups designated for Contributors.
+
+</details>
 
 ## Linux Foundation Silver membership
 
