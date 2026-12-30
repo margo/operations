@@ -13,22 +13,9 @@ Every organisation joins Margo by signing the **Margo Membership Agreement**: on
 
 ## How signing works {#how-signing-works}
 
-The agreement is signed electronically through **DocuSign**, after your LFX application is approved. [All nine steps of joining](../onboarding/joining.md)
+After your LFX application is approved, the agreement goes by **DocuSign** to your Authorised Signatory, who completes **three areas**; the Margo Chair then countersigns. Steering and General Members also sign the Sponsorship Agreement, which the Linux Foundation countersigns. The Margo steps usually take days; the overall time depends mostly on your own **legal review** and approvals, so start early.
 
-<Flow label="How signing works" steps={[
-  {title: 'Agreement sent by DocuSign', role: 'lf', text: 'To your Authorised Signatory'},
-  {title: 'Signatory signs', role: 'org', who: 'Your signatory', text: 'The three areas, signed as is', to: '/docs/membership-agreement/what-you-sign#three-areas'},
-  {title: 'Countersigned', role: 'chair', text: 'Margo Chair; your one-year term starts'},
-  {title: 'Fully executed', role: 'lf', text: 'PM notified; onboarding starts', to: '/docs/onboarding/after-joining'},
-]} />
-
-Steering and General Members also sign the **Sponsorship Agreement**, which the Linux Foundation countersigns.
-
-<SignAreas compact />
-
-:::info How long does it take?
-The Margo steps usually take days. The overall timeline depends on your organisation's internal processes, chiefly **legal review**, budget approval and finding an authorised signatory. Start the legal review early with the [page-by-page walkthrough](what-you-sign.md).
-:::
+[How joining and signing work](../onboarding/joining.md#how-signing-works) · [The three areas to sign](what-you-sign.md#three-areas)
 
 ## Signed as is, by every member {#signed-as-is}
 
@@ -36,9 +23,9 @@ The Margo steps usually take days. The overall timeline depends on your organisa
 
 One agreement. The same terms for every member. Signed as is.
 
-Every member, whatever its size or level, conforms to the same rules: the same governance, the same intellectual property commitments and the same obligations. Margo does not accept edits, redlines, additional clauses, riders, side letters or supplementary agreements.
+Every member, whatever its size or level, conforms to the same rules: the same governance, the same intellectual property commitments and the same obligations. Margo does not accept edits, redlines, additional clauses, riders, side letters or supplementary agreements. Legal teams often ask to update a clause or add text; **these requests cannot be accepted**. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org): we will explain how the agreement already covers the point.
 
-**Copyright stays with the contributor.** The agreement grants licences; nothing in it assigns copyright, and Margo does not take assignments or deeds. [Who owns what](intellectual-property.md#who-owns-what)
+**Copyright stays with the contributor.** The agreement grants licences; nothing in it assigns copyright, and Margo does not take assignments or deeds. Don't say that Margo owns a member's contribution. [Who owns what](intellectual-property.md#who-owns-what)
 
 </div>
 
@@ -48,11 +35,6 @@ Every member, whatever its size or level, conforms to the same rules: the same g
   {icon: '📎', title: 'Paperwork for audit', text: 'A letter of acknowledgement can record a contribution and its acceptance. It changes nothing about ownership or the agreement.', to: '/docs/membership-agreement/intellectual-property#acknowledgement-letter'},
 ]} />
 
-:::danger The Membership Agreement is non-negotiable
-Legal teams often ask to update a clause or add text, for example a sentence about a change of membership level. **These requests cannot be accepted.** The agreement is a standard Joint Development Foundation document executed unchanged by every member. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org); we will explain how the agreement already covers the point.
-
-**Don't say** that Margo owns a member's contribution or can take an assignment of it. Say: *you keep the copyright; Margo receives a licence.*
-:::
 
 ## The package {#the-package}
 
@@ -71,5 +53,3 @@ Page 1 is JDF background; pages 10–11 (Marketing Working Group) are not active
 :::caution Not legal advice
 This guide explains the agreement and does not amend it. Take your own legal advice. The PDF and executed agreements prevail.
 :::
-
-<JoinLinks />

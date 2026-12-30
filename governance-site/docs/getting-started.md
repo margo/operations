@@ -20,18 +20,7 @@ Margo defines an open standard, reference implementation and compliance toolkit 
 
 ## How signing works {#how-signing-works}
 
-Signing happens in the **Joining** stage, after your LFX application is approved.
-
-<Flow label="How signing works" steps={[
-  {title: 'Agreement sent by DocuSign', role: 'lf', text: 'To your Authorised Signatory'},
-  {title: 'Signatory signs', role: 'org', who: 'Your signatory', text: 'The three areas, signed as is', to: '/docs/membership-agreement/what-you-sign#three-areas'},
-  {title: 'Countersigned', role: 'chair', text: 'By the Margo Chair; your term starts'},
-  {title: 'Fully executed', role: 'lf', text: 'PM notified; onboarding starts', to: '/docs/onboarding/after-joining'},
-]} />
-
-<SignAreas compact />
-
-[All nine steps, from review to active member](onboarding/joining.md)
+After your LFX application is approved, your Authorised Signatory signs by DocuSign in **three areas**, and the Margo Chair countersigns. [How joining and signing work](onboarding/joining.md#how-signing-works) · [The three areas to sign](membership-agreement/what-you-sign.md#three-areas)
 
 ## Ground rules {#ground-rules}
 

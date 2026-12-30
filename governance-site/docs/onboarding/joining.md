@@ -17,12 +17,7 @@ You apply in LFX. Once the application is approved, the agreement goes by DocuSi
 
 ## How signing works {#how-signing-works}
 
-<Flow label="How signing works" steps={[
-  {title: 'Agreement sent by DocuSign', role: 'lf', text: 'To the Authorised Signatory named in your application'},
-  {title: 'Signatory signs', role: 'org', who: 'Your signatory', text: 'The three areas, signed as is', to: '/docs/membership-agreement/what-you-sign#three-areas'},
-  {title: 'Countersigned', role: 'chair', text: 'Margo Chair (Membership Agreement); Linux Foundation (Sponsorship Agreement)'},
-  {title: 'Fully executed', role: 'lf', text: 'PM notified, invoice issued, onboarding starts'},
-]} />
+Signing is steps 4 to 7 below: DocuSign to your Authorised Signatory, signature in the three areas, countersignature by the Margo Chair (and the Linux Foundation for the Sponsorship Agreement), then fully executed.
 
 <SignAreas compact />
 

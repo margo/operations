@@ -11,14 +11,7 @@ description: 'Copyright, patents, source code, the IP exclusion review, EasyCLA 
 
 </Summary>
 
-<Facts items={[
-  {value: 'OWF CLA 0.9', label: 'Specification copyright', note: 'Licence; you keep ownership'},
-  {value: 'OWFa 0.9', label: 'Specification patents', note: 'Royalty-free unless excluded'},
-  {value: 'MIT + DCO', label: 'Source code', note: 'Sign off every commit'},
-  {value: 'EasyCLA', label: 'Authorisation', note: 'CLA Manager approves contributors'},
-]} />
-
-## What happens to your IP, stage by stage {#lifecycle}
+## What happens to your IP {#lifecycle}
 
 <Flow label="IP lifecycle" steps={[
   {title: 'Contribute', role: 'org', text: 'You keep copyright; licence granted (OWF CLA 0.9 / MIT)'},
@@ -28,13 +21,6 @@ description: 'Copyright, patents, source code, the IP exclusion review, EasyCLA 
   {title: 'Approved Deliverable', role: 'sc', text: 'OWFa 0.9 patent licence applies automatically'},
   {title: 'Published', role: 'chair', who: 'Project Chair', text: 'With its licensing terms'},
 ]} />
-
-| Stage | Copyright | Patents | Can you still exclude? | If you leave Margo |
-| --- | --- | --- | --- | --- |
-| **Contribution** | You own it; a perpetual licence is granted | Not yet committed | Yes | Licence already given stays |
-| **Pre-Draft** | As above | Not yet committed | Yes, in the IP exclusion review | As above |
-| **Draft Deliverable** | As above | **Committed** unless excluded | Formally yes, until approval; in practice the review is the moment | Bound for drafts that existed 45 days before you left ([PC §8.5](project-charter.md#pc-8)) |
-| **Approved Deliverable** | As above | **Licensed** under OWFa 0.9 (current and prior version) | No | Licence continues |
 
 ## Who owns what {#who-owns-what}
 
@@ -60,31 +46,23 @@ Margo takes no ownership of a member's contribution. Under the agreement your or
 
 Non-members taking part under [Appendix C](appendix-c-non-member.md) also grant a licence, not ownership.
 
+## Topic by topic {#topics}
+
+Select a topic to open it; use the arrows to move between topics.
+
+<InfoCards cols={3} label="Topic">
+
+<InfoCard id="copyright-rules" icon="©️" title="Copyright rules" summary="What counts as a Contribution and what you must own">
+
 | Copyright rule | Source |
 | --- | --- |
 | Contribute only what you own or are licensed to contribute, and name all known copyright owners | [PC §7](project-charter.md#pc-7) |
 | A Contribution is anything you submit (email, issue, pull request, meeting remark) that ends up in a draft, unless marked *not a contribution* in writing | [Appendix A §5.2](working-group-charters.md#a-5) |
 | TWG participants are deemed to have executed the OWF CLA 0.9: a copyright-only licence, no patent grant | [Appendix B, Option 3](working-group-charters.md#patent-option-3) |
 
-### For Margo and Linux Foundation staff {#staff-rule}
+</InfoCard>
 
-:::danger Do not offer deeds, side letters or assignments
-These change the agreement, which every member signs [as is](index.md#signed-as-is). Do not draft, offer or agree to a copyright assignment, a deed or a side letter about ownership. Refer any such question to Linux Foundation Legal through the Margo PM (TO CONFIRM contact).
-:::
-
-:::warning Don't say
-- "Margo (or the Linux Foundation) owns your contribution."
-- "You can assign your copyright to Margo."
-- "Margo owns the specification", unless Legal confirms how the compiled specification is recorded.
-
-Say instead: **"You keep the copyright; Margo receives a licence under the agreement."**
-:::
-
-### Paperwork for audit or reporting {#acknowledgement-letter}
-
-A member that needs a record for internal audit or reporting can ask for a **letter of acknowledgement**. It records that the contribution was made and accepted. It does not change ownership or the agreement. Margo and Linux Foundation Legal agree the wording. TO CONFIRM that these letters are offered. Ask at [membership@margo.org](mailto:membership@margo.org).
-
-## Contributing an existing project {#contributing-an-existing-project}
+<InfoCard id="contributing-an-existing-project" icon="📦" title="Contributing an existing project" summary="Ownership, licence and sign-off checks">
 
 | Check | What to confirm | Why |
 | --- | --- | --- |
@@ -96,7 +74,9 @@ A member that needs a record for internal audit or reporting can ask for a **let
 | **Ownership** | Not transferred. Margo does not take assignments; a [letter of acknowledgement](#acknowledgement-letter) can record the contribution | The agreement grants licences only |
 | **Acceptance** | The TWG (and, if significant, the Steering Committee) agrees to take it on | TO CONFIRM approval process |
 
-## Patents {#patents}
+</InfoCard>
+
+<InfoCard id="patents" icon="🧾" title="Patents" summary="OWFa 0.9: royalty-free, with exclusions">
 
 On Joining the TWG, your organisation is bound by the **[OWFa 0.9](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/open-web-foundation-agreement-0-9)** for the **current and immediately prior version** of every TWG Approved Deliverable ([Appendix B, Option 3](working-group-charters.md#patent-option-3)). The OWFa 0.9 carries copyright and patent grants so that anyone can make, use and sell implementations.
 
@@ -106,7 +86,14 @@ On Joining the TWG, your organisation is bound by the **[OWFa 0.9](https://www.o
 | Whose patents | Claims owned or controlled by your organisation **and its Affiliates** |
 | If you sell a patent | The commitment travels with it: transfer documents must bind the buyer and later buyers ([Appendix B](working-group-charters.md#patent-general)) |
 
-### IP exclusion review {#ip-exclusion-review}
+| If you leave Margo | Detail |
+| --- | --- |
+| Draft Deliverables | Still bound for drafts that existed 45 days before you left ([PC §8.5](project-charter.md#pc-8)) |
+| Approved Deliverables | The licence continues |
+
+</InfoCard>
+
+<InfoCard id="ip-exclusion-review" icon="🔍" title="IP exclusion review" summary="Before a specification moves into Draft">
 
 Margo holds an **IP exclusion review before a specification moves from Pre-Draft to Draft Deliverable**. It is your organisation's opportunity to check the content against its patent portfolio and exclude claims while the text can still change.
 
@@ -124,7 +111,7 @@ Contributed IP that was **not excluded** in the review is committed to the Proje
 
 Your TWG representative and patent counsel should watch for the notice. The agreement's formal deadline for exclusions is before the Draft becomes an Approved Deliverable. TO CONFIRM: review window length, notice channel, and whether a second review precedes Steering Committee approval.
 
-### Exclusion Notices {#patent-exclusions}
+**Exclusion Notices**
 
 | Patent status | The notice must include |
 | --- | --- |
@@ -133,7 +120,9 @@ Your TWG representative and patent counsel should watch for the notice. The agre
 
 Claims not listed stay committed. The Project Chair publishes notices ([Appendix B, Option 3 §3](working-group-charters.md#patent-option-3)).
 
-## Source code {#source-code}
+</InfoCard>
+
+<InfoCard id="source-code" icon="💻" title="Source code" summary="MIT, with a DCO sign-off on every commit">
 
 | Rule | Detail |
 | --- | --- |
@@ -143,7 +132,9 @@ Claims not listed stay committed. The Project Chair publishes notices ([Appendix
 | Specification independence | Code may not be a required element of the specification |
 | Patents | MIT has no express patent licence, and the OWFa 0.9 covers the specification, not code. Raise this with your counsel if relevant. |
 
-### EasyCLA {#easycla}
+</InfoCard>
+
+<InfoCard id="easycla" icon="✅" title="EasyCLA" summary="How contributors are authorised">
 
 Contributions are checked by **[LFX EasyCLA](https://easycla.lfx.linuxfoundation.org)**. For members, the corporate CLA *is* the Membership Agreement, so there is nothing more to sign.
 
@@ -156,7 +147,9 @@ Contributions are checked by **[LFX EasyCLA](https://easycla.lfx.linuxfoundation
 
 Check coverage with a trivial pull request on [margo/EasyCLA](https://github.com/margo/EasyCLA). Individuals contributing for themselves sign the individual agreement there. Help: [operations@margo.org](mailto:operations@margo.org).
 
-## Trademarks and confidentiality {#trademarks}
+</InfoCard>
+
+<InfoCard id="trademarks" icon="™️" title="Trademarks and confidentiality" summary="Logos, the Margo name and what you share">
 
 | Topic | Rule | Source |
 | --- | --- | --- |
@@ -166,13 +159,30 @@ Check coverage with a trivial pull request on [margo/EasyCLA](https://github.com
 | Using the Margo brand | [JDF trademark policy](https://jointdevelopment.org/policies/trademark-policy/) · [Margo brand guidelines](https://margo.org/resources/brand-guidelines/) | |
 | Confidentiality | Nothing shared is confidential, whatever its markings; non-public material may not be published without approval | [PC §11](project-charter.md#pc-11) |
 
-## Read the source texts {#source-texts}
+</InfoCard>
 
-| Text | Applies to |
-| --- | --- |
-| [OWF CLA 0.9: Contribution Copyright Grant](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9) | Copyright in TWG specification contributions |
-| [Open Web Foundation Agreement 0.9 (OWFa 0.9)](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/open-web-foundation-agreement-0-9) | Patents and copyright in Approved Deliverables |
-| [OWF 0.9 agreements overview](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims) | How the CLA 0.9 and OWFa 0.9 fit together |
-| [MIT License](https://opensource.org/licenses/MIT) | TWG source code |
-| [Developer Certificate of Origin 1.1](https://developercertificate.org/) | Every code commit |
-| [Non-executable Membership Agreement (PDF)](pathname:///files/Margo-Membership-Agreement-JDF-5.0.1-Margo-1.0-2024-03-19.pdf) | The authoritative text |
+<InfoCard id="staff-rule" icon="🛑" title="For Margo and Linux Foundation staff" summary="No deeds, side letters or assignments">
+
+:::danger Do not offer deeds, side letters or assignments
+These change the agreement, which every member signs [as is](index.md#signed-as-is). Do not draft, offer or agree to a copyright assignment, a deed or a side letter about ownership. Refer any such question to Linux Foundation Legal through the Margo PM (TO CONFIRM contact).
+:::
+
+:::warning Don't say
+- "Margo (or the Linux Foundation) owns your contribution."
+- "You can assign your copyright to Margo."
+- "Margo owns the specification", unless Legal confirms how the compiled specification is recorded.
+
+Say instead: **"You keep the copyright; Margo receives a licence under the agreement."**
+:::
+
+</InfoCard>
+
+<InfoCard id="acknowledgement-letter" icon="📄" title="Paperwork for audit or reporting" summary="A letter of acknowledgement">
+
+A member that needs a record for internal audit or reporting can ask for a **letter of acknowledgement**. It records that the contribution was made and accepted. It does not change ownership or the agreement. Margo and Linux Foundation Legal agree the wording. TO CONFIRM that these letters are offered. Ask at [membership@margo.org](mailto:membership@margo.org).
+
+</InfoCard>
+
+</InfoCards>
+
+**Source texts:** [OWF CLA 0.9](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/cla-copyright-grant-0-9) · [OWFa 0.9](https://www.openwebfoundation.org/the-agreements/the-owf-0-9-agreements-necessary-claims/open-web-foundation-agreement-0-9) · [MIT License](https://opensource.org/licenses/MIT) · [DCO 1.1](https://developercertificate.org/) · [the agreement (PDF)](pathname:///files/Margo-Membership-Agreement-JDF-5.0.1-Margo-1.0-2024-03-19.pdf)

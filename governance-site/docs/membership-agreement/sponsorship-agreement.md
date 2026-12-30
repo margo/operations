@@ -83,11 +83,4 @@ At least 91% of receipts fund Project activities, as budgeted by the Steering Co
 
 ## Fees {#fees}
 
-| Level | Annual participation fee |
-| --- | --- |
-| Steering Member | US$75,000 |
-| General Member | US$25,000 |
-| Contributor | US$0 |
-
-Fees may change for later terms on at least 90 days' notice ([MA §5](membership-agreement-form.md#ma-5)). Current fees: [margo.org/about/members/join](https://margo.org/about/members/join/). Steering and General Members also need Linux Foundation Silver membership ([Levels and fees](../onboarding/membership-levels.md)).
-
+The fees are set in the Membership Agreement ([MA §5](membership-agreement-form.md#ma-5)) and may change for later terms on at least 90 days' notice. Current fees, and the Linux Foundation Silver membership that Steering and General Members also need: [Levels and fees](../onboarding/membership-levels.md).
