@@ -1,0 +1,1 @@
+(Array.isArray(self.webpackChunkmargo_governance)?self.webpackChunkmargo_governance:self.webpackChunkmargo_governance=[]).push([[741],{5741(){}}]);
