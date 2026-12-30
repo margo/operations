@@ -71,6 +71,7 @@ const ORG_JOURNEY = [
 ];
 
 const SECTIONS = [
+  {kicker: 'Governance', title: 'The agreement at a glance', description: 'Every topic in the Membership Agreement, with the clause it comes from: copyright, patents, voting, fees, leaving.', to: '/docs/governance/agreement-at-a-glance'},
   {kicker: 'Governance', title: 'How Margo is organised', description: 'The Steering Committee, the Technical Working Group and Margo leadership.', to: '/docs/governance/overview'},
   {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Approved Deliverable.', to: '/docs/governance/decision-making'},
   {kicker: 'Reference', title: 'FAQ', description: 'Short answers before you join, while you join and after you join.', to: '/docs/reference/faq'},
