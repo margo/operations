@@ -46,7 +46,7 @@ const sidebars = {
       type: 'category',
       label: 'How Margo is governed',
       collapsed: true,
-      items: ['governance/overview', 'governance/working-groups', 'governance/decision-making'],
+      items: ['governance/agreement-at-a-glance', 'governance/overview', 'governance/working-groups', 'governance/decision-making'],
     },
     {
       type: 'category',

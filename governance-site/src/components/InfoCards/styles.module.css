@@ -69,3 +69,21 @@
   .navTitle { display: none; }
 }
 .note { font-size: 0.76rem; font-style: italic; color: var(--ifm-color-emphasis-600); }
+
+.search {
+  width: min(560px, 100%); margin: 0.5rem 0 0.25rem; padding: 0.65rem 0.9rem; border-radius: 10px; font: inherit; font-size: 0.95rem;
+  border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-surface-color); color: inherit;
+}
+.search:focus { outline: 2px solid var(--ifm-color-primary-lightest); border-color: var(--ifm-color-primary); }
+.none { color: var(--ifm-color-emphasis-700); font-size: 0.9rem; }
+.says { margin: 0 0 0.9rem; padding: 0.75rem 0.9rem; border-radius: 10px; background: var(--t); border-left: 4px solid var(--c); }
+.saysTitle { margin: 0 0 0.35rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); }
+.says ul { margin: 0; padding-left: 1.1rem; }
+.says li { margin-bottom: 0.3rem; }
+.says li:last-child { margin-bottom: 0; }
+.ref {
+  display: inline-block; margin-left: 0.4rem; padding: 0 0.45rem; border-radius: 6px; font-size: 0.72rem; font-weight: 700;
+  white-space: nowrap; background: var(--ifm-background-surface-color); border: 1px solid hsl(var(--h) 30% 78%); color: var(--c) !important;
+  text-decoration: none !important; vertical-align: 1px;
+}
+a.ref:hover { background: var(--c); color: #fff !important; }

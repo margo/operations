@@ -2,6 +2,7 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 import clsx from 'clsx';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
+import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
 
 // Compact tiles that open their detail in a centred card.
@@ -19,6 +20,25 @@ const TONES = {
 const TONE_LABEL = {
   sign: '✍️ Sign', read: '📖 Read', join: '🔗 If you Join the TWG', nonmember: '👤 Non-members only', inactive: '⏸ Not active',
 };
+
+// "What the agreement says" list: each line with the clause it comes from.
+export function Says({items = [], title = 'What the agreement says'}) {
+  return (
+    <div className={styles.says}>
+      <p className={styles.saysTitle}>{title}</p>
+      <ul>
+        {items.map((it) => (
+          <li key={it.text}>
+            <span>{it.text}</span>
+            {it.ref && (it.to
+              ? <Link className={styles.ref} to={it.to}>{it.ref}</Link>
+              : <span className={styles.ref}>{it.ref}</span>)}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 export function InfoCard({children}) {
   // Rendered by InfoCards; on its own it simply shows its content.
@@ -110,10 +130,19 @@ function Dialog({cards, index, onClose, onGo, label}) {
   );
 }
 
-export default function InfoCards({children, cols = 3, label}) {
-  const cards = React.Children.toArray(children).filter((el) => el && el.props && el.props.title);
+export default function InfoCards({children, cols = 3, label, search}) {
+  const all = React.Children.toArray(children).filter((el) => el && el.props && el.props.title);
+  const [q, setQ] = useState('');
+  const [texts, setTexts] = useState([]);
   const [active, setActive] = useState(null);
   const copyRef = useRef(null);
+  useEffect(() => {
+    if (copyRef.current) setTexts(Array.from(copyRef.current.children).map((n) => n.textContent.toLowerCase()));
+  }, []);
+  const needle = q.trim().toLowerCase();
+  const cards = needle
+    ? all.filter((c, i) => `${c.props.title} ${c.props.summary || ''} ${c.props.tags || ''} ${texts[i] || ''}`.toLowerCase().includes(needle))
+    : all;
   const close = useCallback(() => {
     setActive(null);
     if (window.location.hash && cards.some((c) => `#${c.props.id}` === window.location.hash)) {
@@ -150,6 +179,19 @@ export default function InfoCards({children, cols = 3, label}) {
 
   return (
     <>
+      {search && (
+        <input
+          type="search"
+          className={styles.search}
+          placeholder={search}
+          value={q}
+          onChange={(e) => { setQ(e.target.value); setActive(null); }}
+          aria-label="Filter topics"
+        />
+      )}
+      {search && needle && cards.length === 0 && (
+        <p className={styles.none}>No topic matches “{q}”. Try the search box at the top of the page, the <Link to="/docs/reference/faq">FAQ</Link> or the <Link to="/docs/reference/glossary">glossary</Link>.</p>
+      )}
       <div className={styles.grid} style={{'--cols': cols}}>
         {cards.map((card, i) => {
           const p = card.props;
@@ -171,7 +213,7 @@ export default function InfoCards({children, cols = 3, label}) {
       </div>
       {/* Card content, hidden, so the site search indexes it. */}
       <div hidden ref={copyRef} className={styles.searchCopy}>
-        {cards.map((card, i) => (
+        {all.map((card, i) => (
           <section key={card.props.id || i}>
             <h4>{card.props.title}</h4>
             {card.props.summary && <p>{card.props.summary}</p>}
