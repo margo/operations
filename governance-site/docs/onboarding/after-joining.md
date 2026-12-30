@@ -5,11 +5,12 @@ description: 'Getting each participant access: registration, EasyCLA, LFX and co
 sidebar_label: 'After you join'
 ---
 
-<Summary>
-
-Onboarding starts when the agreement is fully executed: the Margo PM sends a welcome email to your contacts. Your organisation names a **CLA Manager**, then each person who will take part completes five steps.
-
-</Summary>
+<QuickGuide
+  who="Your CLA Manager, then each person who will take part"
+  when="Once the agreement is fully executed and the Margo PM's welcome email arrives"
+  goal="Everyone registered, authorised in EasyCLA and able to contribute"
+  next={{label: 'Technical orientation', to: '/docs/onboarding/technical-orientation'}}
+/>
 
 ## Five steps for each participant {#steps}
 

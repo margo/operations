@@ -19,15 +19,19 @@ After your LFX application is approved, the agreement goes by **DocuSign** to yo
 
 ## Signed as is, by every member {#signed-as-is}
 
-<div class="rule-panel">
-
-One agreement. The same terms for every member. Signed as is.
-
-Every member, whatever its size or level, conforms to the same rules: the same governance, the same intellectual property commitments and the same obligations. Margo does not accept edits, redlines, additional clauses, riders, side letters or supplementary agreements. Legal teams often ask to update a clause or add text; **these requests cannot be accepted**. Send questions, not redlines, to [membership@margo.org](mailto:membership@margo.org): we will explain how the agreement already covers the point.
-
-**Copyright stays with the contributor.** The agreement grants licences; nothing in it assigns copyright, and Margo does not take assignments or deeds. Don't say that Margo owns a member's contribution. [Who owns what](intellectual-property.md#who-owns-what)
-
-</div>
+<Must
+  title="One agreement. The same terms for every member. Signed as is."
+  summary="Every member, whatever its size or level, conforms to the same rules: the same governance, the same intellectual property commitments and the same obligations."
+  items={[
+    {text: 'The agreement is signed unchanged. Edits, redlines, additional clauses, riders, side letters and supplementary agreements are not accepted.', ref: 'MA'},
+    {text: 'The charters change only when the Steering Committee adopts a newer JDF version, for every member at once.', ref: 'PC §16', to: '/docs/membership-agreement/project-charter#pc-16'},
+    {text: 'Copyright stays with the contributor: the agreement grants licences and nothing in it assigns copyright.', ref: 'TWG Charter §2', to: '/docs/membership-agreement/intellectual-property#who-owns-what'},
+  ]}
+  watch={[
+    '"We only want to clarify a clause", followed by a marked-up copy: that is a request to change the agreement. Send questions instead, to membership@margo.org.',
+    '"Margo owns our contribution" or "we can assign copyright to Margo": neither is in the agreement.',
+  ]}
+/>
 
 <Cards cols={3} items={[
   {icon: '🤝', title: 'Why it is the same for everyone', text: 'The charters create mutual IP commitments between all members. Changing the terms for one member would change what every other member, and every implementer of the specification, receives.'},

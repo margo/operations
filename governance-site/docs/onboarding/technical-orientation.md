@@ -4,11 +4,13 @@ title: Technical orientation
 description: 'What Margo delivers, how releases work, where the work lives and how to contribute.'
 ---
 
-<Summary>
+<QuickGuide
+  who="Engineers and technical leads"
+  when="After registering and EasyCLA authorisation"
+  goal="Know what Margo delivers, where the work lives and how to contribute"
+/>
 
 Margo defines how edge **applications**, the **workload targets** they run on (called devices before PR4) and **workload fleet managers** from different suppliers work together, building on existing IT standards. The latest release is **Preview Release 4 (PR4)**; see [docs.margo.org](https://docs.margo.org/).
-
-</Summary>
 
 ## What Margo delivers
 
