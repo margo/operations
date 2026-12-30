@@ -1,21 +1,23 @@
 ---
 sidebar_position: 1
 title: Start here
-description: 'The member journey in three stages: before you join, joining and onboarding.'
+description: 'The member journey in five stages: discover, before you join, joining, onboarding and taking part.'
 ---
 
 <Summary>
 
-Margo defines an open standard, reference implementation and compliance toolkit for interoperability at the industrial edge. Legally it is *Joint Development Foundation Projects, LLC, Margo Series*; the Linux Foundation hosts it and holds its funds. This guide takes your organisation from first look to active member in **three stages**.
+Margo defines an open standard, reference implementation and compliance toolkit for interoperability at the industrial edge. Legally it is *Joint Development Foundation Projects, LLC, Margo Series*; the Linux Foundation hosts it and holds its funds. This guide takes your organisation from first look to active member in **five stages**.
 
 </Summary>
 
 ## The journey {#journey}
 
-<Cards cols={3} items={[
-  {icon: '🔍', title: 'Before you join', text: 'Choose a level, have your legal and IP teams review the agreement.', points: ['Levels and fees', 'The Membership Agreement', 'Intellectual property'], to: '/docs/onboarding/membership-levels'},
-  {icon: '✍️', title: 'Joining', text: 'Apply in LFX, then sign the agreement through DocuSign.', points: ['How joining and signing work', 'Page-by-page walkthrough', 'The agreement in detail'], to: '/docs/onboarding/joining'},
-  {icon: '🚀', title: 'Onboarding', text: 'Get each of your people registered and contributing.', points: ['After you join', 'Technical orientation'], to: '/docs/onboarding/after-joining'},
+<Cards cols={5} items={[
+  {icon: '👋', title: '1 · Discover', text: 'What Margo is and why organisations join.', to: '/docs/discover'},
+  {icon: '🔍', title: '2 · Before you join', text: 'Levels and fees, the agreement, IP.', to: '/docs/onboarding/membership-levels'},
+  {icon: '✍️', title: '3 · Joining', text: 'Apply in LFX, then sign by DocuSign.', to: '/docs/onboarding/joining'},
+  {icon: '🚀', title: '4 · Onboarding', text: 'Register, EasyCLA, LFID and channels.', to: '/docs/onboarding/after-joining'},
+  {icon: '🧑‍💻', title: '5 · Taking part', text: 'Repositories, releases, contributing.', to: '/docs/onboarding/technical-orientation'},
 ]} />
 
 ## How signing works {#how-signing-works}

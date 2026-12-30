@@ -7,7 +7,13 @@ const sidebars = {
     'getting-started',
     {
       type: 'category',
-      label: '1 · Before you join',
+      label: '1 · Discover',
+      collapsed: true,
+      items: ['discover'],
+    },
+    {
+      type: 'category',
+      label: '2 · Before you join',
       collapsed: true,
       items: [
         'onboarding/membership-levels',
@@ -17,7 +23,7 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: '2 · Joining',
+      label: '3 · Joining',
       collapsed: true,
       items: [
         'onboarding/joining',
@@ -38,9 +44,15 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: '3 · Onboarding',
+      label: '4 · Onboarding',
       collapsed: true,
-      items: ['onboarding/after-joining', 'onboarding/technical-orientation'],
+      items: ['onboarding/after-joining'],
+    },
+    {
+      type: 'category',
+      label: '5 · Taking part',
+      collapsed: true,
+      items: ['onboarding/technical-orientation'],
     },
     {
       type: 'category',

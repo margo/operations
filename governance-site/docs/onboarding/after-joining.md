@@ -62,6 +62,17 @@ Read [Technical orientation](technical-orientation.md): what Margo delivers, rel
 
 </InfoCards>
 
+## What you have once onboarded {#what-you-get}
+
+<Cards cols={3} items={[
+  {icon: '🐙', title: 'GitHub', text: 'The Margo organisation: specification, sandbox, enhancement requests, agendas and minutes.', to: 'https://github.com/margo'},
+  {icon: '✉️', title: 'Mailing lists and Discourse', text: 'Announcements, TWG lists and technical discussion.', to: '#4-joins-the-channels'},
+  {icon: '🗓️', title: 'Meetings and Plugfests', text: 'TWG meetings and multi-vendor interoperability events.', to: 'https://margo.org/events/'},
+  {icon: '🏷️', title: 'Your logo', text: 'Listed on the Margo members page.', to: 'https://margo.org/about/members/'},
+  {icon: '📊', title: 'LFX Organization Dashboard', text: 'Manage your contacts, membership details and CLA authorisations.'},
+  {icon: '🧭', title: 'A Steering Committee seat', text: 'Steering Members designate one person.', to: '/docs/governance/overview#steering-committee'},
+]} />
+
 ## Remember
 
 The [ground rules](../getting-started.md#ground-rules) apply to everyone: nothing you share is confidential, nothing is published without approval, no antitrust-sensitive discussion, and voting needs attendance at 50% of the last four meetings ([Decision making](../governance/decision-making.md)).

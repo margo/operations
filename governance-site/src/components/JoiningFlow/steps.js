@@ -1,4 +1,4 @@
-// The nine steps of joining Margo, in three stages. Edit the text here; the home page and the
+// The nine steps of joining Margo, in stages 2–4 of the member journey. Edit the text here; the home page and the
 // joining page pick it up. "actor" must be one of the keys in ACTORS.
 // Roles are used rather than names so the page stays correct when people change.
 
@@ -18,14 +18,14 @@ export const LINKS = {
 const MA = '/docs/membership-agreement';
 
 export const STAGES = {
-  1: 'Before you join',
-  2: 'Joining',
-  3: 'Onboarding',
+  2: 'Before you join',
+  3: 'Joining',
+  4: 'Onboarding',
 };
 
 export const STEPS = [
   {
-    stage: 1,
+    stage: 2,
     title: 'Review the agreement and levels',
     actor: 'org',
     summary: 'Share the non-executable agreement with your legal team and choose a level.',
@@ -41,7 +41,7 @@ export const STEPS = [
     ],
   },
   {
-    stage: 2,
+    stage: 3,
     title: 'Apply in LFX',
     actor: 'org',
     summary: 'Complete the Margo enrolment form in LFX: about 10–15 minutes.',
@@ -58,7 +58,7 @@ export const STEPS = [
     ],
   },
   {
-    stage: 2,
+    stage: 3,
     title: 'Application reviewed',
     actor: 'pm',
     summary: 'The Margo PM reviews the application.',
@@ -69,7 +69,7 @@ export const STEPS = [
     links: [],
   },
   {
-    stage: 2,
+    stage: 3,
     title: 'Agreement sent by DocuSign',
     actor: 'mo',
     summary: 'The envelope goes to your Authorised Signatory.',
@@ -81,7 +81,7 @@ export const STEPS = [
     links: [{label: 'Page-by-page walkthrough', to: `${MA}/what-you-sign`}],
   },
   {
-    stage: 2,
+    stage: 3,
     title: 'Signatory signs',
     actor: 'org',
     summary: 'The three areas, signed as is.',
@@ -96,7 +96,7 @@ export const STEPS = [
     ],
   },
   {
-    stage: 2,
+    stage: 3,
     title: 'Countersigned',
     actor: 'chair',
     summary: 'The Margo Chair signs for the Project.',
@@ -108,7 +108,7 @@ export const STEPS = [
     links: [{label: 'Term and renewal', to: `${MA}/project-charter#pc-8`}],
   },
   {
-    stage: 2,
+    stage: 3,
     title: 'Fully executed',
     actor: 'mo',
     summary: 'The Linux Foundation and the Margo PM are notified; paying levels are invoiced.',
@@ -120,7 +120,7 @@ export const STEPS = [
     links: [{label: 'Fees and invoicing', to: `${MA}/sponsorship-agreement#sa-2`}],
   },
   {
-    stage: 3,
+    stage: 4,
     title: 'Welcome and onboarding',
     actor: 'pm',
     summary: 'The Margo PM welcomes your organisation.',
@@ -135,7 +135,7 @@ export const STEPS = [
     ],
   },
   {
-    stage: 3,
+    stage: 4,
     title: 'Participants get access',
     actor: 'org',
     summary: 'Each person registers and joins the Technical Working Group.',

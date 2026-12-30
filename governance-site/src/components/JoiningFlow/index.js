@@ -161,7 +161,7 @@ export default function JoiningFlow() {
       <div className="container">
         <h2 className={styles.heading}>How joining works</h2>
         <p className={styles.lede}>
-          Nine steps in three stages: <strong>before you join</strong>, <strong>joining</strong> (apply and sign) and <strong>onboarding</strong>.
+          Nine steps from <strong>before you join</strong>, through <strong>joining</strong> (apply and sign), to <strong>onboarding</strong>.
           Select a step to open it, then use the arrows to move through the process. Pick a role to see only its steps.
         </p>
 
@@ -191,7 +191,7 @@ export default function JoiningFlow() {
           </button>
         </div>
 
-        <div className={styles.progressBar} aria-hidden="true"><span>1 · Before you join</span><span>2 · Joining: apply and sign</span><span>3 · Onboarding</span></div>
+        <div className={styles.progressBar} aria-hidden="true"><span>2 · Before you join</span><span>3 · Joining: apply and sign</span><span>4 · Onboarding</span></div>
         <Diagram filter={filter} onPick={go} />
 
         <p className={styles.footnote}>

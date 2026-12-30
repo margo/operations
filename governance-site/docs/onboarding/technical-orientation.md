@@ -1,5 +1,6 @@
 ---
 sidebar_position: 4
+sidebar_label: 'Technical orientation'
 title: Technical orientation
 description: 'What Margo delivers, how releases work, where the work lives and how to contribute.'
 ---
@@ -11,14 +12,6 @@ description: 'What Margo delivers, how releases work, where the work lives and h
 />
 
 Margo defines how edge **applications**, the **workload targets** they run on (called devices before PR4) and **workload fleet managers** from different suppliers work together, building on existing IT standards. The latest release is **Preview Release 4 (PR4)**; see [docs.margo.org](https://docs.margo.org/).
-
-## What Margo delivers
-
-<Cards cols={3} items={[
-  {icon: '📘', title: 'Specification', text: 'Pre-Draft, published at docs.margo.org. From PR4 a core specification plus deployment specifications (Helm, Compose).', to: 'https://docs.margo.org/'},
-  {icon: '🧪', title: 'Reference implementation', text: 'Code-first sandbox: application registry, fleet manager and workload targets. Trails each specification release by a few weeks.', to: 'https://github.com/margo/sandbox'},
-  {icon: '✅', title: 'Compliance toolkit', text: 'Conformance tests, planned for General Availability (GA1).'},
-]} />
 
 ## Releases
 
