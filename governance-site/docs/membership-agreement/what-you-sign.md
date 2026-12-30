@@ -210,23 +210,22 @@ Read page 18. On page 19 complete:
 
 ## Before you sign {#signature-checklist}
 
-<details>
-<summary>Final checklist</summary>
+<Checklist id="before-you-sign" title="Final checklist" items={[
+  {text: 'The membership level matches your internal approval and budget.'},
+  {text: 'The signatory can bind the organisation and its Affiliates.'},
+  {text: 'The legal entity name matches your Linux Foundation membership.'},
+  {text: 'The full postal address is entered, not just a region or country.'},
+  {text: 'All three areas are complete (area ③ for Steering and General only).'},
+  {text: 'Legal and IP teams have reviewed the IP terms and the exclusion review.'},
+  {text: 'A CLA Manager is named for EasyCLA.'},
+  {text: 'Engineers know that contributing binds the organisation and that commits need a DCO sign-off.'},
+  {text: 'Meeting attendees have the antitrust guidance (PC §13).'},
+  {text: 'Finance knows fees are due within 30 days and are non-refundable.'},
+  {text: 'Steering Members: a Steering Committee designee has been chosen.'},
+  {text: 'Nothing has been changed: the agreement is signed as is.'}
+]} />
 
-- [ ] The membership level matches your internal approval and budget.
-- [ ] The signatory can bind the organisation and its Affiliates.
-- [ ] The legal entity name matches your Linux Foundation membership.
-- [ ] The **full postal address** is entered, not just a region or country.
-- [ ] All **three areas** are complete (area ③ for Steering and General only).
-- [ ] Legal and IP teams have reviewed the [IP terms](intellectual-property.md) and the [exclusion review](intellectual-property.md#ip-exclusion-review).
-- [ ] A **CLA Manager** is named for [EasyCLA](intellectual-property.md#easycla).
-- [ ] Engineers know that contributing binds the organisation and that commits need a DCO sign-off.
-- [ ] Meeting attendees have the antitrust guidance ([PC §13](project-charter.md#pc-13)).
-- [ ] Finance knows fees are due within 30 days and are non-refundable.
-- [ ] Steering Members: a Steering Committee designee has been chosen.
-- [ ] Nothing has been changed: the agreement is [signed as is](index.md#signed-as-is).
-
-</details>
+[IP terms](intellectual-property.md) · [IP exclusion review](intellectual-property.md#ip-exclusion-review) · [EasyCLA](intellectual-property.md#easycla) · [Signed as is](index.md#signed-as-is)
 
 ## Links in the agreement {#links}
 

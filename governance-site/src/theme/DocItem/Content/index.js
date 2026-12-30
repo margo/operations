@@ -1,5 +1,4 @@
 import React from 'react';
-import Admonition from '@theme/Admonition';
 import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import StageBar, {PAGE_STAGE} from '@site/src/components/StageBar';
@@ -14,9 +13,9 @@ export default function ContentWrapper(props) {
   return (
     <>
       {stage && <StageBar current={stage} />}
-      <Admonition type="caution" title="Draft for review">
-        This guide is awaiting Steering Committee review. Items marked <strong>TO CONFIRM</strong> are not yet agreed.
-      </Admonition>
+      <p className="draft-strip" role="note">
+        <strong>Draft for review</strong> · Awaiting Steering Committee review. Items marked <strong>TO CONFIRM</strong> are not yet agreed.
+      </p>
       <Content {...props} />
     </>
   );

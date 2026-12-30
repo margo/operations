@@ -4,14 +4,16 @@ title: Glossary
 description: 'Defined terms and abbreviations.'
 ---
 
+<Filter placeholder="Filter terms, e.g. patent, vote, affiliate" target="rows" noun="term" />
+
 | Term | Meaning | Source |
 | --- | --- | --- |
 | **Affiliate** | An entity that controls, is controlled by, or is under common control with a member (more than 50%) | [PC §18.1, §18.4](../membership-agreement/project-charter.md#pc-18) |
-| **Authorised Signatory** | The person named in the LFX application who signs the agreement for your organisation | [How joining and signing work](../onboarding/joining.md#have-ready) |
 | **Approval** | A decision by consensus or, failing that, Supermajority Vote | [PC §4.1, §18.2](../membership-agreement/project-charter.md#pc-4) |
 | **Approved Deliverable** | A deliverable approved by the Steering Committee | [Appendix A §5.1](../membership-agreement/working-group-charters.md#a-5) |
-| **Contribution** | Material submitted for, and included in, a draft or Approved Deliverable | [Appendix A §5.2](../membership-agreement/working-group-charters.md#a-5) |
+| **Authorised Signatory** | The person named in the LFX application who signs the agreement for your organisation | [How joining and signing work](../onboarding/joining.md#have-ready) |
 | **CLA Manager** | The person in your organisation who authorises contributors in LFX EasyCLA | [EasyCLA](../membership-agreement/intellectual-property.md#easycla) |
+| **Contribution** | Material submitted for, and included in, a draft or Approved Deliverable | [Appendix A §5.2](../membership-agreement/working-group-charters.md#a-5) |
 | **DCO** | Developer Certificate of Origin 1.1: the sign-off on each code commit | [Source code](../membership-agreement/intellectual-property.md#source-code) |
 | **Draft Deliverable** | A Working Group document approved as the basis for further work | [Appendix A §5.3](../membership-agreement/working-group-charters.md#a-5) |
 | **Exclusion Notice** | Written notice excluding specific patent claims from the patent commitment | [Patents](../membership-agreement/intellectual-property.md#ip-exclusion-review) |

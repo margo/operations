@@ -304,3 +304,10 @@ table { display: table; width: 100%; }
   --ifm-color-success-dark: #46805c;
   --ifm-color-success-contrast-foreground: #23402e;
 }
+
+/* Compact draft notice on every guide page */
+.draft-strip {
+  display: inline-block; margin: 0 0 0.9rem; padding: 0.25rem 0.75rem; border-radius: 999px;
+  font-size: 0.76rem; color: #6b5420; background: #faf5ea; border: 1px solid #ead9b5;
+}
+[data-theme='dark'] .draft-strip { color: #e6d3a6; background: #2b2414; border-color: #4a3d1f; }

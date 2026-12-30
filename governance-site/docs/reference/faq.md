@@ -5,6 +5,8 @@ sidebar_label: FAQ
 description: 'Short answers on joining, the agreement, IP, participation, the technology and fees.'
 ---
 
+<Filter placeholder="Type a word, e.g. copyright, refund, vote, signatory" noun="question" />
+
 Not answered here? [membership@margo.org](mailto:membership@margo.org)
 
 ## Before you join

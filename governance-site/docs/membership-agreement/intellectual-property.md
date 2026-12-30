@@ -24,15 +24,16 @@ description: 'Copyright, patents, source code, the IP exclusion review, EasyCLA 
 
 ## Who owns what {#who-owns-what}
 
-<div class="rule-panel">
+<Must
+  title="Your organisation keeps the copyright in what it contributes"
+  summary="Margo takes no ownership of a member's contribution. Under the agreement your organisation grants licences, and nothing in the agreement assigns copyright."
+  items={[
+    {text: 'TWG participants grant a perpetual, worldwide, non-exclusive, royalty-free copyright licence under the OWF CLA 0.9.', ref: 'App. B Opt. 3', to: '/docs/membership-agreement/working-group-charters#patent-option-3'},
+    {text: 'Contribute only what you own or have sufficient rights to contribute, and disclose all known copyright owners.', ref: 'PC §7', to: '/docs/membership-agreement/project-charter#pc-7'},
+    {text: 'The option that gives the Project the collective work (Copyright Option 1) is not selected for the TWG.', ref: 'App. B', to: '/docs/membership-agreement/working-group-charters#copyright-options'},
+  ]}
+/>
 
-Your organisation keeps the copyright in what it contributes.
-
-Margo takes no ownership of a member's contribution. Under the agreement your organisation grants licences, and nothing in the agreement assigns copyright.
-
-</div>
-
-**In one line:** you own your contribution; Margo, and anyone who uses the specification, receives a licence to it.
 
 | Material | Who owns the copyright | What is granted | Clause |
 | --- | --- | --- | --- |
