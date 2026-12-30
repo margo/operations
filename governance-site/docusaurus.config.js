@@ -54,6 +54,28 @@ const config = {
     ],
   ],
 
+  clientModules: [require.resolve('./src/clientModules/openSearchMatches.js')],
+
+  // Site search, built at compile time: no external service needed.
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['en'],
+        indexDocs: true,
+        indexPages: true,
+        indexBlog: false,
+        docsRouteBasePath: '/docs',
+        highlightSearchTermsOnTargetPage: true,
+        searchResultLimits: 10,
+        searchResultContextMaxLength: 60,
+        explicitSearchResultPath: true,
+        searchBarShortcutHint: false,
+      },
+    ],
+  ],
+
   plugins: [
     [
       '@docusaurus/plugin-client-redirects',

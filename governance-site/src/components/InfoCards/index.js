@@ -113,6 +113,7 @@ function Dialog({cards, index, onClose, onGo, label}) {
 export default function InfoCards({children, cols = 3, label}) {
   const cards = React.Children.toArray(children).filter((el) => el && el.props && el.props.title);
   const [active, setActive] = useState(null);
+  const copyRef = useRef(null);
   const close = useCallback(() => {
     setActive(null);
     if (window.location.hash && cards.some((c) => `#${c.props.id}` === window.location.hash)) {
@@ -133,7 +134,17 @@ export default function InfoCards({children, cols = 3, label}) {
     };
     openFromHash();
     window.addEventListener('hashchange', openFromHash);
-    return () => window.removeEventListener('hashchange', openFromHash);
+    // Arriving from a search result: open the first card containing the highlighted term.
+    let t;
+    if (window.location.search.includes('_highlight=')) {
+      t = setTimeout(() => {
+        const copy = copyRef.current;
+        if (!copy) return;
+        const i = Array.from(copy.children).findIndex((sec) => sec.querySelector('mark'));
+        if (i >= 0) setActive(i);
+      }, 700);
+    }
+    return () => { window.removeEventListener('hashchange', openFromHash); clearTimeout(t); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -157,6 +168,16 @@ export default function InfoCards({children, cols = 3, label}) {
             </button>
           );
         })}
+      </div>
+      {/* Card content, hidden, so the site search indexes it. */}
+      <div hidden ref={copyRef} className={styles.searchCopy}>
+        {cards.map((card, i) => (
+          <section key={card.props.id || i}>
+            <h4>{card.props.title}</h4>
+            {card.props.summary && <p>{card.props.summary}</p>}
+            {card.props.children}
+          </section>
+        ))}
       </div>
       {active !== null && <Dialog cards={cards} index={active} onClose={close} onGo={go} label={label} />}
     </>
