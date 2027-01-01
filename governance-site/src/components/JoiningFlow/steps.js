@@ -4,8 +4,8 @@
 
 export const ACTORS = {
   org: {label: 'Joining organisation'},
-  pm: {label: 'Margo PM (Linux Foundation)'},
-  mo: {label: 'Linux Foundation (DocuSign)'},
+  pm: {label: 'Margo PM'},
+  mo: {label: 'DocuSign'},
   chair: {label: 'Margo Chair'},
 };
 
