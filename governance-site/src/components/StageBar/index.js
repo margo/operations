@@ -3,27 +3,30 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
 
-// The three stages of the member journey, shown at the top of each journey page.
+// The five stages of the member journey, shown at the top of each journey page.
 export const STAGES = [
-  {n: 1, label: 'Before you join', text: 'Levels, the agreement, IP', to: '/docs/onboarding/membership-levels', hue: 4},
-  {n: 2, label: 'Joining', text: 'Apply in LFX and sign', to: '/docs/onboarding/joining', hue: 38},
-  {n: 3, label: 'Onboarding', text: 'Get your people set up', to: '/docs/onboarding/after-joining', hue: 140},
+  {n: 1, label: 'Discover', text: 'What Margo is', to: '/docs/discover', hue: 4},
+  {n: 2, label: 'Before you join', text: 'Levels, agreement, IP', to: '/docs/onboarding/membership-levels', hue: 22},
+  {n: 3, label: 'Joining', text: 'Apply in LFX and sign', to: '/docs/onboarding/joining', hue: 40},
+  {n: 4, label: 'Onboarding', text: 'Get your people access', to: '/docs/onboarding/after-joining', hue: 90},
+  {n: 5, label: 'Taking part', text: 'Repositories, releases', to: '/docs/onboarding/technical-orientation', hue: 140},
 ];
 
 // Which stage each page belongs to (by doc id). Pages not listed show no bar.
 export const PAGE_STAGE = {
-  'onboarding/membership-levels': 1,
-  'membership-agreement/index': 1,
-  'membership-agreement/intellectual-property': 1,
-  'onboarding/joining': 2,
-  'membership-agreement/what-you-sign': 2,
-  'membership-agreement/membership-agreement-form': 2,
-  'membership-agreement/project-charter': 2,
-  'membership-agreement/working-group-charters': 2,
-  'membership-agreement/appendix-c-non-member': 2,
-  'membership-agreement/sponsorship-agreement': 2,
-  'onboarding/after-joining': 3,
-  'onboarding/technical-orientation': 3,
+  discover: 1,
+  'onboarding/membership-levels': 2,
+  'membership-agreement/index': 2,
+  'membership-agreement/intellectual-property': 2,
+  'onboarding/joining': 3,
+  'membership-agreement/what-you-sign': 3,
+  'membership-agreement/membership-agreement-form': 3,
+  'membership-agreement/project-charter': 3,
+  'membership-agreement/working-group-charters': 3,
+  'membership-agreement/appendix-c-non-member': 3,
+  'membership-agreement/sponsorship-agreement': 3,
+  'onboarding/after-joining': 4,
+  'onboarding/technical-orientation': 5,
 };
 
 export default function StageBar({current}) {

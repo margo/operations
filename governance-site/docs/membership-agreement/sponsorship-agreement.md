@@ -4,6 +4,7 @@ sidebar_label: 'Sponsorship Agreement · pp. 18–19'
 sidebar_position: 10
 toc_max_heading_level: 2
 description: 'The directed fund agreement between paying Margo members and the Linux Foundation: fees, invoicing, refunds and termination.'
+pagination_next: onboarding/after-joining
 ---
 
 <ActionBar action="sign" pages="pp. 18–19" to="p18-19">

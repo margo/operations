@@ -1,6 +1,6 @@
 .bar { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 1.1rem; }
-.label { flex: none; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
-.list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; list-style: none; margin: 0; padding: 0; flex: 1; }
+.label { flex: none; display: none; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+.list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; list-style: none; margin: 0; padding: 0; flex: 1; }
 .item { margin: 0 !important; --c: hsl(var(--h) 31% 42%); --t: hsl(var(--h) 37% 96%); }
 .link {
   display: flex; align-items: center; gap: 0.5rem; height: 100%; padding: 0.4rem 0.6rem;
@@ -26,5 +26,8 @@
   .link { padding: 0.35rem 0.4rem; gap: 0.3rem; }
   .num { width: 1.15rem; height: 1.15rem; font-size: 0.65rem; border-width: 1.5px; }
   .name { font-size: 0.68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .list { grid-template-columns: 1.3fr 1fr 1.15fr; gap: 0.3rem; }
+  .list { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.25rem; }
+  .name { display: none; }
+  .active .name { display: block; }
+  .list { grid-template-columns: 0.8fr 0.8fr 0.8fr 0.8fr 0.8fr; }
 }

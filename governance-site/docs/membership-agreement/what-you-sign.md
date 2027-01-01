@@ -4,6 +4,7 @@ sidebar_label: Page-by-page walkthrough
 sidebar_position: 2
 toc_max_heading_level: 2
 description: 'The Membership Agreement PDF in nine steps: what each page is, what it does, what you do with it and what to confirm.'
+pagination_next: onboarding/after-joining
 ---
 
 <Summary>

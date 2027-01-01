@@ -359,3 +359,14 @@
 :global([data-theme='dark']) .hero .ojText { color: #c9d7f2; }
 .hero :global(.container) { max-width: 1560px; }
 .orgJourney { padding-top: 1.5rem; }
+
+/* Five-stage journey */
+.hero .ojGrid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.8rem; }
+.hero .ojCard { padding: 0.9rem 1rem 1rem; }
+.hero .ojTitle { font-size: 1.05rem; }
+.hero .ojText { font-size: 0.82rem; }
+.hero .ojButton { font-size: 0.8rem; padding: 0.38rem 0.75rem; }
+.hero .ojLink { font-size: 0.8rem; }
+@media (min-width: 1200px) { .stageGrid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.7rem; } }
+@media (max-width: 1199px) and (min-width: 997px) { .hero .ojGrid, .stageGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 996px) { .hero .ojGrid { grid-template-columns: 1fr; } }

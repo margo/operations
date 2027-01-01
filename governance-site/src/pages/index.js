@@ -14,7 +14,7 @@ import styles from './index.module.css';
 const ABOUT = [
   {label: 'What it is', text: 'One place that explains how Margo is governed and what a member organisation signs, in plain language, with clause references.'},
   {label: 'Who it is for', text: 'Prospective and current members: technical leads, legal and IP reviewers, programme managers and authorised signatories.'},
-  {label: 'How to use it', text: 'Follow the three stages: before you join, joining, onboarding. Every summary links to the clause it explains.'},
+  {label: 'How to use it', text: 'Follow the five stages: discover, before you join, joining, onboarding, taking part. Every summary links to the clause it explains.'},
   {label: 'What governs', text: 'The Margo Membership Agreement (JDF 5.0.1, Margo 1.0, 19 March 2024). This guide explains it and does not replace it.'},
   {
     label: 'Leadership',
@@ -30,20 +30,26 @@ const ABOUT = [
 
 // "Where are you?" — situations grouped by stage.
 const STAGE_SITUATIONS = [
-  {n: 1, hue: 4, stage: 'Before you join', items: [
+  {n: 1, hue: 4, stage: 'Discover', items: [
+    {icon: '👋', title: 'We want to know what Margo is', cta: 'What is Margo?', to: '/docs/discover'},
+    {icon: '📘', title: 'We want to read the specification', cta: 'docs.margo.org', to: 'https://docs.margo.org/'},
+  ]},
+  {n: 2, hue: 22, stage: 'Before you join', items: [
     {icon: '⭐', title: 'We are comparing levels', cta: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
-    {icon: '⚖️', title: 'Our legal team is reviewing the agreement', cta: 'The Membership Agreement', to: '/docs/membership-agreement'},
-    {icon: '©️', title: 'We plan to contribute code, specifications or an existing project', cta: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
+    {icon: '⚖️', title: 'Our legal team is reviewing the agreement', cta: 'The agreement', to: '/docs/membership-agreement'},
+    {icon: '©️', title: 'We plan to contribute code or a project', cta: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
   ]},
-  {n: 2, hue: 38, stage: 'Joining', items: [
-    {icon: '📝', title: 'We are ready to apply', cta: 'How joining and signing work', to: '/docs/onboarding/joining'},
-    {icon: '✍️', title: 'We are ready to sign', cta: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
-    {icon: '🔎', title: 'We need a clause explained', cta: 'The agreement in detail', to: '/docs/membership-agreement/membership-agreement-form'},
+  {n: 3, hue: 40, stage: 'Joining', items: [
+    {icon: '📝', title: 'We are ready to apply', cta: 'How joining works', to: '/docs/onboarding/joining'},
+    {icon: '✍️', title: 'We are ready to sign', cta: 'Walkthrough', to: '/docs/membership-agreement/what-you-sign'},
   ]},
-  {n: 3, hue: 140, stage: 'Onboarding', items: [
-    {icon: '🚀', title: 'We have just joined', cta: 'Get your people set up', to: '/docs/onboarding/after-joining'},
+  {n: 4, hue: 90, stage: 'Onboarding', items: [
+    {icon: '🚀', title: 'We have just joined', cta: 'After you join', to: '/docs/onboarding/after-joining'},
+    {icon: '🔑', title: 'A colleague needs access', cta: 'Register', to: '/docs/onboarding/after-joining#1-registers'},
+  ]},
+  {n: 5, hue: 140, stage: 'Taking part', items: [
     {icon: '🧑‍💻', title: 'Our engineers are getting started', cta: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
-    {icon: '🔁', title: 'We want to change level or leave', cta: 'Term, renewal and withdrawal', to: '/docs/membership-agreement/project-charter#pc-8'},
+    {icon: '🔁', title: 'We want to change level or leave', cta: 'Term and leaving', to: '/docs/membership-agreement/project-charter#pc-8'},
   ]},
 ];
 
@@ -51,22 +57,34 @@ const STAGE_SITUATIONS = [
 const REGISTRATION_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScB4q9c86zeUIngV-z0HfShSNVsU5whWwcgbyUprfeJWMkp4w/viewform';
 const ORG_JOURNEY = [
   {
-    n: 1, hue: 8, stage: 'Before joining', title: 'Understand the agreement',
-    text: 'Every member signs the same Margo Membership Agreement. Share it with your legal and IP teams, choose your membership level and identify an authorised signatory. The agreement is non-negotiable: redlines are not accepted.',
+    n: 1, hue: 4, stage: 'New to Margo', title: 'Discover Margo',
+    text: 'An open standard for interoperability at the industrial edge: what it delivers, who is involved and why organisations join.',
+    primary: {label: 'What is Margo?', to: '/docs/discover'},
+    secondary: {label: 'The agreement at a glance', to: '/docs/governance/agreement-at-a-glance'},
+  },
+  {
+    n: 2, hue: 22, stage: 'Before joining', title: 'Understand the agreement',
+    text: 'Every member signs the same Margo Membership Agreement, as is. Share it with your legal and IP teams and choose your level.',
     primary: {label: 'What your organisation agrees to', to: '/docs/membership-agreement'},
     secondary: {label: 'Download the agreement (PDF)', to: LINKS.agreementPdf, download: true},
   },
   {
-    n: 2, hue: 38, stage: 'Ready to join', title: 'Start your journey',
-    text: 'Apply through the LFX enrolment form, naming your Authorised Signatory, Primary Contact and Billing Contact. Once approved, your signatory receives the agreement by DocuSign and the Margo Chair countersigns.',
+    n: 3, hue: 40, stage: 'Ready to join', title: 'Start your journey',
+    text: 'Apply in LFX, naming your signatory, primary and billing contacts. Your signatory signs by DocuSign; the Margo Chair countersigns.',
     primary: {label: 'Apply online', to: LINKS.startJourney, external: true},
     secondary: {label: 'How joining and signing work', to: '/docs/onboarding/joining'},
   },
   {
-    n: 3, hue: 140, stage: 'Once the agreement is signed', title: 'Onboard your people',
-    text: 'Name a CLA Manager to authorise contributors in EasyCLA. Each person then registers to join the Technical Working Group and gets access to the Margo GitHub organisation, mailing lists and Discourse.',
+    n: 4, hue: 90, stage: 'Once signed', title: 'Onboard your people',
+    text: 'Name a CLA Manager; each person registers for the Technical Working Group and gets access to GitHub, mailing lists and Discourse.',
     primary: {label: 'Onboarding', to: '/docs/onboarding/after-joining'},
     secondary: {label: 'Registration form', to: REGISTRATION_FORM, external: true},
+  },
+  {
+    n: 5, hue: 140, stage: 'Taking part', title: 'Contribute to Margo',
+    text: 'Find the repositories, follow the quarterly Preview Releases and make your first contribution to the specification or sandbox.',
+    primary: {label: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
+    secondary: {label: 'docs.margo.org', to: 'https://docs.margo.org/', external: true},
   },
 ];
 
@@ -111,7 +129,7 @@ function Hero() {
           ))}
         </div>
         <a className={styles.textButton} href="#how-joining-works">
-          How joining and signing work ↓
+          How joining works ↓
         </a>
       </div>
     </header>
