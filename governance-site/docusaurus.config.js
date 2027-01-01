@@ -105,7 +105,7 @@ const config = {
           {to: '/docs/onboarding/membership-levels', label: 'Before you join', position: 'left', activeBaseRegex: '/docs/(onboarding/membership-levels|membership-agreement/?$|membership-agreement/intellectual-property)'},
           {to: '/docs/onboarding/joining', label: 'Joining', position: 'left', activeBaseRegex: '/docs/(onboarding/joining|membership-agreement/(what-you-sign|membership-agreement-form|project-charter|working-group-charters|sponsorship-agreement|appendix-c))'},
           {to: '/docs/onboarding/after-joining', label: 'Onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/after-joining'},
-          {to: '/docs/onboarding/technical-orientation', label: 'Taking part', position: 'left', activeBaseRegex: '/docs/onboarding/technical-orientation'},
+          {to: '/docs/onboarding/technical-orientation', label: 'Collaboration', position: 'left', activeBaseRegex: '/docs/onboarding/(technical-orientation|working-in-github)'},
           {to: '/docs/governance/agreement-at-a-glance', label: 'Governance', position: 'left', activeBaseRegex: '/docs/governance/'},
           {to: '/docs/reference/faq', label: 'FAQ', position: 'left'},
           {href: `${SITE}/about/members/join/`, label: 'Become a Member', position: 'right', className: 'navbar-cta'},

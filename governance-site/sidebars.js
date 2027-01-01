@@ -50,9 +50,9 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: '5 · Taking part',
+      label: '5 · Collaboration',
       collapsed: true,
-      items: ['onboarding/technical-orientation'],
+      items: ['onboarding/technical-orientation', 'onboarding/working-in-github'],
     },
     {
       type: 'category',

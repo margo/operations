@@ -9,7 +9,7 @@ export const STAGES = [
   {n: 2, label: 'Before you join', text: 'Levels, agreement, IP', to: '/docs/onboarding/membership-levels', hue: 22},
   {n: 3, label: 'Joining', text: 'Apply in LFX and sign', to: '/docs/onboarding/joining', hue: 40},
   {n: 4, label: 'Onboarding', text: 'Get your people access', to: '/docs/onboarding/after-joining', hue: 90},
-  {n: 5, label: 'Taking part', text: 'Repositories, releases', to: '/docs/onboarding/technical-orientation', hue: 140},
+  {n: 5, label: 'Collaboration', text: 'Releases, GitHub', to: '/docs/onboarding/technical-orientation', hue: 140},
 ];
 
 // Which stage each page belongs to (by doc id). Pages not listed show no bar.
@@ -27,6 +27,7 @@ export const PAGE_STAGE = {
   'membership-agreement/sponsorship-agreement': 3,
   'onboarding/after-joining': 4,
   'onboarding/technical-orientation': 5,
+  'onboarding/working-in-github': 5,
 };
 
 export default function StageBar({current}) {

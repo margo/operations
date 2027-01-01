@@ -34,4 +34,4 @@ Margo is an open standard initiative for **interoperability at the industrial ed
 
 ## Thinking of joining? {#joining}
 
-This guide takes your organisation through membership: [levels and fees](/docs/onboarding/membership-levels), [the agreement](/docs/membership-agreement), [joining](/docs/onboarding/joining), [onboarding](/docs/onboarding/after-joining) and [taking part](/docs/onboarding/technical-orientation).
+This guide takes your organisation through membership: [levels and fees](/docs/onboarding/membership-levels), [the agreement](/docs/membership-agreement), [joining](/docs/onboarding/joining), [onboarding](/docs/onboarding/after-joining) and [collaboration](/docs/onboarding/technical-orientation).

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Start here
-description: 'The member journey in five stages: discover, before you join, joining, onboarding and taking part.'
+description: 'The member journey in five stages: discover, before you join, joining, onboarding and collaboration.'
 ---
 
 <Summary>
@@ -17,7 +17,7 @@ Margo defines an open standard, reference implementation and compliance toolkit 
   {icon: '🔍', title: '2 · Before you join', text: 'Levels and fees, the agreement, IP.', to: '/docs/onboarding/membership-levels'},
   {icon: '✍️', title: '3 · Joining', text: 'Apply in LFX, then sign by DocuSign.', to: '/docs/onboarding/joining'},
   {icon: '🚀', title: '4 · Onboarding', text: 'Register, EasyCLA, LFID and channels.', to: '/docs/onboarding/after-joining'},
-  {icon: '🧑‍💻', title: '5 · Taking part', text: 'Repositories, releases, contributing.', to: '/docs/onboarding/technical-orientation'},
+  {icon: '🧑‍💻', title: '5 · Collaboration', text: 'Releases and working in GitHub.', to: '/docs/onboarding/technical-orientation'},
 ]} />
 
 ## How signing works {#how-signing-works}

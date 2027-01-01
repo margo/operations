@@ -155,6 +155,11 @@ export default function InfoCards({children, cols = 3, label, search}) {
   useEffect(() => {
     const openFromHash = () => {
       const i = cards.findIndex((c) => c.props.id && `#${c.props.id}` === window.location.hash);
+      if (i < 0 && window.location.hash) {
+        // A link inside a card pointed elsewhere on the page: close this card.
+        setActive(null);
+        return;
+      }
       if (i >= 0) {
         setActive(i);
         const el = document.getElementById(cards[i].props.id);
