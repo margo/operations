@@ -39,3 +39,33 @@
 .kSc { background: var(--sc); } .kWg { background: var(--wg); } .kFg { background: var(--fg); }
 .confirm { font-style: italic; }
 @media (max-width: 768px) { .branch { margin: 0; border-top: none; } .node { min-width: 0; flex: 1 1 100%; } }
+
+/* Steering Committee with the Product Management Committee alongside; Working Groups below */
+.chart { --pmc: #7d6199; }
+:global([data-theme='dark']) .chart { --pmc: #c2b1d3; }
+.topRow { display: grid; grid-template-columns: 1fr 340px 1fr; align-items: center; }
+.scCell { grid-column: 2; display: flex; justify-content: center; }
+.pmcCell { grid-column: 3; display: flex; align-items: center; min-width: 0; }
+.dashed { position: relative; flex: 0 0 4rem; border-top: 2px dashed var(--pmc); }
+.dashed span {
+  position: absolute; top: 0.3rem; left: 50%; transform: translateX(-50%); white-space: nowrap;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--pmc);
+}
+.pmc {
+  --c: var(--pmc); flex: 1 1 auto; max-width: 250px; padding: 0.55rem 0.75rem; font-size: 0.88rem;
+  border-style: dashed; border-width: 2px;
+}
+.pmc .nnote { font-size: 0.72rem; }
+.wgRow {
+  position: relative; display: flex; justify-content: center; gap: 2rem; padding-top: 1.2rem;
+}
+.wgRow .wg { flex: 0 1 300px; }
+.wgRow { border-top: 2px solid var(--ifm-color-emphasis-300); margin: 0 auto; width: fit-content; }
+.kPmc { background: var(--pmc); }
+@media (max-width: 900px) {
+  .topRow { grid-template-columns: 1fr; gap: 0.75rem; }
+  .scCell, .pmcCell { grid-column: 1; justify-content: center; }
+  .dashed { display: none; }
+  .wgRow { flex-direction: column; align-items: center; gap: 0.75rem; border-top: none; width: auto; }
+  .wgRow .wg { flex: none; width: 100%; max-width: 340px; }
+}

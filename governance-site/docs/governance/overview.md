@@ -45,6 +45,14 @@ Leads the Steering Committee, runs meetings and votes, issues notices, tracks Wo
 
 How votes work: [Decision making](decision-making.md).
 
+## Product Management Committee {#product-management-committee}
+
+A smaller committee of Steering Committee members. It sits alongside the Steering Committee, not under it, and reports to it. TO CONFIRM: its remit, membership and meeting cadence.
+
+## Marketing Working Group {#marketing-working-group}
+
+Chartered in the agreement package (Marketing Working Group Charter, PDF pages 10–11), alongside the Technical Working Group. Marketing materials are licensed under CC BY 4.0. [Walkthrough step](/docs/membership-agreement/what-you-sign#p10-11)
+
 ## Leadership
 
 <Leaders />
