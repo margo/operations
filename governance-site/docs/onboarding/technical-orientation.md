@@ -24,17 +24,6 @@ Margo defines how edge **applications**, the **workload targets** they run on (c
 
 No GA1 date is set yet. Roadmap: [project dashboard](https://margo.github.io/project-dashboard/) · Source: [Margo FAQ](https://margo.org/about/faq/)
 
-## Where the work lives
-
-| Repository or site | Purpose |
-| --- | --- |
-| [docs.margo.org](https://docs.margo.org/) | Published specification and technical overview |
-| [margo/specification](https://github.com/margo/specification) | Specification source (`pre-draft` branch) |
-| [margo/sandbox](https://github.com/margo/sandbox) | Reference implementation |
-| [margo/specification-enhancements](https://github.com/margo/specification-enhancements) | Enhancement requests |
-| [margo/technical-wg](https://github.com/margo/technical-wg) | TWG agendas and minutes |
-| [margo/EasyCLA](https://github.com/margo/EasyCLA) | Check CLA coverage |
-
 ## Learn the language
 
 <Cards cols={3} items={[
@@ -43,12 +32,6 @@ No GA1 date is set yet. Roadmap: [project dashboard](https://margo.github.io/pro
   {icon: '🗺️', title: 'Envisioned system design', text: 'The target architecture.', to: 'https://docs.margo.org/overview/envisioned-system-design'},
 ]} />
 
-## How to contribute
+## How to contribute {#how-to-contribute}
 
-<Cards cols={3} items={[
-  {icon: '✏️', title: 'Fix or bug (Category 1)', text: 'Pull request to margo/specification on pre-draft.', to: 'https://github.com/margo/specification'},
-  {icon: '💡', title: 'New function (Category 2)', text: 'Specification Enhancement Request, reviewed by the TWG.', to: 'https://github.com/margo/specification-enhancements'},
-  {icon: '🧪', title: 'Reference implementation', text: 'Issues or pull requests on margo/sandbox.', to: 'https://github.com/margo/sandbox'},
-]} />
-
-Every pull request needs **EasyCLA** coverage and a **DCO sign-off**; code needs automated tests. [Contribution guidelines](https://github.com/margo/specification/blob/pre-draft/CONTRIBUTING.md)
+Fixes go to [margo/specification](https://github.com/margo/specification) as pull requests on `pre-draft`; new functions go through a Specification Update Proposal. Every pull request needs EasyCLA coverage and a DCO sign-off. [Working in GitHub](working-in-github.md)

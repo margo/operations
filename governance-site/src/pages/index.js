@@ -14,7 +14,7 @@ import styles from './index.module.css';
 const ABOUT = [
   {label: 'What it is', text: 'One place that explains how Margo is governed and what a member organisation signs, in plain language, with clause references.'},
   {label: 'Who it is for', text: 'Prospective and current members: technical leads, legal and IP reviewers, programme managers and authorised signatories.'},
-  {label: 'How to use it', text: 'Follow the five stages: discover, before you join, joining, onboarding, taking part. Every summary links to the clause it explains.'},
+  {label: 'How to use it', text: 'Follow the five stages: discover, before you join, joining, onboarding, collaboration. Every summary links to the clause it explains.'},
   {label: 'What governs', text: 'The Margo Membership Agreement (JDF 5.0.1, Margo 1.0, 19 March 2024). This guide explains it and does not replace it.'},
   {
     label: 'Leadership',
@@ -47,7 +47,7 @@ const STAGE_SITUATIONS = [
     {icon: '🚀', title: 'We have just joined', cta: 'After you join', to: '/docs/onboarding/after-joining'},
     {icon: '🔑', title: 'A colleague needs access', cta: 'Register', to: '/docs/onboarding/after-joining#1-registers'},
   ]},
-  {n: 5, hue: 140, stage: 'Taking part', items: [
+  {n: 5, hue: 140, stage: 'Collaboration', items: [
     {icon: '🧑‍💻', title: 'Our engineers are getting started', cta: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
     {icon: '🔁', title: 'We want to change level or leave', cta: 'Term and leaving', to: '/docs/membership-agreement/project-charter#pc-8'},
   ]},
@@ -81,10 +81,10 @@ const ORG_JOURNEY = [
     secondary: {label: 'Registration form', to: REGISTRATION_FORM, external: true},
   },
   {
-    n: 5, hue: 140, stage: 'Taking part', title: 'Contribute to Margo',
-    text: 'Find the repositories, follow the quarterly Preview Releases and make your first contribution to the specification or sandbox.',
+    n: 5, hue: 140, stage: 'Collaboration', title: 'Collaborate in Margo',
+    text: 'Follow the quarterly Preview Releases and work in GitHub: raise issues, open pull requests and propose new functionality.',
     primary: {label: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
-    secondary: {label: 'docs.margo.org', to: 'https://docs.margo.org/', external: true},
+    secondary: {label: 'Working in GitHub', to: '/docs/onboarding/working-in-github'},
   },
 ];
 
