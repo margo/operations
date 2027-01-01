@@ -58,9 +58,9 @@ const REGISTRATION_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScB4q9c86zeU
 const ORG_JOURNEY = [
   {
     n: 1, hue: 4, stage: 'New to Margo', title: 'Discover Margo',
-    text: 'An open standard for interoperability at the industrial edge: what it delivers, who is involved and why organisations join.',
-    primary: {label: 'What is Margo?', to: '/docs/discover'},
-    secondary: {label: 'The agreement at a glance', to: '/docs/governance/agreement-at-a-glance'},
+    text: 'An open standard for interoperability at the industrial edge. Start with the full overview on margo.org and the specification at docs.margo.org.',
+    primary: {label: 'Visit margo.org', to: 'https://margo.org/', external: true},
+    secondary: {label: 'Margo in brief', to: '/docs/discover'},
   },
   {
     n: 2, hue: 22, stage: 'Before joining', title: 'Understand the agreement',

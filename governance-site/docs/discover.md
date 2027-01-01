@@ -1,58 +1,37 @@
 ---
 title: 'What is Margo?'
 sidebar_label: 'What is Margo?'
-description: 'Margo in five minutes: what it is, what it delivers, who is involved, how it is run and why organisations join.'
+description: 'A brief summary of Margo, with links to the full overview on margo.org and the technical material at docs.margo.org.'
 ---
 
-<QuickGuide
-  who="Anyone curious about Margo: business, technical, legal or programme teams"
-  when="Before you consider membership"
-  goal="Understand what Margo is, who is involved and why organisations join"
-  next={{label: 'Before you join: levels and fees', to: '/docs/onboarding/membership-levels'}}
-/>
+:::info This is a brief summary
+This guide covers governance and membership. If you are new to Margo, start with the **[Margo website](https://margo.org/)** for the full overview, and **[docs.margo.org](https://docs.margo.org/)** for the specification.
+:::
 
-## Margo in one paragraph {#about}
+## Margo in brief {#about}
 
-Margo is an open standard initiative for **interoperability at the industrial edge**. Its name is the Latin word for *edge*. It defines how edge **applications**, the **workload targets** they run on and **workload fleet managers** from different suppliers work together, so plant owners can mix vendors without custom integration. Launched by the Linux Foundation in April 2024, Margo is hosted by the Joint Development Foundation as *Joint Development Foundation Projects, LLC, Margo Series*.
+Margo is an open standard initiative for **interoperability at the industrial edge**. It defines how edge applications, the workload targets they run on and the fleet managers that orchestrate them work together across vendors. It delivers a **specification**, a **reference implementation** and a **compliance toolkit**, and is hosted by the Joint Development Foundation, part of the Linux Foundation.
 
-## What Margo delivers {#delivers}
+## Read more on margo.org {#margo-org}
 
 <Cards cols={3} items={[
-  {icon: '📘', title: 'Specification', text: 'The open standard, published at docs.margo.org. Released as quarterly Preview Releases; the latest is PR4.', to: 'https://docs.margo.org/'},
-  {icon: '🧪', title: 'Reference implementation', text: 'A code-first sandbox that shows the specification working end to end.', to: 'https://github.com/margo/sandbox'},
-  {icon: '✅', title: 'Compliance toolkit', text: 'Conformance tests so products can show they interoperate; planned for General Availability.'},
+  {icon: '🌐', title: 'About Margo', text: 'What Margo is, why it exists and who is behind it.', to: 'https://margo.org/about/'},
+  {icon: '🏭', title: 'Members', text: 'The organisations taking part.', to: 'https://margo.org/about/members/'},
+  {icon: '❓', title: 'FAQ', text: 'Preview Releases, the roadmap to General Availability and more.', to: 'https://margo.org/about/faq/'},
+  {icon: '📰', title: 'News and blog', text: 'Announcements and articles.', to: 'https://margo.org/news/'},
+  {icon: '🗓️', title: 'Events', text: 'Plugfests, conferences and talks.', to: 'https://margo.org/events/'},
+  {icon: '✉️', title: 'Contact', text: 'Questions about Margo.', to: 'https://margo.org/about/contact/'},
 ]} />
 
-## Who is involved {#who}
+## Technical material {#technical}
 
-<Cards cols={3} items={[
-  {icon: '🏭', title: 'Members', text: 'Automation vendors, technology providers and integrators. The initial Steering Committee members were ABB, Capgemini, Microsoft, Rockwell Automation, Schneider Electric and Siemens.', to: 'https://margo.org/about/members/'},
-  {icon: '👤', title: 'Leadership', text: 'Chair: Bart Nieuwborg. Technical Working Group Chair: Armand Craig.', to: '/docs/governance/overview#leadership'},
-  {icon: '🧑‍🔧', title: 'Practitioners', text: 'Engineers from member organisations working in the open on GitHub, Discourse and at Plugfests.', to: 'https://margo.org/events/'},
+<Cards cols={4} items={[
+  {icon: '📘', title: 'Specification', text: 'docs.margo.org: the latest Preview Release and how to get started.', to: 'https://docs.margo.org/'},
+  {icon: '🐙', title: 'GitHub', text: 'Specification, sandbox and discussions.', to: 'https://github.com/margo'},
+  {icon: '🗺️', title: 'Roadmap', text: 'The project dashboard.', to: 'https://margo.github.io/project-dashboard/'},
+  {icon: '💬', title: 'Discourse', text: 'Technical questions and feedback.', to: 'https://discourse.margo.org/'},
 ]} />
 
-## How Margo is run {#run}
+## Thinking of joining? {#joining}
 
-Members govern Margo through the **Steering Committee**; the technical work happens in the **Technical Working Group**. Everyone signs the same **Membership Agreement**, which sets the rules for governance, intellectual property and fees. The Linux Foundation holds the funds.
-
-[The agreement at a glance](/docs/governance/agreement-at-a-glance) · [How Margo is organised](/docs/governance/overview)
-
-## Why organisations join {#why-join}
-
-<Cards cols={3} items={[
-  {icon: '🧭', title: 'Shape the standard', text: 'Help write the specification your products and customers will rely on, and vote on its approval.'},
-  {icon: '🔌', title: 'Build interoperable products early', text: 'Work with the specification and sandbox as they evolve, and test with other vendors at Plugfests.'},
-  {icon: '🤝', title: 'Join a multi-vendor community', text: 'Collaborate with automation peers under clear, equal rules and royalty-free IP terms.'},
-]} />
-
-Membership is open at three levels, from Contributor (no fee) to Steering Member. [Compare levels and fees](/docs/onboarding/membership-levels)
-
-## Your journey from here {#journey}
-
-<Flow label="Member journey" steps={[
-  {title: 'Discover', role: 'org', text: 'What Margo is (you are here)'},
-  {title: 'Before you join', role: 'org', text: 'Levels, the agreement, IP', to: '/docs/onboarding/membership-levels'},
-  {title: 'Join', role: 'org', text: 'Apply in LFX and sign', to: '/docs/onboarding/joining'},
-  {title: 'Onboard', role: 'pm', text: 'Register, EasyCLA, access', to: '/docs/onboarding/after-joining'},
-  {title: 'Take part', role: 'twg', text: 'Repositories, releases, contributing', to: '/docs/onboarding/technical-orientation'},
-]} />
+This guide takes your organisation through membership: [levels and fees](/docs/onboarding/membership-levels), [the agreement](/docs/membership-agreement), [joining](/docs/onboarding/joining), [onboarding](/docs/onboarding/after-joining) and [taking part](/docs/onboarding/technical-orientation).
