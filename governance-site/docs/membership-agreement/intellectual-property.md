@@ -169,7 +169,7 @@ These change the agreement, which every member signs [as is](index.md#signed-as-
 :::
 
 :::warning Don't say
-- "Margo (or the Linux Foundation) owns your contribution."
+- "Margo owns your contribution."
 - "You can assign your copyright to Margo."
 - "Margo owns the specification", unless Legal confirms how the compiled specification is recorded.
 
