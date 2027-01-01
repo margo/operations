@@ -101,7 +101,7 @@ function Hero() {
     <header className={styles.hero}>
       <div className={styles.heroGlow} aria-hidden="true" />
       <div className="container">
-        <p className={styles.eyebrow}>Margo · Joint Development Foundation Projects, LLC, Margo Series</p>
+        <p className={styles.eyebrow}>Margo</p>
         <Heading as="h1" className={styles.title}>
           Governance and Membership
         </Heading>
